@@ -1,0 +1,1047 @@
+{
+ "compiled_at": "2026-12-23",
+ "items": [
+  {
+   "ko": "푸들",
+   "en": "Poodle",
+   "kind": "dog",
+   "min": 10,
+   "max": 18,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/poodle-toy/",
+   "quote": "Life Expectancy: 10-18 years",
+   "note": "AKC는 토이·미니어처·스탠다드 모두 10-18년으로 표기, 대표로 토이 페이지 인용"
+  },
+  {
+   "ko": "토이 푸들",
+   "en": "Toy Poodle",
+   "kind": "dog",
+   "min": 10,
+   "max": 18,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/poodle-toy/",
+   "quote": "Life Expectancy: 10-18 years"
+  },
+  {
+   "ko": "미니어처 푸들",
+   "en": "Miniature Poodle",
+   "kind": "dog",
+   "min": 10,
+   "max": 18,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/poodle-miniature/",
+   "quote": "Life Expectancy: 10-18 years"
+  },
+  {
+   "ko": "스탠다드 푸들",
+   "en": "Standard Poodle",
+   "kind": "dog",
+   "min": 10,
+   "max": 18,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/poodle-standard/",
+   "quote": "Life Expectancy: 10-18 years"
+  },
+  {
+   "ko": "말티즈",
+   "en": "Maltese",
+   "kind": "dog",
+   "min": 12,
+   "max": 15,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/maltese/",
+   "quote": "Life Expectancy: 12-15 years"
+  },
+  {
+   "ko": "비숑 프리제",
+   "en": "Bichon Frise",
+   "kind": "dog",
+   "min": 14,
+   "max": 15,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/bichon-frise/",
+   "quote": "Life Expectancy: 14-15 years"
+  },
+  {
+   "ko": "골든 리트리버",
+   "en": "Golden Retriever",
+   "kind": "dog",
+   "min": 10,
+   "max": 12,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/golden-retriever/",
+   "quote": "Life Expectancy: 10-12 years"
+  },
+  {
+   "ko": "시추",
+   "en": "Shih Tzu",
+   "kind": "dog",
+   "min": 10,
+   "max": 18,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/shih-tzu/",
+   "quote": "Life Expectancy: 10-18 years"
+  },
+  {
+   "ko": "래브라도 리트리버",
+   "en": "Labrador Retriever",
+   "kind": "dog",
+   "min": 11,
+   "max": 13,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/labrador-retriever/",
+   "quote": "Life Expectancy: 11-13 years"
+  },
+  {
+   "ko": "보더 콜리",
+   "en": "Border Collie",
+   "kind": "dog",
+   "min": 12,
+   "max": 15,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/border-collie/",
+   "quote": "Life Expectancy: 12-15 years"
+  },
+  {
+   "ko": "포메라니안",
+   "en": "Pomeranian",
+   "kind": "dog",
+   "min": 12,
+   "max": 16,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/pomeranian/",
+   "quote": "Life Expectancy: 12-16 years"
+  },
+  {
+   "ko": "요크셔테리어",
+   "en": "Yorkshire Terrier",
+   "kind": "dog",
+   "min": 11,
+   "max": 15,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/yorkshire-terrier/",
+   "quote": "Life Expectancy: 11-15 years"
+  },
+  {
+   "ko": "치와와",
+   "en": "Chihuahua",
+   "kind": "dog",
+   "min": 14,
+   "max": 16,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/chihuahua/",
+   "quote": "Life Expectancy: 14-16 years"
+  },
+  {
+   "ko": "말티푸",
+   "en": "Maltipoo",
+   "kind": "dog",
+   "min": 13,
+   "max": 16,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/dog/breeds/maltipoo",
+   "quote": "The average Maltipoo lifespan is 13–16 years.",
+   "note": "같은 페이지 본문에는 12–16년이라는 문장도 있음"
+  },
+  {
+   "ko": "진돗개",
+   "en": "Korean Jindo Dog",
+   "kind": "dog",
+   "min": 14,
+   "max": 15,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/korean-jindo-dog/",
+   "quote": "Life Expectancy: 14-15 years"
+  },
+  {
+   "ko": "캐벌리어 킹 찰스 스패니얼",
+   "en": "Cavalier King Charles Spaniel",
+   "kind": "dog",
+   "min": 12,
+   "max": 15,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
+   "quote": "Life Expectancy: 12-15 years"
+  },
+  {
+   "ko": "웰시 코기",
+   "en": "Pembroke Welsh Corgi",
+   "kind": "dog",
+   "min": 12,
+   "max": 13,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/pembroke-welsh-corgi/",
+   "quote": "Life Expectancy: 12-13 years",
+   "note": "국내 흔한 펨브록 기준. 카디건 웰시 코기는 AKC 12-15년"
+  },
+  {
+   "ko": "미니어처 슈나우저",
+   "en": "Miniature Schnauzer",
+   "kind": "dog",
+   "min": 12,
+   "max": 15,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/miniature-schnauzer/",
+   "quote": "Life Expectancy: 12-15 years"
+  },
+  {
+   "ko": "꼬똥 드 툴레아",
+   "en": "Coton de Tulear",
+   "kind": "dog",
+   "min": 15,
+   "max": 19,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/coton-de-tulear/",
+   "quote": "Life Expectancy: 15-19 years"
+  },
+  {
+   "ko": "그레이트 데인",
+   "en": "Great Dane",
+   "kind": "dog",
+   "min": 7,
+   "max": 10,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/great-dane/",
+   "quote": "Life Expectancy: 7-10 years"
+  },
+  {
+   "ko": "골든두들",
+   "en": "Goldendoodle",
+   "kind": "dog",
+   "min": 10,
+   "max": 15,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/dog/breeds/goldendoodle",
+   "quote": "the average Goldendoodle lifespan is 10–15 years"
+  },
+  {
+   "ko": "프렌치 불독",
+   "en": "French Bulldog",
+   "kind": "dog",
+   "min": 10,
+   "max": 12,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/french-bulldog/",
+   "quote": "Life Expectancy: 10-12 years"
+  },
+  {
+   "ko": "저먼 셰퍼드",
+   "en": "German Shepherd Dog",
+   "kind": "dog",
+   "min": 12,
+   "max": 14,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/german-shepherd-dog/",
+   "quote": "Life Expectancy: 12-14 years"
+  },
+  {
+   "ko": "비글",
+   "en": "Beagle",
+   "kind": "dog",
+   "min": 10,
+   "max": 15,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/beagle/",
+   "quote": "Life Expectancy: 10-15 years"
+  },
+  {
+   "ko": "뉴펀들랜드",
+   "en": "Newfoundland",
+   "kind": "dog",
+   "min": 9,
+   "max": 10,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/newfoundland/",
+   "quote": "Life Expectancy: 9-10 years"
+  },
+  {
+   "ko": "사모예드",
+   "en": "Samoyed",
+   "kind": "dog",
+   "min": 12,
+   "max": 14,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/samoyed/",
+   "quote": "Life Expectancy: 12-14 years"
+  },
+  {
+   "ko": "슈나우저(스탠다드)",
+   "en": "Standard Schnauzer",
+   "kind": "dog",
+   "min": 13,
+   "max": 16,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/standard-schnauzer/",
+   "quote": "Life Expectancy: 13-16 years"
+  },
+  {
+   "ko": "파피용",
+   "en": "Papillon",
+   "kind": "dog",
+   "min": 14,
+   "max": 16,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/papillon/",
+   "quote": "Life Expectancy: 14-16 years"
+  },
+  {
+   "ko": "셰틀랜드 쉽독",
+   "en": "Shetland Sheepdog",
+   "kind": "dog",
+   "min": 12,
+   "max": 14,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/shetland-sheepdog/",
+   "quote": "Life Expectancy: 12-14 years"
+  },
+  {
+   "ko": "퍼그",
+   "en": "Pug",
+   "kind": "dog",
+   "min": 13,
+   "max": 15,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/pug/",
+   "quote": "Life Expectancy: 13-15 years"
+  },
+  {
+   "ko": "그레이하운드",
+   "en": "Greyhound",
+   "kind": "dog",
+   "min": 10,
+   "max": 13,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/greyhound/",
+   "quote": "Life Expectancy: 10-13 years"
+  },
+  {
+   "ko": "아이리시 워터 스패니얼",
+   "en": "Irish Water Spaniel",
+   "kind": "dog",
+   "min": 12,
+   "max": 13,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/irish-water-spaniel/",
+   "quote": "Life Expectancy: 12-13 years"
+  },
+  {
+   "ko": "코커 스패니얼(아메리칸)",
+   "en": "Cocker Spaniel (American)",
+   "kind": "dog",
+   "min": 10,
+   "max": 14,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/cocker-spaniel/",
+   "quote": "Life Expectancy: 10-14 years"
+  },
+  {
+   "ko": "잉글리시 코커 스패니얼",
+   "en": "English Cocker Spaniel",
+   "kind": "dog",
+   "min": 12,
+   "max": 14,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/english-cocker-spaniel/",
+   "quote": "Life Expectancy: 12-14 years"
+  },
+  {
+   "ko": "휘핏",
+   "en": "Whippet",
+   "kind": "dog",
+   "min": 12,
+   "max": 15,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/whippet/",
+   "quote": "Life Expectancy: 12-15 years"
+  },
+  {
+   "ko": "포르투갈 워터 독",
+   "en": "Portuguese Water Dog",
+   "kind": "dog",
+   "min": 11,
+   "max": 13,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/portuguese-water-dog/",
+   "quote": "Life Expectancy: 11-13 years"
+  },
+  {
+   "ko": "복서",
+   "en": "Boxer",
+   "kind": "dog",
+   "min": 10,
+   "max": 12,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/boxer/",
+   "quote": "Life Expectancy: 10-12 years"
+  },
+  {
+   "ko": "마스티프",
+   "en": "Mastiff",
+   "kind": "dog",
+   "min": 6,
+   "max": 10,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/mastiff/",
+   "quote": "Life Expectancy: 6-10 years"
+  },
+  {
+   "ko": "세인트 버나드",
+   "en": "St. Bernard",
+   "kind": "dog",
+   "min": 8,
+   "max": 10,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/st-bernard/",
+   "quote": "Life Expectancy: 8-10 years"
+  },
+  {
+   "ko": "버니즈 마운틴 도그",
+   "en": "Bernese Mountain Dog",
+   "kind": "dog",
+   "min": 7,
+   "max": 10,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/bernese-mountain-dog/",
+   "quote": "Life Expectancy: 7-10 years"
+  },
+  {
+   "ko": "하바니즈",
+   "en": "Havanese",
+   "kind": "dog",
+   "min": 14,
+   "max": 16,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/havanese/",
+   "quote": "Life Expectancy: 14-16 years"
+  },
+  {
+   "ko": "보스턴 테리어",
+   "en": "Boston Terrier",
+   "kind": "dog",
+   "min": 11,
+   "max": 13,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/boston-terrier/",
+   "quote": "Life Expectancy: 11-13 years"
+  },
+  {
+   "ko": "푸숑",
+   "en": "Poochon (Bichon Frise x Poodle)",
+   "kind": "dog",
+   "min": null,
+   "max": null,
+   "source": null,
+   "url": null,
+   "quote": null,
+   "note": "출처 못 찾음 (수의학 출처 없음, 애견 사이트만 있음)"
+  },
+  {
+   "ko": "콜리",
+   "en": "Collie",
+   "kind": "dog",
+   "min": 12,
+   "max": 14,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/collie/",
+   "quote": "Life Expectancy: 12-14 years"
+  },
+  {
+   "ko": "이탈리안 그레이하운드",
+   "en": "Italian Greyhound",
+   "kind": "dog",
+   "min": 14,
+   "max": 15,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/italian-greyhound/",
+   "quote": "Life Expectancy: 14-15 years"
+  },
+  {
+   "ko": "로트와일러",
+   "en": "Rottweiler",
+   "kind": "dog",
+   "min": 9,
+   "max": 10,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/rottweiler/",
+   "quote": "Life Expectancy: 9-10 years"
+  },
+  {
+   "ko": "웨스트 하이랜드 화이트 테리어",
+   "en": "West Highland White Terrier",
+   "kind": "dog",
+   "min": 13,
+   "max": 15,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/west-highland-white-terrier/",
+   "quote": "Life Expectancy: 13-15 years"
+  },
+  {
+   "ko": "라고토 로마그놀로",
+   "en": "Lagotto Romagnolo",
+   "kind": "dog",
+   "min": 15,
+   "max": 17,
+   "source": "AKC (American Kennel Club)",
+   "url": "https://www.akc.org/dog-breeds/lagotto-romagnolo/",
+   "quote": "Life Expectancy: 15-17 years"
+  },
+  {
+   "ko": "랙돌",
+   "en": "Ragdoll",
+   "kind": "cat",
+   "min": 11,
+   "max": 13,
+   "source": "PDSA (UK veterinary charity)",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/kittens-cats/ragdoll",
+   "quote": "Average lifespan 11-13 years"
+  },
+  {
+   "ko": "메인쿤",
+   "en": "Maine Coon",
+   "kind": "cat",
+   "min": 12,
+   "max": 15,
+   "source": "PDSA (UK veterinary charity)",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/kittens-cats/maine-coon",
+   "quote": "Average lifespan 12-15 years"
+  },
+  {
+   "ko": "러시안 블루",
+   "en": "Russian Blue",
+   "kind": "cat",
+   "min": 15,
+   "max": 20,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/cat/breeds/russian-blue",
+   "quote": "Russian Blue cats have a long lifespan of 15–20 years"
+  },
+  {
+   "ko": "샴",
+   "en": "Siamese",
+   "kind": "cat",
+   "min": 11,
+   "max": 15,
+   "source": "PDSA (UK veterinary charity)",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/kittens-cats/siamese",
+   "quote": "Average lifespan 11-15 years"
+  },
+  {
+   "ko": "스핑크스",
+   "en": "Sphynx",
+   "kind": "cat",
+   "min": 15,
+   "max": 15,
+   "source": "PDSA (UK veterinary charity)",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/kittens-cats/sphynx",
+   "quote": "Average lifespan 15 years",
+   "note": "평균값 하나만 제시. 영국 RVC VetCompass 2024 연구는 평균 6.68년으로 크게 다름"
+  },
+  {
+   "ko": "브리티시 숏헤어",
+   "en": "British Shorthair",
+   "kind": "cat",
+   "min": 12,
+   "max": 20,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/cat/breeds/british-shorthair",
+   "quote": "The average lifespan of the British Shorthair is a robust 12–20 years."
+  },
+  {
+   "ko": "데본 렉스",
+   "en": "Devon Rex",
+   "kind": "cat",
+   "min": 9,
+   "max": 15,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/cat/breeds/devon-rex",
+   "quote": "an average lifespan of 9–15 years"
+  },
+  {
+   "ko": "코리안 숏헤어",
+   "en": "Korean Shorthair",
+   "kind": "cat",
+   "min": null,
+   "max": null,
+   "source": null,
+   "url": null,
+   "quote": null,
+   "note": "출처 못 찾음 (믿을 만한 품종별 수명 자료 없음)"
+  },
+  {
+   "ko": "코니쉬 렉스",
+   "en": "Cornish Rex",
+   "kind": "cat",
+   "min": 11,
+   "max": 15,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/cat/breeds/cornish-rex",
+   "quote": "generally healthy with a lifespan of 11–15 years"
+  },
+  {
+   "ko": "페르시안",
+   "en": "Persian",
+   "kind": "cat",
+   "min": 10,
+   "max": 13,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/cat/breeds/persian",
+   "quote": "Persian cats have a lifespan averaging 10–13 years."
+  },
+  {
+   "ko": "스코티시 폴드",
+   "en": "Scottish Fold",
+   "kind": "cat",
+   "min": 12,
+   "max": 15,
+   "source": "Royal Canin",
+   "url": "https://www.royalcanin.com/us/cats/breeds/scottish-fold",
+   "quote": "Avg life expectancy: 12-15 years",
+   "note": "WebMD는 14~16년"
+  },
+  {
+   "ko": "아메리칸 숏헤어",
+   "en": "American Shorthair",
+   "kind": "cat",
+   "min": 15,
+   "max": 20,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/cat/breeds/american-shorthair",
+   "quote": "an impressive lifespan of 15–20 years"
+  },
+  {
+   "ko": "아비시니안",
+   "en": "Abyssinian",
+   "kind": "cat",
+   "min": 9,
+   "max": 13,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/cat/breeds/abyssinian",
+   "quote": "Abyssinians have an expected lifespan of 9–13 years"
+  },
+  {
+   "ko": "버만",
+   "en": "Birman",
+   "kind": "cat",
+   "min": 9,
+   "max": 13,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/cat/breeds/birman",
+   "quote": "a healthy breed with a lifespan of 9–13 years"
+  },
+  {
+   "ko": "버미즈",
+   "en": "Burmese",
+   "kind": "cat",
+   "min": 10,
+   "max": 17,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/cat/breeds/burmese",
+   "quote": "a lifespan averaging 10–17 years"
+  },
+  {
+   "ko": "벵갈",
+   "en": "Bengal",
+   "kind": "cat",
+   "min": 12,
+   "max": 16,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/cat/breeds/bengal",
+   "quote": "The average Bengal cat lifespan is 12–16 years."
+  },
+  {
+   "ko": "오리엔탈 숏헤어",
+   "en": "Oriental Shorthair",
+   "kind": "cat",
+   "min": 12,
+   "max": 15,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/cat/breeds/oriental-shorthair",
+   "quote": "averaging a 12–15-year lifespan"
+  },
+  {
+   "ko": "먼치킨",
+   "en": "Munchkin",
+   "kind": "cat",
+   "min": 12,
+   "max": 15,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/cat/breeds/munchkin",
+   "quote": "pretty typical for a cat (around 12–15 years)"
+  },
+  {
+   "ko": "싱가푸라",
+   "en": "Singapura",
+   "kind": "cat",
+   "min": 9,
+   "max": 15,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/cat/breeds/singapura",
+   "quote": "Their average lifespan is 9–15 years."
+  },
+  {
+   "ko": "시베리안",
+   "en": "Siberian",
+   "kind": "cat",
+   "min": 10,
+   "max": 18,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/cat/breeds/siberian",
+   "quote": "a long lifespan of 10–18 years"
+  },
+  {
+   "ko": "봄베이",
+   "en": "Bombay",
+   "kind": "cat",
+   "min": 9,
+   "max": 15,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/cat/breeds/bombay",
+   "quote": "a typical lifespan of 9–15 years"
+  },
+  {
+   "ko": "엑조틱 숏헤어",
+   "en": "Exotic Shorthair",
+   "kind": "cat",
+   "min": 8,
+   "max": 15,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/cat/breeds/exotic-shorthair",
+   "quote": "The Exotic Shorthair lifespan is typically 8–15 years"
+  },
+  {
+   "ko": "통키니즈",
+   "en": "Tonkinese",
+   "kind": "cat",
+   "min": 15,
+   "max": 20,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/cat/breeds/tonkinese",
+   "quote": "Tonkinese cats have an average lifespan of 15–20 years."
+  },
+  {
+   "ko": "발리네즈",
+   "en": "Balinese",
+   "kind": "cat",
+   "min": 18,
+   "max": 22,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/cat/breeds/balinese",
+   "quote": "with an average lifespan of 18–22 years"
+  },
+  {
+   "ko": "히말라얀",
+   "en": "Himalayan",
+   "kind": "cat",
+   "min": 9,
+   "max": 15,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/cat/breeds/himalayan",
+   "quote": "Himalayan cats can live for 9–15 years."
+  },
+  {
+   "ko": "셀커크렉스",
+   "en": "Selkirk Rex",
+   "kind": "cat",
+   "min": 14,
+   "max": 20,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/cat/breeds/selkirk-rex",
+   "quote": "Selkirk Rex cats can have a long lifespan of 14–20 years"
+  },
+  {
+   "ko": "터키시앙고라",
+   "en": "Turkish Angora",
+   "kind": "cat",
+   "min": 13,
+   "max": 17,
+   "source": "Zoetis Petcare",
+   "url": "https://www.zoetispetcare.com/breed-explorer/breed/turkish-angora",
+   "quote": "13-17 years"
+  },
+  {
+   "ko": "노르웨이 숲고양이",
+   "en": "Norwegian Forest Cat",
+   "kind": "cat",
+   "min": 14,
+   "max": 16,
+   "source": "Royal Canin",
+   "url": "https://www.royalcanin.com/us/cats/breeds/norwegian-forest-cat",
+   "quote": "an average age of 14 to 16 years"
+  },
+  {
+   "ko": "미누에트",
+   "en": "Minuet (Napoleon)",
+   "kind": "cat",
+   "min": 13,
+   "max": 17,
+   "source": "Zoetis Petcare",
+   "url": "https://www.zoetispetcare.com/breed-explorer/breed/minuet",
+   "quote": "13-17 years",
+   "note": "신생 품종이라 자료가 적음"
+  },
+  {
+   "ko": "사랑앵무",
+   "en": "Budgerigar",
+   "kind": "bird",
+   "min": 6,
+   "max": 10,
+   "source": "VCA Animal Hospitals",
+   "url": "https://vcahospitals.com/know-your-pet/budgies---general",
+   "quote": "Average: 6 to 10 years",
+   "aliases": [
+    "잉꼬"
+   ]
+  },
+  {
+   "ko": "코카틸",
+   "en": "Cockatiel",
+   "kind": "bird",
+   "min": 10,
+   "max": 14,
+   "source": "VCA Animal Hospitals",
+   "url": "https://vcahospitals.com/know-your-pet/cockatiels---general-information",
+   "quote": "Life span: 10 to 14 years (maximum 24 years)",
+   "aliases": [
+    "왕관앵무"
+   ],
+   "note": "PetMD는 15~25년"
+  },
+  {
+   "ko": "모란앵무",
+   "en": "Lovebird",
+   "kind": "bird",
+   "min": 10,
+   "max": 15,
+   "source": "VCA Animal Hospitals",
+   "url": "https://vcahospitals.com/know-your-pet/lovebirds---general",
+   "quote": "Average lifespan is 10–15 years"
+  },
+  {
+   "ko": "코뉴어",
+   "en": "Conure",
+   "kind": "bird",
+   "min": 20,
+   "max": 35,
+   "source": "VCA Animal Hospitals",
+   "url": "https://vcahospitals.com/know-your-pet/conures---general",
+   "quote": "Average lifespan is 20–35 years.",
+   "note": "VCA는 종별(그린칙·썬) 구분 없이 코뉴어 전체 범위만 제시"
+  },
+  {
+   "ko": "퀘이커앵무",
+   "en": "Quaker (Monk) Parakeet",
+   "kind": "bird",
+   "min": 20,
+   "max": 30,
+   "source": "VCA Animal Hospitals",
+   "url": "https://vcahospitals.com/know-your-pet/quaker-or-monk-parakeets---general",
+   "quote": "Lifespan: 20–30 years",
+   "note": "PetMD는 15~20년"
+  },
+  {
+   "ko": "아마존앵무",
+   "en": "Amazon Parrot",
+   "kind": "bird",
+   "min": 55,
+   "max": 60,
+   "source": "VCA Animal Hospitals",
+   "url": "https://vcahospitals.com/know-your-pet/amazon-parrots---general",
+   "quote": "Average: 55 to 60 years",
+   "note": "PetMD는 40~70년"
+  },
+  {
+   "ko": "회색앵무",
+   "en": "African Grey Parrot (Congo)",
+   "kind": "bird",
+   "min": 45,
+   "max": 55,
+   "source": "VCA Animal Hospitals",
+   "url": "https://vcahospitals.com/know-your-pet/african-grey-parrots---general",
+   "quote": "Congo: 45 to 55 years",
+   "note": "팀네 아종은 40~50년"
+  },
+  {
+   "ko": "마카우",
+   "en": "Macaw",
+   "kind": "bird",
+   "min": 50,
+   "max": 60,
+   "source": "VCA Animal Hospitals",
+   "url": "https://vcahospitals.com/know-your-pet/macaws---general",
+   "quote": "Average 50–60 years (maximum 75 years)",
+   "note": "미니 마카우는 30~40년"
+  },
+  {
+   "ko": "코카투",
+   "en": "Cockatoo",
+   "kind": "bird",
+   "min": 25,
+   "max": 45,
+   "source": "VCA Animal Hospitals",
+   "url": "https://vcahospitals.com/know-your-pet/cockatoos---general-information",
+   "quote": "Life span: 25 to 45 years",
+   "aliases": [
+    "유황앵무"
+   ],
+   "note": "PetMD는 40~70년"
+  },
+  {
+   "ko": "패럿렛",
+   "en": "Parrotlet",
+   "kind": "bird",
+   "min": 15,
+   "max": 20,
+   "source": "WebMD",
+   "url": "https://www.webmd.com/pets/what-to-know-parrotlet",
+   "quote": "The typical parrotlet lifespan is between 15 and 20 years."
+  },
+  {
+   "ko": "세네갈앵무",
+   "en": "Senegal Parrot",
+   "kind": "bird",
+   "min": 25,
+   "max": 30,
+   "source": "VCA Animal Hospitals",
+   "url": "https://vcahospitals.com/know-your-pet/senegal-parrots---general",
+   "quote": "Average lifespan is 25–30 years"
+  },
+  {
+   "ko": "사자나미",
+   "en": "Lineolated (Barred) Parakeet",
+   "kind": "bird",
+   "min": null,
+   "max": 15,
+   "source": "Smithsonian's National Zoo",
+   "url": "https://nationalzoo.si.edu/animals/barred-parakeet",
+   "quote": "up to 15 years in human care",
+   "note": "최대값만 제시(야생은 약 10년)"
+  },
+  {
+   "ko": "버크앵무",
+   "en": "Bourke's Parakeet",
+   "kind": "bird",
+   "min": 5,
+   "max": 8,
+   "source": "Animal Diversity Web (University of Michigan)",
+   "url": "https://animaldiversity.org/accounts/Neopsephotus_bourkii/",
+   "quote": "around five to eight years while in captivity",
+   "note": "같은 페이지 AnAge 수치는 사육 평균 12.6년, Lafeber는 10~12년 이상"
+  },
+  {
+   "ko": "구피",
+   "en": "Guppy",
+   "kind": "fish",
+   "min": 2,
+   "max": 3,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/fish/guppy-fish-care-sheet",
+   "quote": "Most guppies live between two and three years with proper care."
+  },
+  {
+   "ko": "베타",
+   "en": "Betta",
+   "kind": "fish",
+   "min": 3,
+   "max": 5,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/fish/care/betta-fish-facts",
+   "quote": "Most bettas live three to five years"
+  },
+  {
+   "ko": "플래티",
+   "en": "Platy",
+   "kind": "fish",
+   "min": 2,
+   "max": 3,
+   "source": "WebMD",
+   "url": "https://www.webmd.com/pets/what-to-know-about-platies",
+   "quote": "the lifespan of a platy is about two to three years in captivity"
+  },
+  {
+   "ko": "네온 테트라",
+   "en": "Neon Tetra",
+   "kind": "fish",
+   "min": 2,
+   "max": 5,
+   "source": "Practical Fishkeeping",
+   "url": "https://www.practicalfishkeeping.co.uk/fishkeeping-answers/how-long-should-my-fish-live/",
+   "quote": "Neon tetras, lambchop rasboras and zebra danios should live something like 2-5 years",
+   "note": "관상어 전문지(취미 출처)"
+  },
+  {
+   "ko": "제브라 다니오",
+   "en": "Zebra Danio",
+   "kind": "fish",
+   "min": 2,
+   "max": 5,
+   "source": "Practical Fishkeeping",
+   "url": "https://www.practicalfishkeeping.co.uk/fishkeeping-answers/how-long-should-my-fish-live/",
+   "quote": "zebra danios should live something like 2-5 years",
+   "note": "관상어 전문지(취미 출처). ADW(미시간대)는 사육 평균 42개월"
+  },
+  {
+   "ko": "코리도라스",
+   "en": "Corydoras",
+   "kind": "fish",
+   "min": 5,
+   "max": 10,
+   "source": "Chewy",
+   "url": "https://www.chewy.com/education/fish/general/corydoras-catfish-care-guide",
+   "quote": "Cory cats typically live five to 10 years with proper care",
+   "note": "종마다 차이 큼, 취미/판매처 출처"
+  },
+  {
+   "ko": "몰리",
+   "en": "Molly",
+   "kind": "fish",
+   "min": 2,
+   "max": 5,
+   "source": "PetMD",
+   "url": "https://www.petmd.com/fish/molly-fish-care-sheet",
+   "quote": "they can live an average of 2 to 5 years"
+  },
+  {
+   "ko": "화이트 클라우드 마운틴 미노우",
+   "en": "White Cloud Mountain Minnow",
+   "kind": "fish",
+   "min": 3,
+   "max": 5,
+   "source": "WebMD",
+   "url": "https://www.webmd.com/pets/what-to-know-about-white-cloud-minnows",
+   "quote": "the expected white cloud minnow lifespan is 3 to 5 years"
+  },
+  {
+   "ko": "금붕어",
+   "en": "Goldfish",
+   "kind": "fish",
+   "min": 5,
+   "max": 10,
+   "source": "Animal Diversity Web (University of Michigan)",
+   "url": "https://animaldiversity.org/accounts/Carassius_auratus/",
+   "quote": "5 to 10 years in captivity",
+   "note": "PetMD는 30년 이상, Practical Fishkeeping은 최소 15년"
+  },
+  {
+   "ko": "체리새우",
+   "en": "Cherry Shrimp",
+   "kind": "shrimp",
+   "min": null,
+   "max": 2,
+   "source": "WebMD",
+   "url": "https://www.webmd.com/pets/what-to-know-about-red-cherry-shrimp",
+   "quote": "It’s rare for them to live for more than two years.",
+   "note": "최대값만 제시"
+  },
+  {
+   "ko": "아마노새우",
+   "en": "Amano Shrimp",
+   "kind": "shrimp",
+   "min": null,
+   "max": 4,
+   "source": "Practical Fishkeeping",
+   "url": "https://www.practicalfishkeeping.co.uk/features/amano-shrimp-spineless-heroes/",
+   "quote": "you can expect a lifespan of up to four years",
+   "note": "최대값만 제시, 관상어 전문지(취미 출처)"
+  }
+ ]
+}

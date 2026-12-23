@@ -1,0 +1,2 @@
+{ "name": "kiugi", "private": true, "type": "module",
+  "scripts": { "refresh": "node scripts/refresh.mjs", "analyze": "node scripts/analyze.mjs", "build": "node scripts/build.mjs", "all": "node scripts/refresh.mjs && node scripts/analyze.mjs && node scripts/build.mjs" } }

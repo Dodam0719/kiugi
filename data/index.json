@@ -1,0 +1,101 @@
+{
+ "latest": "2026-12-20",
+ "fetched_at": "2026-12-23T11:19:36.267Z",
+ "categories": {
+  "animals-dogs": {
+   "name": "강아지",
+   "questions": [
+    {
+     "slug": "dog-breeds-apartment-living-ko",
+     "text": "아파트에서 키우기 좋은 강아지 품종은?",
+     "status": "active"
+    },
+    {
+     "slug": "dog-breeds-families-ko",
+     "text": "가족에게 가장 좋은 강아지 품종은?",
+     "status": "active"
+    },
+    {
+     "slug": "dog-breeds-easiest-train-ko",
+     "text": "훈련이 가장 쉬운 강아지 품종은?",
+     "status": "active"
+    },
+    {
+     "slug": "dogs-best-general",
+     "text": "털 잘 안 빠지는 강아지 품종 추천해 줘",
+     "status": "active"
+    },
+    {
+     "slug": "dogs-best-general-2",
+     "text": "키우기 좋은 중대형견 품종 뭐 있어?",
+     "status": "active"
+    },
+    {
+     "slug": "dogs-best-general-3",
+     "text": "국내에서 많이 키우는 강아지 품종 순위 알려줘",
+     "status": "active"
+    }
+   ]
+  },
+  "animals-cats": {
+   "name": "고양이",
+   "questions": [
+    {
+     "slug": "cats-best-general",
+     "text": "털 덜 빠지는 고양이 품종 뭐야?",
+     "status": "active"
+    },
+    {
+     "slug": "cat-breeds-affectionate-ko",
+     "text": "가장 애교 많은 고양이 품종은?",
+     "status": "active"
+    },
+    {
+     "slug": "cat-breeds-families-ko",
+     "text": "가족에게 가장 좋은 고양이 품종은?",
+     "status": "active"
+    },
+    {
+     "slug": "cats-best-general-2",
+     "text": "요즘 인기 많은 고양이 품종 뭐야?",
+     "status": "active"
+    },
+    {
+     "slug": "cat-breeds-apartments-ko",
+     "text": "아파트에서 키우기 좋은 고양이 품종은?",
+     "status": "retired"
+    }
+   ]
+  },
+  "animals-pets": {
+   "name": "기타 반려동물",
+   "questions": [
+    {
+     "slug": "pets-best-general",
+     "text": "관상어 처음 키울 때 좋은 물고기 추천해 줘",
+     "status": "active"
+    },
+    {
+     "slug": "pets-best-general-2",
+     "text": "키우기 좋은 앵무새 종류 뭐 있어?",
+     "status": "active"
+    },
+    {
+     "slug": "low-maintenance-pets-ko",
+     "text": "손이 가장 적게 가는 반려동물은?",
+     "status": "retired"
+    },
+    {
+     "slug": "small-pets-beginners-ko",
+     "text": "초보자에게 가장 좋은 소형 반려동물은?",
+     "status": "retired"
+    },
+    {
+     "slug": "exotic-pets-easiest-care-ko",
+     "text": "키우기 가장 쉬운 이색 반려동물은?",
+     "status": "retired"
+    }
+   ]
+  }
+ }
+}

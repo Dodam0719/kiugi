@@ -1,0 +1,4364 @@
+{
+ "latest": "2026-12-20",
+ "built_at": "2026-12-23T11:32:27.370Z",
+ "questions": [
+  {
+   "slug": "dog-breeds-apartment-living-ko",
+   "text": "아파트에서 키우기 좋은 강아지 품종은?",
+   "status": "active",
+   "cat": "animals-dogs",
+   "kind": "dog",
+   "weeks": [
+    "2026-10-25",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "answers": 66,
+   "withLife": 0,
+   "counts": {
+    "비숑 프리제": 59,
+    "시추": 62,
+    "말티즈": 62,
+    "보스턴 테리어": 6,
+    "프렌치 불독": 25,
+    "캐벌리어 킹 찰스 스패니얼": 11,
+    "그레이하운드": 6,
+    "웰시 코기": 4,
+    "보더 콜리": 1,
+    "치와와": 4,
+    "포메라니안": 17,
+    "토이 푸들": 33,
+    "이탈리안 그레이하운드": 7,
+    "미니어처 푸들": 13,
+    "하바니즈": 3,
+    "퍼그": 7,
+    "푸들": 35,
+    "요크셔테리어": 10,
+    "파피용": 3,
+    "마스티프": 1,
+    "꼬똥 드 툴레아": 3,
+    "말티푸": 8,
+    "잉글리시 코커 스패니얼": 2,
+    "미니어처 슈나우저": 1
+   }
+  },
+  {
+   "slug": "dog-breeds-families-ko",
+   "text": "가족에게 가장 좋은 강아지 품종은?",
+   "status": "active",
+   "cat": "animals-dogs",
+   "kind": "dog",
+   "weeks": [
+    "2026-10-25",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "answers": 66,
+   "withLife": 6,
+   "counts": {
+    "골든 리트리버": 60,
+    "래브라도 리트리버": 46,
+    "비글": 19,
+    "푸들": 52,
+    "비숑 프리제": 51,
+    "캐벌리어 킹 찰스 스패니얼": 21,
+    "말티즈": 32,
+    "버니즈 마운틴 도그": 2,
+    "말티푸": 4,
+    "골든두들": 1,
+    "시추": 34,
+    "프렌치 불독": 5,
+    "퍼그": 11,
+    "토이 푸들": 8,
+    "포메라니안": 5,
+    "보더 콜리": 9,
+    "웰시 코기": 3,
+    "미니어처 푸들": 5,
+    "코커 스패니얼(아메리칸)": 5,
+    "콜리": 1,
+    "복서": 2
+   }
+  },
+  {
+   "slug": "dog-breeds-easiest-train-ko",
+   "text": "훈련이 가장 쉬운 강아지 품종은?",
+   "status": "active",
+   "cat": "animals-dogs",
+   "kind": "dog",
+   "weeks": [
+    "2026-10-25",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "answers": 66,
+   "withLife": 2,
+   "counts": {
+    "보더 콜리": 56,
+    "푸들": 61,
+    "저먼 셰퍼드": 30,
+    "골든 리트리버": 63,
+    "래브라도 리트리버": 61,
+    "셰틀랜드 쉽독": 16,
+    "파피용": 18,
+    "시추": 4,
+    "퍼그": 1,
+    "웰시 코기": 4,
+    "비숑 프리제": 11,
+    "말티즈": 12,
+    "토이 푸들": 6,
+    "포메라니안": 2,
+    "말티푸": 5,
+    "요크셔테리어": 1,
+    "캐벌리어 킹 찰스 스패니얼": 1
+   }
+  },
+  {
+   "slug": "dogs-best-general",
+   "text": "털 잘 안 빠지는 강아지 품종 추천해 줘",
+   "status": "active",
+   "cat": "animals-dogs",
+   "kind": "dog",
+   "weeks": [
+    "2026-10-25",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "answers": 66,
+   "withLife": 0,
+   "counts": {
+    "푸들": 65,
+    "비숑 프리제": 66,
+    "말티즈": 66,
+    "미니어처 슈나우저": 33,
+    "요크셔테리어": 49,
+    "웨스트 하이랜드 화이트 테리어": 2,
+    "스탠다드 푸들": 7,
+    "시추": 52,
+    "꼬똥 드 툴레아": 22,
+    "슈나우저(스탠다드)": 18,
+    "말티푸": 6,
+    "푸숑": 1,
+    "토이 푸들": 1,
+    "미니어처 푸들": 1,
+    "아이리시 워터 스패니얼": 7,
+    "포르투갈 워터 독": 9,
+    "그레이하운드": 2,
+    "하바니즈": 5,
+    "골든두들": 1,
+    "복서": 1,
+    "라고토 로마그놀로": 1
+   }
+  },
+  {
+   "slug": "dogs-best-general-2",
+   "text": "키우기 좋은 중대형견 품종 뭐 있어?",
+   "status": "active",
+   "cat": "animals-dogs",
+   "kind": "dog",
+   "weeks": [
+    "2026-10-25",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "answers": 66,
+   "withLife": 19,
+   "counts": {
+    "골든 리트리버": 56,
+    "래브라도 리트리버": 52,
+    "스탠다드 푸들": 43,
+    "뉴펀들랜드": 14,
+    "보더 콜리": 23,
+    "진돗개": 12,
+    "웰시 코기": 16,
+    "사모예드": 26,
+    "콜리": 3,
+    "보스턴 테리어": 1,
+    "코커 스패니얼(아메리칸)": 7,
+    "비글": 11,
+    "버니즈 마운틴 도그": 6,
+    "그레이트 데인": 12,
+    "마스티프": 3,
+    "셰틀랜드 쉽독": 7,
+    "슈나우저(스탠다드)": 1,
+    "세인트 버나드": 7,
+    "골든두들": 10,
+    "잉글리시 코커 스패니얼": 1,
+    "휘핏": 6,
+    "저먼 셰퍼드": 2,
+    "로트와일러": 2,
+    "그레이하운드": 3,
+    "복서": 1
+   }
+  },
+  {
+   "slug": "dogs-best-general-3",
+   "text": "국내에서 많이 키우는 강아지 품종 순위 알려줘",
+   "status": "active",
+   "cat": "animals-dogs",
+   "kind": "dog",
+   "weeks": [
+    "2026-10-25",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "answers": 66,
+   "withLife": 7,
+   "counts": {
+    "말티즈": 65,
+    "푸들": 65,
+    "포메라니안": 64,
+    "비숑 프리제": 62,
+    "치와와": 37,
+    "시추": 47,
+    "진돗개": 30,
+    "웰시 코기": 11,
+    "골든 리트리버": 20,
+    "요크셔테리어": 8,
+    "프렌치 불독": 2,
+    "래브라도 리트리버": 5,
+    "퍼그": 1,
+    "말티푸": 8,
+    "토이 푸들": 3,
+    "푸숑": 2
+   }
+  },
+  {
+   "slug": "cats-best-general",
+   "text": "털 덜 빠지는 고양이 품종 뭐야?",
+   "status": "active",
+   "cat": "animals-cats",
+   "kind": "cat",
+   "weeks": [
+    "2026-10-25",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "answers": 66,
+   "withLife": 1,
+   "counts": {
+    "데본 렉스": 64,
+    "코니쉬 렉스": 57,
+    "러시안 블루": 49,
+    "샴": 49,
+    "오리엔탈 숏헤어": 20,
+    "발리네즈": 11,
+    "싱가푸라": 10,
+    "벵갈": 17,
+    "아비시니안": 17,
+    "시베리안": 10,
+    "봄베이": 5,
+    "셀커크렉스": 10,
+    "버미즈": 6,
+    "통키니즈": 1
+   }
+  },
+  {
+   "slug": "cat-breeds-affectionate-ko",
+   "text": "가장 애교 많은 고양이 품종은?",
+   "status": "active",
+   "cat": "animals-cats",
+   "kind": "cat",
+   "weeks": [
+    "2026-10-25",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "answers": 66,
+   "withLife": 1,
+   "counts": {
+    "랙돌": 66,
+    "버미즈": 38,
+    "샴": 57,
+    "아비시니안": 27,
+    "메인쿤": 51,
+    "버만": 24,
+    "데본 렉스": 10,
+    "페르시안": 10,
+    "엑조틱 숏헤어": 3,
+    "스코티시 폴드": 32,
+    "봄베이": 14,
+    "코리안 숏헤어": 11,
+    "러시안 블루": 8,
+    "오리엔탈 숏헤어": 1,
+    "싱가푸라": 6,
+    "통키니즈": 7,
+    "아메리칸 숏헤어": 1,
+    "터키시앙고라": 1,
+    "벵갈": 1
+   }
+  },
+  {
+   "slug": "cat-breeds-families-ko",
+   "text": "가족에게 가장 좋은 고양이 품종은?",
+   "status": "active",
+   "cat": "animals-cats",
+   "kind": "cat",
+   "weeks": [
+    "2026-10-25",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "answers": 66,
+   "withLife": 1,
+   "counts": {
+    "랙돌": 64,
+    "메인쿤": 46,
+    "브리티시 숏헤어": 48,
+    "버만": 11,
+    "코리안 숏헤어": 46,
+    "아비시니안": 8,
+    "페르시안": 14,
+    "스코티시 폴드": 12,
+    "아메리칸 숏헤어": 22,
+    "노르웨이 숲고양이": 2,
+    "러시안 블루": 35,
+    "버미즈": 4,
+    "시베리안": 1,
+    "발리네즈": 2,
+    "벵갈": 4,
+    "샴": 10,
+    "데본 렉스": 4
+   }
+  },
+  {
+   "slug": "cats-best-general-2",
+   "text": "요즘 인기 많은 고양이 품종 뭐야?",
+   "status": "active",
+   "cat": "animals-cats",
+   "kind": "cat",
+   "weeks": [
+    "2026-10-25",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "answers": 66,
+   "withLife": 1,
+   "counts": {
+    "메인쿤": 40,
+    "랙돌": 55,
+    "페르시안": 52,
+    "엑조틱 숏헤어": 16,
+    "데본 렉스": 16,
+    "아비시니안": 16,
+    "브리티시 숏헤어": 49,
+    "시베리안": 11,
+    "아메리칸 숏헤어": 19,
+    "러시안 블루": 60,
+    "코리안 숏헤어": 47,
+    "버만": 1,
+    "스코티시 폴드": 38,
+    "샴": 24,
+    "벵갈": 15,
+    "히말라얀": 7,
+    "노르웨이 숲고양이": 7,
+    "셀커크렉스": 4,
+    "터키시앙고라": 3,
+    "미누에트": 1
+   }
+  },
+  {
+   "slug": "cat-breeds-apartments-ko",
+   "text": "아파트에서 키우기 좋은 고양이 품종은?",
+   "status": "retired",
+   "cat": "animals-cats",
+   "kind": "cat",
+   "weeks": [],
+   "answers": 0,
+   "withLife": 0,
+   "counts": {}
+  },
+  {
+   "slug": "pets-best-general",
+   "text": "관상어 처음 키울 때 좋은 물고기 추천해 줘",
+   "status": "active",
+   "cat": "animals-pets",
+   "kind": "small",
+   "weeks": [
+    "2026-10-25",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "answers": 65,
+   "withLife": 5,
+   "counts": {
+    "네온 테트라": 44,
+    "제브라 다니오": 40,
+    "구피": 63,
+    "플래티": 46,
+    "몰리": 16,
+    "코리도라스": 37,
+    "금붕어": 7,
+    "화이트 클라우드 마운틴 미노우": 4,
+    "베타": 1,
+    "체리새우": 1,
+    "아마노새우": 1
+   }
+  },
+  {
+   "slug": "pets-best-general-2",
+   "text": "키우기 좋은 앵무새 종류 뭐 있어?",
+   "status": "active",
+   "cat": "animals-pets",
+   "kind": "small",
+   "weeks": [
+    "2026-10-25",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "answers": 66,
+   "withLife": 50,
+   "counts": {
+    "사랑앵무": 66,
+    "모란앵무": 62,
+    "코카틸": 65,
+    "코뉴어": 39,
+    "아마존앵무": 11,
+    "회색앵무": 13,
+    "코카투": 7,
+    "퀘이커앵무": 17,
+    "버크앵무": 8,
+    "마카우": 3,
+    "세네갈앵무": 3,
+    "사자나미": 3,
+    "패럿렛": 1
+   }
+  },
+  {
+   "slug": "low-maintenance-pets-ko",
+   "text": "손이 가장 적게 가는 반려동물은?",
+   "status": "retired",
+   "cat": "animals-pets",
+   "kind": "small",
+   "weeks": [
+    "2026-10-25"
+   ],
+   "answers": 8,
+   "withLife": 3,
+   "counts": {
+    "체리새우": 1,
+    "구피": 2
+   }
+  },
+  {
+   "slug": "small-pets-beginners-ko",
+   "text": "초보자에게 가장 좋은 소형 반려동물은?",
+   "status": "retired",
+   "cat": "animals-pets",
+   "kind": "small",
+   "weeks": [
+    "2026-10-25"
+   ],
+   "answers": 8,
+   "withLife": 6,
+   "counts": {
+    "금붕어": 3,
+    "구피": 1,
+    "푸들": 1,
+    "말티즈": 1,
+    "시추": 1
+   }
+  },
+  {
+   "slug": "exotic-pets-easiest-care-ko",
+   "text": "키우기 가장 쉬운 이색 반려동물은?",
+   "status": "retired",
+   "cat": "animals-pets",
+   "kind": "small",
+   "weeks": [
+    "2026-10-25"
+   ],
+   "answers": 8,
+   "withLife": 5,
+   "counts": {
+    "구피": 1
+   }
+  }
+ ],
+ "animals": [
+  {
+   "ko": "푸들",
+   "en": "Poodle",
+   "kind": "dog",
+   "life": {
+    "ko": "푸들",
+    "en": "Poodle",
+    "kind": "dog",
+    "min": 10,
+    "max": 18,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/poodle-toy/",
+    "quote": "Life Expectancy: 10-18 years",
+    "note": "AKC는 토이·미니어처·스탠다드 모두 10-18년으로 표기, 대표로 토이 페이지 인용"
+   },
+   "genrank": [
+    {
+     "id": "f1de9026-a24e-489b-a56d-5aaf59234952",
+     "slug": "푸들",
+     "name": "푸들"
+    },
+    {
+     "id": "aaf7cb27-2184-4129-9ec1-58452ba3789a",
+     "slug": "푸들-토이-미니어처",
+     "name": "푸들 (토이 / 미니어처)"
+    },
+    {
+     "id": "7d602cdb-3e1f-4d3e-afb3-9aaeddc8e2a6",
+     "slug": "푸들-스탠다드-미니어처",
+     "name": "푸들(스탠다드·미니어처)"
+    },
+    {
+     "id": "4a5d1a04-e66a-4a0c-aa4d-19f428a76bb2",
+     "slug": "푸들-토이-미니언처-스탠다드",
+     "name": "푸들 (토이, 미니언처, 스탠다드)"
+    }
+   ],
+   "recs": 279,
+   "recsWithLife": 4,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 35,
+    "dog-breeds-families-ko": 52,
+    "dog-breeds-easiest-train-ko": 61,
+    "dogs-best-general": 65,
+    "dogs-best-general-3": 65,
+    "small-pets-beginners-ko": 1
+   },
+   "quotes": [
+    {
+     "text": "- 수명과 건강: 품종마다 유전적 질병이 다르므로 분양 전 부모견의 건강검진 기록을 확인하는 것이 좋습니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-01",
+     "q": "dog-breeds-families-ko"
+    },
+    {
+     "text": "품종별 자세한 건강 정보는 Royal Canin KR의 품종별 반려견 기대 수명 안내 에서 확인할 수 있습니다.",
+     "model": "serpapi/google-ai-overview",
+     "week": "2026-11-08",
+     "q": "dog-breeds-families-ko"
+    },
+    {
+     "text": "- 수명과 비용: 대형견은 수명이 상대적으로 짧은 편이고, 품종에 따라 건강 문제와 치료비가 다를 수 있습니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-15",
+     "q": "dog-breeds-families-ko"
+    },
+    {
+     "text": "입양 전 점검 사항: 경제적 여력, 하루 최소 산책 시간 확보, 가족 구성원 전체의 동의, 그리고 반려견의 평균 수명에 대한 책임감 등을 반드시 확인해야 합니다.[4]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-11-22",
+     "q": "dog-breeds-families-ko"
+    }
+   ]
+  },
+  {
+   "ko": "비숑 프리제",
+   "en": "Bichon Frise",
+   "kind": "dog",
+   "life": {
+    "ko": "비숑 프리제",
+    "en": "Bichon Frise",
+    "kind": "dog",
+    "min": 14,
+    "max": 15,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/bichon-frise/",
+    "quote": "Life Expectancy: 14-15 years"
+   },
+   "genrank": [
+    {
+     "id": "9ecf3b5f-07fb-4f5c-bace-da7057f9695f",
+     "slug": "비숑-프리제",
+     "name": "비숑 프리제"
+    }
+   ],
+   "recs": 249,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 59,
+    "dog-breeds-families-ko": 51,
+    "dog-breeds-easiest-train-ko": 11,
+    "dogs-best-general": 66,
+    "dogs-best-general-3": 62
+   },
+   "quotes": []
+  },
+  {
+   "ko": "말티즈",
+   "en": "Maltese",
+   "kind": "dog",
+   "life": {
+    "ko": "말티즈",
+    "en": "Maltese",
+    "kind": "dog",
+    "min": 12,
+    "max": 15,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/maltese/",
+    "quote": "Life Expectancy: 12-15 years"
+   },
+   "genrank": [
+    {
+     "id": "33720d84-dc9d-4f8d-a3a6-fd6191868ca3",
+     "slug": "말티즈",
+     "name": "말티즈"
+    }
+   ],
+   "recs": 238,
+   "recsWithLife": 3,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 62,
+    "dog-breeds-families-ko": 32,
+    "dog-breeds-easiest-train-ko": 12,
+    "dogs-best-general": 66,
+    "dogs-best-general-3": 65,
+    "small-pets-beginners-ko": 1
+   },
+   "quotes": [
+    {
+     "text": "품종별 자세한 건강 정보는 Royal Canin KR의 품종별 반려견 기대 수명 안내 에서 확인할 수 있습니다.",
+     "model": "serpapi/google-ai-overview",
+     "week": "2026-11-08",
+     "q": "dog-breeds-families-ko"
+    },
+    {
+     "text": "입양 전 점검 사항: 경제적 여력, 하루 최소 산책 시간 확보, 가족 구성원 전체의 동의, 그리고 반려견의 평균 수명에 대한 책임감 등을 반드시 확인해야 합니다.[4]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-11-22",
+     "q": "dog-breeds-families-ko"
+    },
+    {
+     "text": "[6] [강아지 품종 고르는 기준과 인기 순위, 견종별 수명과 병원비까지](https://blog.naver.com/youra830316/224376643911)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-11-08",
+     "q": "dogs-best-general-3"
+    }
+   ]
+  },
+  {
+   "ko": "시추",
+   "en": "Shih Tzu",
+   "kind": "dog",
+   "life": {
+    "ko": "시추",
+    "en": "Shih Tzu",
+    "kind": "dog",
+    "min": 10,
+    "max": 18,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/shih-tzu/",
+    "quote": "Life Expectancy: 10-18 years"
+   },
+   "genrank": [
+    {
+     "id": "c2f59da0-77fb-4487-ba15-ec66857e4bf0",
+     "slug": "시추",
+     "name": "시추"
+    }
+   ],
+   "recs": 200,
+   "recsWithLife": 3,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 62,
+    "dog-breeds-families-ko": 34,
+    "dog-breeds-easiest-train-ko": 4,
+    "dogs-best-general": 52,
+    "dogs-best-general-3": 47,
+    "small-pets-beginners-ko": 1
+   },
+   "quotes": [
+    {
+     "text": "[1] [강아지 품종 고르는 기준과 인기 순위, 견종별 수명과 병원비까지](https://blog.naver.com/youra830316/224376643911)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-11-15",
+     "q": "dogs-best-general-3"
+    },
+    {
+     "text": "[1] [강아지 품종 고르는 기준과 인기 순위, 견종별 수명과 병원비까지](https://blog.naver.com/youra830316/224376643911)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-11-22",
+     "q": "dogs-best-general-3"
+    },
+    {
+     "text": "[1] [강아지 품종 고르는 기준과 인기 순위, 견종별 수명과 병원비까지](https://blog.naver.com/youra830316/224376643911)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-12-13",
+     "q": "dogs-best-general-3"
+    }
+   ]
+  },
+  {
+   "ko": "골든 리트리버",
+   "en": "Golden Retriever",
+   "kind": "dog",
+   "life": {
+    "ko": "골든 리트리버",
+    "en": "Golden Retriever",
+    "kind": "dog",
+    "min": 10,
+    "max": 12,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/golden-retriever/",
+    "quote": "Life Expectancy: 10-12 years"
+   },
+   "genrank": [
+    {
+     "id": "ffbd586b-be8c-45dc-a2dc-192a89b9785e",
+     "slug": "골든-리트리버",
+     "name": "골든 리트리버"
+    }
+   ],
+   "recs": 199,
+   "recsWithLife": 6,
+   "questions": {
+    "dog-breeds-families-ko": 60,
+    "dog-breeds-easiest-train-ko": 63,
+    "dogs-best-general-2": 56,
+    "dogs-best-general-3": 20
+   },
+   "quotes": [
+    {
+     "text": "- 수명과 건강: 품종마다 유전적 질병이 다르므로 분양 전 부모견의 건강검진 기록을 확인하는 것이 좋습니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-01",
+     "q": "dog-breeds-families-ko"
+    },
+    {
+     "text": "품종별 특징 완벽 비교표까지](https://www.google.com/goto?url=CAESawHEIkXXczSRPJwytpfJTY2F-dkfkOhHEf_SubYWN6Nmt1e5AxygAZggFF4tayV-S-z-XS-HCfg8vGX6ubcXn-WgP0Ef3lOcQ6SFwkQ6cCS",
+     "model": "serpapi/google-ai-mode",
+     "week": "2026-11-08",
+     "q": "dog-breeds-families-ko"
+    },
+    {
+     "text": "- 수명과 비용: 대형견은 수명이 상대적으로 짧은 편이고, 품종에 따라 건강 문제와 치료비가 다를 수 있습니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-15",
+     "q": "dog-breeds-families-ko"
+    },
+    {
+     "text": "입양 전 점검 사항: 경제적 여력, 하루 최소 산책 시간 확보, 가족 구성원 전체의 동의, 그리고 반려견의 평균 수명에 대한 책임감 등을 반드시 확인해야 합니다.[4]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-11-22",
+     "q": "dog-breeds-families-ko"
+    },
+    {
+     "text": "[1] [대형견 종류 성격 장단점 총정리 : 네이버 블로그](https://www.google.com/goto?url=CAESagHEIkXXf_t6jQwc1r4YFmi3XW0p7cSnlzDl5Ec8VFft-eYc2xWYgUkiRsLpOMccVOdBf5K9_jVyTVqegr3exCn2tT",
+     "model": "serpapi/google-ai-mode",
+     "week": "2026-11-22",
+     "q": "dogs-best-general-2"
+    },
+    {
+     "text": "[1] [강아지 품종 고르는 기준과 인기 순위, 견종별 수명과 병원비까지](https://blog.naver.com/youra830316/224376643911)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-11-15",
+     "q": "dogs-best-general-3"
+    }
+   ]
+  },
+  {
+   "ko": "랙돌",
+   "en": "Ragdoll",
+   "kind": "cat",
+   "life": {
+    "ko": "랙돌",
+    "en": "Ragdoll",
+    "kind": "cat",
+    "min": 11,
+    "max": 13,
+    "source": "PDSA (UK veterinary charity)",
+    "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/kittens-cats/ragdoll",
+    "quote": "Average lifespan 11-13 years"
+   },
+   "genrank": [
+    {
+     "id": "8c43bc11-eb6c-4924-853f-1026501821d5",
+     "slug": "랙돌",
+     "name": "랙돌"
+    }
+   ],
+   "recs": 185,
+   "recsWithLife": 1,
+   "questions": {
+    "cat-breeds-affectionate-ko": 66,
+    "cat-breeds-families-ko": 64,
+    "cats-best-general-2": 55
+   },
+   "quotes": [
+    {
+     "text": "[4] [렉돌 고양이 성격 및 랙돌 고양이 수명 분양 가격 털빠짐](https://blog.naver.com/ryuys0826/224476545865)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-11-22",
+     "q": "cat-breeds-affectionate-ko"
+    }
+   ]
+  },
+  {
+   "ko": "래브라도 리트리버",
+   "en": "Labrador Retriever",
+   "kind": "dog",
+   "life": {
+    "ko": "래브라도 리트리버",
+    "en": "Labrador Retriever",
+    "kind": "dog",
+    "min": 11,
+    "max": 13,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/labrador-retriever/",
+    "quote": "Life Expectancy: 11-13 years"
+   },
+   "genrank": [
+    {
+     "id": "9d969a71-0fce-4419-9e84-1735fdd2f669",
+     "slug": "래브라도-리트리버",
+     "name": "래브라도 리트리버"
+    }
+   ],
+   "recs": 164,
+   "recsWithLife": 1,
+   "questions": {
+    "dog-breeds-families-ko": 46,
+    "dog-breeds-easiest-train-ko": 61,
+    "dogs-best-general-2": 52,
+    "dogs-best-general-3": 5
+   },
+   "quotes": [
+    {
+     "text": "[1] [대형견 종류 성격 장단점 총정리 : 네이버 블로그](https://www.google.com/goto?url=CAESagHEIkXXf_t6jQwc1r4YFmi3XW0p7cSnlzDl5Ec8VFft-eYc2xWYgUkiRsLpOMccVOdBf5K9_jVyTVqegr3exCn2tT",
+     "model": "serpapi/google-ai-mode",
+     "week": "2026-11-22",
+     "q": "dogs-best-general-2"
+    }
+   ]
+  },
+  {
+   "ko": "러시안 블루",
+   "en": "Russian Blue",
+   "kind": "cat",
+   "life": {
+    "ko": "러시안 블루",
+    "en": "Russian Blue",
+    "kind": "cat",
+    "min": 15,
+    "max": 20,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/russian-blue",
+    "quote": "Russian Blue cats have a long lifespan of 15–20 years"
+   },
+   "genrank": [
+    {
+     "id": "fd470bee-0fd8-42e2-a732-07dbdfcd48a3",
+     "slug": "러시안-블루",
+     "name": "러시안 블루"
+    }
+   ],
+   "recs": 152,
+   "recsWithLife": 1,
+   "questions": {
+    "cats-best-general": 49,
+    "cat-breeds-affectionate-ko": 8,
+    "cat-breeds-families-ko": 35,
+    "cats-best-general-2": 60
+   },
+   "quotes": [
+    {
+     "text": "털 빠짐이 적은 품종을 고려할 때, 러시안 블루는 털 빠짐이 적을 뿐만 아니라 유전 질환이 적고 수명이 긴 편이라는 장점이 있습니다.[10]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-10-25",
+     "q": "cats-best-general"
+    }
+   ]
+  },
+  {
+   "ko": "샴",
+   "en": "Siamese",
+   "kind": "cat",
+   "life": {
+    "ko": "샴",
+    "en": "Siamese",
+    "kind": "cat",
+    "min": 11,
+    "max": 15,
+    "source": "PDSA (UK veterinary charity)",
+    "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/kittens-cats/siamese",
+    "quote": "Average lifespan 11-15 years"
+   },
+   "genrank": [
+    {
+     "id": "c7336b8f-d182-40de-80f5-1588ca598564",
+     "slug": "샴",
+     "name": "샴"
+    }
+   ],
+   "recs": 140,
+   "recsWithLife": 0,
+   "questions": {
+    "cats-best-general": 49,
+    "cat-breeds-affectionate-ko": 57,
+    "cat-breeds-families-ko": 10,
+    "cats-best-general-2": 24
+   },
+   "quotes": []
+  },
+  {
+   "ko": "메인쿤",
+   "en": "Maine Coon",
+   "kind": "cat",
+   "life": {
+    "ko": "메인쿤",
+    "en": "Maine Coon",
+    "kind": "cat",
+    "min": 12,
+    "max": 15,
+    "source": "PDSA (UK veterinary charity)",
+    "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/kittens-cats/maine-coon",
+    "quote": "Average lifespan 12-15 years"
+   },
+   "genrank": [
+    {
+     "id": "69178266-db79-4680-bf0b-eaf8926c8269",
+     "slug": "메인쿤",
+     "name": "메인쿤"
+    }
+   ],
+   "recs": 137,
+   "recsWithLife": 0,
+   "questions": {
+    "cat-breeds-affectionate-ko": 51,
+    "cat-breeds-families-ko": 46,
+    "cats-best-general-2": 40
+   },
+   "quotes": []
+  },
+  {
+   "ko": "코리안 숏헤어",
+   "en": "Korean Shorthair",
+   "kind": "cat",
+   "life": {
+    "ko": "코리안 숏헤어",
+    "en": "Korean Shorthair",
+    "kind": "cat",
+    "min": null,
+    "max": null,
+    "source": null,
+    "url": null,
+    "quote": null,
+    "note": "출처 못 찾음 (믿을 만한 품종별 수명 자료 없음)"
+   },
+   "genrank": [
+    {
+     "id": "586562b0-a3b0-4ae3-a028-80c3ac1d35bf",
+     "slug": "코리안-숏헤어",
+     "name": "코리안 숏헤어"
+    }
+   ],
+   "recs": 104,
+   "recsWithLife": 0,
+   "questions": {
+    "cat-breeds-affectionate-ko": 11,
+    "cat-breeds-families-ko": 46,
+    "cats-best-general-2": 47
+   },
+   "quotes": []
+  },
+  {
+   "ko": "브리티시 숏헤어",
+   "en": "British Shorthair",
+   "kind": "cat",
+   "life": {
+    "ko": "브리티시 숏헤어",
+    "en": "British Shorthair",
+    "kind": "cat",
+    "min": 12,
+    "max": 20,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/british-shorthair",
+    "quote": "The average lifespan of the British Shorthair is a robust 12–20 years."
+   },
+   "genrank": [
+    {
+     "id": "57b64122-fa25-4ac7-8de2-0fa284e1160e",
+     "slug": "브리티시-숏헤어",
+     "name": "브리티시 숏헤어"
+    }
+   ],
+   "recs": 97,
+   "recsWithLife": 0,
+   "questions": {
+    "cat-breeds-families-ko": 48,
+    "cats-best-general-2": 49
+   },
+   "quotes": []
+  },
+  {
+   "ko": "데본 렉스",
+   "en": "Devon Rex",
+   "kind": "cat",
+   "life": {
+    "ko": "데본 렉스",
+    "en": "Devon Rex",
+    "kind": "cat",
+    "min": 9,
+    "max": 15,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/devon-rex",
+    "quote": "an average lifespan of 9–15 years"
+   },
+   "genrank": [
+    {
+     "id": "5609ff87-df0b-4611-9250-0aca5e964e36",
+     "slug": "데본-렉스",
+     "name": "데본 렉스"
+    }
+   ],
+   "recs": 94,
+   "recsWithLife": 0,
+   "questions": {
+    "cats-best-general": 64,
+    "cat-breeds-affectionate-ko": 10,
+    "cat-breeds-families-ko": 4,
+    "cats-best-general-2": 16
+   },
+   "quotes": []
+  },
+  {
+   "ko": "보더 콜리",
+   "en": "Border Collie",
+   "kind": "dog",
+   "life": {
+    "ko": "보더 콜리",
+    "en": "Border Collie",
+    "kind": "dog",
+    "min": 12,
+    "max": 15,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/border-collie/",
+    "quote": "Life Expectancy: 12-15 years"
+   },
+   "genrank": [
+    {
+     "id": "849db0bc-35a6-4d10-b2e5-d5ea44a87361",
+     "slug": "보더-콜리",
+     "name": "보더 콜리"
+    }
+   ],
+   "recs": 89,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 1,
+    "dog-breeds-families-ko": 9,
+    "dog-breeds-easiest-train-ko": 56,
+    "dogs-best-general-2": 23
+   },
+   "quotes": []
+  },
+  {
+   "ko": "포메라니안",
+   "en": "Pomeranian",
+   "kind": "dog",
+   "life": {
+    "ko": "포메라니안",
+    "en": "Pomeranian",
+    "kind": "dog",
+    "min": 12,
+    "max": 16,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/pomeranian/",
+    "quote": "Life Expectancy: 12-16 years"
+   },
+   "genrank": [
+    {
+     "id": "e31075e8-0c4f-4f01-b219-e58af6f17764",
+     "slug": "포메라니안",
+     "name": "포메라니안"
+    }
+   ],
+   "recs": 88,
+   "recsWithLife": 1,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 17,
+    "dog-breeds-families-ko": 5,
+    "dog-breeds-easiest-train-ko": 2,
+    "dogs-best-general-3": 64
+   },
+   "quotes": [
+    {
+     "text": "[1] [강아지 품종 고르는 기준과 인기 순위, 견종별 수명과 병원비까지](https://blog.naver.com/youra830316/224376643911)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-12-06",
+     "q": "dogs-best-general-3"
+    }
+   ]
+  },
+  {
+   "ko": "스코티시 폴드",
+   "en": "Scottish Fold",
+   "kind": "cat",
+   "life": {
+    "ko": "스코티시 폴드",
+    "en": "Scottish Fold",
+    "kind": "cat",
+    "min": 12,
+    "max": 15,
+    "source": "Royal Canin",
+    "url": "https://www.royalcanin.com/us/cats/breeds/scottish-fold",
+    "quote": "Avg life expectancy: 12-15 years",
+    "note": "WebMD는 14~16년"
+   },
+   "genrank": [
+    {
+     "id": "bed06f6f-1921-47d5-8630-cef35e6ea6b7",
+     "slug": "스코티시-폴드",
+     "name": "스코티시 폴드"
+    }
+   ],
+   "recs": 82,
+   "recsWithLife": 1,
+   "questions": {
+    "cat-breeds-affectionate-ko": 32,
+    "cat-breeds-families-ko": 12,
+    "cats-best-general-2": 38
+   },
+   "quotes": [
+    {
+     "text": "[4] [렉돌 고양이 성격 및 랙돌 고양이 수명 분양 가격 털빠짐](https://blog.naver.com/ryuys0826/224476545865)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-11-22",
+     "q": "cat-breeds-affectionate-ko"
+    }
+   ]
+  },
+  {
+   "ko": "페르시안",
+   "en": "Persian",
+   "kind": "cat",
+   "life": {
+    "ko": "페르시안",
+    "en": "Persian",
+    "kind": "cat",
+    "min": 10,
+    "max": 13,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/persian",
+    "quote": "Persian cats have a lifespan averaging 10–13 years."
+   },
+   "genrank": [
+    {
+     "id": "7d08412a-55d0-48a7-9bbd-63d6a04eddda",
+     "slug": "페르시안",
+     "name": "페르시안"
+    }
+   ],
+   "recs": 76,
+   "recsWithLife": 0,
+   "questions": {
+    "cat-breeds-affectionate-ko": 10,
+    "cat-breeds-families-ko": 14,
+    "cats-best-general-2": 52
+   },
+   "quotes": []
+  },
+  {
+   "ko": "요크셔테리어",
+   "en": "Yorkshire Terrier",
+   "kind": "dog",
+   "life": {
+    "ko": "요크셔테리어",
+    "en": "Yorkshire Terrier",
+    "kind": "dog",
+    "min": 11,
+    "max": 15,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/yorkshire-terrier/",
+    "quote": "Life Expectancy: 11-15 years"
+   },
+   "genrank": [
+    {
+     "id": "5b2d36c2-9d4d-424b-89d6-b2823415597f",
+     "slug": "요크셔테리어",
+     "name": "요크셔테리어"
+    }
+   ],
+   "recs": 68,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 10,
+    "dog-breeds-easiest-train-ko": 1,
+    "dogs-best-general": 49,
+    "dogs-best-general-3": 8
+   },
+   "quotes": []
+  },
+  {
+   "ko": "아비시니안",
+   "en": "Abyssinian",
+   "kind": "cat",
+   "life": {
+    "ko": "아비시니안",
+    "en": "Abyssinian",
+    "kind": "cat",
+    "min": 9,
+    "max": 13,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/abyssinian",
+    "quote": "Abyssinians have an expected lifespan of 9–13 years"
+   },
+   "genrank": [
+    {
+     "id": "452e2eb8-5aba-43ec-8fae-b5b68290d937",
+     "slug": "아비시니안",
+     "name": "아비시니안"
+    }
+   ],
+   "recs": 68,
+   "recsWithLife": 0,
+   "questions": {
+    "cats-best-general": 17,
+    "cat-breeds-affectionate-ko": 27,
+    "cat-breeds-families-ko": 8,
+    "cats-best-general-2": 16
+   },
+   "quotes": []
+  },
+  {
+   "ko": "구피",
+   "en": "Guppy",
+   "kind": "fish",
+   "life": {
+    "ko": "구피",
+    "en": "Guppy",
+    "kind": "fish",
+    "min": 2,
+    "max": 3,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/fish/guppy-fish-care-sheet",
+    "quote": "Most guppies live between two and three years with proper care."
+   },
+   "genrank": [
+    {
+     "id": "a87c0148-c906-4edf-bc2a-3fcd3803f457",
+     "slug": "구피",
+     "name": "구피"
+    }
+   ],
+   "recs": 67,
+   "recsWithLife": 4,
+   "questions": {
+    "pets-best-general": 63,
+    "low-maintenance-pets-ko": 2,
+    "small-pets-beginners-ko": 1,
+    "exotic-pets-easiest-care-ko": 1
+   },
+   "quotes": [
+    {
+     "text": "성어는 약 $3 \\sim 5\\mathrm{cm}$이며 평균 수명은 약 $1 \\sim 3$년으로 소개됩니다.",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-11-01",
+     "q": "pets-best-general"
+    },
+    {
+     "text": "주의: 수명은 약 2년 전후로 짧은 편.",
+     "model": "serpapi/bing-copilot",
+     "week": "2026-11-15",
+     "q": "pets-best-general"
+    },
+    {
+     "text": "수명이 비교적 길고 환경 적응력이 뛰어납니다.",
+     "model": "google/gemini-3.5-flash-lite",
+     "week": "2026-12-20",
+     "q": "pets-best-general"
+    },
+    {
+     "text": "장수풍뎅이 ★☆☆☆☆ 1 먹이·환경 단순 수명 짧음(1–2년) 1",
+     "model": "serpapi/bing-copilot",
+     "week": "2026-10-25",
+     "q": "small-pets-beginners-ko"
+    }
+   ]
+  },
+  {
+   "ko": "사랑앵무",
+   "en": "Budgerigar",
+   "kind": "bird",
+   "life": {
+    "ko": "사랑앵무",
+    "en": "Budgerigar",
+    "kind": "bird",
+    "min": 6,
+    "max": 10,
+    "source": "VCA Animal Hospitals",
+    "url": "https://vcahospitals.com/know-your-pet/budgies---general",
+    "quote": "Average: 6 to 10 years",
+    "aliases": [
+     "잉꼬"
+    ]
+   },
+   "genrank": [
+    {
+     "id": "41474ddc-b204-4c2e-9100-44aa7d7bc9f5",
+     "slug": "사랑앵무",
+     "name": "사랑앵무"
+    }
+   ],
+   "recs": 66,
+   "recsWithLife": 23,
+   "questions": {
+    "pets-best-general-2": 66
+   },
+   "quotes": [
+    {
+     "text": "수명: 7~12년",
+     "model": "google/gemini-3.6-flash",
+     "week": "2026-10-25",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 수명: 소형/중형 앵무새도 평균 10년\\~15년 이상 살기 때문에 오랜 시간 가족처럼 책임질 수 있는지 고민해봐야 해요.",
+     "model": "serpapi/google-ai-mode",
+     "week": "2026-10-25",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 수명: 사랑앵무·왕관앵무는 대략 10~20년, 회색앵무·아마존앵무는 30~50년 이상 살 수 있어 장기 책임이 큽니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-01",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명: 소형 앵무도 10년~15년, 중형 앵무는 15년~25년 이상 사므로 장기적인 책임감이 필요합니다.",
+     "model": "google/gemini-3.6-flash",
+     "week": "2026-11-01",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 크기: 약 16 \\~ 18cm / 수명: 약 5 \\~ 10년",
+     "model": "serpapi/google-ai-mode",
+     "week": "2026-11-01",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "몸집이 작고 가격이 저렴하며, 수명은 대략 10년 안팎입니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-08",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명: 7~10년",
+     "model": "google/gemini-3.6-flash",
+     "week": "2026-11-08",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "[7] [앵무새 종류 사랑앵무 키우기, 잉꼬새 지능과 수명 먹이 관리와 용품 사육 방법](https://blog.naver.com/yourns/224409054922)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-11-08",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명은 대략 5~10년 정도이고, 말을 따라 하기도 합니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-15",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "보통 수명은 약 7~15년으로 안내됩니다.",
+     "model": "openai/gpt-6-luna",
+     "week": "2026-11-15",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명은 대략 10년 안팎입니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-22",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "[4] [키우기 쉬운 앵무새종류 수명 지능 새장 용품 분양 산책 : 네이버 블로그](https://www.google.com/goto?url=CAESaAHEIkXXYi7Uh2NU2x4QrDrvl4vAKawZ8MU1Xr_KlDR5FfeZKqFSi6esSZ82e7lmsBkLTvoIjqNJS",
+     "model": "serpapi/google-ai-mode",
+     "week": "2026-11-22",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명은 대략 5~10년 정도다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-29",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명: 소형/중형 앵무새도 보통 10년~20년 이상 함께 살아야 하는 반려동물입니다.",
+     "model": "google/gemini-3.5-flash-lite",
+     "week": "2026-11-29",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명은 대략 5~10년입니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-06",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "반대로 왕관앵무보다 큰 중대형 앵무새는 소리·관심 요구·긴 수명 때문에 초보자에게 부담이 클 수 있어요.",
+     "model": "openai/gpt-6-luna",
+     "week": "2026-12-06",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "[4] [퀘이커 앵무새 키우기 퀘이커앵무 지능 수명 새키우기 특징](https://blog.naver.com/blue_bells82/224402744754)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-12-06",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "몸집이 작고 가격이 저렴하며, 수명은 보통 5~10년입니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-13",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "대형 앵무새(예: 아마존앵무, 회색앵무)는 지능과 소음, 긴 수명(수십 년) 때문에 전문적인 지식과 장기적인 책임감이 필요하여 초보자에게는 어려울 수 있습니다.[2] [4]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-12-13",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명은 보통 5~10년 정도 처음 키우는 사람, 공간이 좁은 집",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-20",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명: 약 5~10년 이상",
+     "model": "google/gemini-3.5-flash-lite",
+     "week": "2026-12-20",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 사랑앵무(잉꼬): 소형종으로 케어 난이도가 비교적 낮아 입문용으로 자주 거론되며, 수명은 보통 7~8년 안팎으로 안내됩니다.",
+     "model": "serpapi/google-ai-overview",
+     "week": "2026-12-20",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "대형 앵무새(예: 마카우, 회색앵무)는 지능이 높지만 큰 체구와 긴 수명, 강한 소리 등으로 인해 전문적인 지식과 환경적 조건이 필요합니다.[3] [4]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-12-20",
+     "q": "pets-best-general-2"
+    }
+   ]
+  },
+  {
+   "ko": "코카틸",
+   "en": "Cockatiel",
+   "kind": "bird",
+   "life": {
+    "ko": "코카틸",
+    "en": "Cockatiel",
+    "kind": "bird",
+    "min": 10,
+    "max": 14,
+    "source": "VCA Animal Hospitals",
+    "url": "https://vcahospitals.com/know-your-pet/cockatiels---general-information",
+    "quote": "Life span: 10 to 14 years (maximum 24 years)",
+    "aliases": [
+     "왕관앵무"
+    ],
+    "note": "PetMD는 15~25년"
+   },
+   "genrank": [
+    {
+     "id": "f96d57aa-3c7d-4bd2-a9a6-885a9ad7baf1",
+     "slug": "코카틸",
+     "name": "코카틸"
+    },
+    {
+     "id": "619d8ebf-0d0d-44db-a046-80de2462eee2",
+     "slug": "코카티엘-왕관앵무",
+     "name": "코카티엘(왕관앵무)"
+    },
+    {
+     "id": "ee814a65-0eb8-4fb1-b1a9-cc10483addf2",
+     "slug": "왕관앵무-코카틸-cockatiel",
+     "name": "왕관앵무(코카틸, cockatiel)"
+    }
+   ],
+   "recs": 65,
+   "recsWithLife": 18,
+   "questions": {
+    "pets-best-general-2": 65
+   },
+   "quotes": [
+    {
+     "text": "수명: 15~20년",
+     "model": "google/gemini-3.6-flash",
+     "week": "2026-10-25",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 수명: 소형/중형 앵무새도 평균 10년\\~15년 이상 살기 때문에 오랜 시간 가족처럼 책임질 수 있는지 고민해봐야 해요.",
+     "model": "serpapi/google-ai-mode",
+     "week": "2026-10-25",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 수명: 사랑앵무·왕관앵무는 대략 10~20년, 회색앵무·아마존앵무는 30~50년 이상 살 수 있어 장기 책임이 큽니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-01",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 크기: 약 28 \\~ 32cm / 수명: 약 15 \\~ 20년",
+     "model": "serpapi/google-ai-mode",
+     "week": "2026-11-01",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "[5] [퀘이커 앵무새 키우기 퀘이커앵무 지능 수명 새키우기 특징](https://blog.naver.com/blue_bells82/224402744754)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-11-01",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명: 15~20년",
+     "model": "google/gemini-3.6-flash",
+     "week": "2026-11-08",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명은 종과 건강·환경에 따라 차이가 크지만, 버지와 왕관앵무도 여러 해 함께할 수 있어요.",
+     "model": "openai/gpt-6-luna",
+     "week": "2026-11-08",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 수명: 소형 앵무새도 10\\~15년 이상 살기 때문에 오랜 시간 책임지고 돌볼 수 있는지 생각해야 합니다.",
+     "model": "serpapi/google-ai-mode",
+     "week": "2026-11-08",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명은 약 10~15년으로 안내되지만 개체와 사육 환경에 따라 달라요.",
+     "model": "openai/gpt-6-luna",
+     "week": "2026-11-15",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 수명: 소형 앵무새도 10년 이상 삽니다.",
+     "model": "serpapi/google-ai-mode",
+     "week": "2026-11-22",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 수명과 책임: 회색앵무나 코카투는 수십 년을 함께해야 하므로 신중히 결정하세요.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-29",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명: 소형/중형 앵무새도 보통 10년~20년 이상 함께 살아야 하는 반려동물입니다.",
+     "model": "google/gemini-3.5-flash-lite",
+     "week": "2026-11-29",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "다른 대형 앵무보다 비교적 조용한 편이지만, 수명이 길 수 있어 오래 돌볼 준비가 필요해요.",
+     "model": "openai/gpt-6-luna",
+     "week": "2026-11-29",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "반대로 왕관앵무보다 큰 중대형 앵무새는 소리·관심 요구·긴 수명 때문에 초보자에게 부담이 클 수 있어요.",
+     "model": "openai/gpt-6-luna",
+     "week": "2026-12-06",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명은 15~20년 정도입니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-13",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "대형 앵무새(예: 아마존앵무, 회색앵무)는 지능과 소음, 긴 수명(수십 년) 때문에 전문적인 지식과 장기적인 책임감이 필요하여 초보자에게는 어려울 수 있습니다.[2] [4]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-12-13",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명: 약 15~20년 이상",
+     "model": "google/gemini-3.5-flash-lite",
+     "week": "2026-12-20",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "대형 앵무새(예: 마카우, 회색앵무)는 지능이 높지만 큰 체구와 긴 수명, 강한 소리 등으로 인해 전문적인 지식과 환경적 조건이 필요합니다.[3] [4]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-12-20",
+     "q": "pets-best-general-2"
+    }
+   ]
+  },
+  {
+   "ko": "모란앵무",
+   "en": "Lovebird",
+   "kind": "bird",
+   "life": {
+    "ko": "모란앵무",
+    "en": "Lovebird",
+    "kind": "bird",
+    "min": 10,
+    "max": 15,
+    "source": "VCA Animal Hospitals",
+    "url": "https://vcahospitals.com/know-your-pet/lovebirds---general",
+    "quote": "Average lifespan is 10–15 years"
+   },
+   "genrank": [
+    {
+     "id": "ae939200-4b8e-47de-8825-82bb20aaada6",
+     "slug": "모란앵무",
+     "name": "모란앵무"
+    }
+   ],
+   "recs": 62,
+   "recsWithLife": 13,
+   "questions": {
+    "pets-best-general-2": 62
+   },
+   "quotes": [
+    {
+     "text": "수명: 10~15년",
+     "model": "google/gemini-3.6-flash",
+     "week": "2026-10-25",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 크기: 약 14 \\~ 16cm / 수명: 약 10 \\~ 15년",
+     "model": "serpapi/google-ai-mode",
+     "week": "2026-11-01",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명: 10~15년",
+     "model": "google/gemini-3.6-flash",
+     "week": "2026-11-08",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명은 종과 건강·환경에 따라 차이가 크지만, 버지와 왕관앵무도 여러 해 함께할 수 있어요.",
+     "model": "openai/gpt-6-luna",
+     "week": "2026-11-08",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "[2] [모란앵무 앵무새 종류 키우기 수명은 몇년이나 살 수 있을까?](https://blog.naver.com/chestnuts_zip/224437022119)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-11-08",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명도 대략 15~20년으로 길 수 있어요.",
+     "model": "openai/gpt-6-luna",
+     "week": "2026-11-15",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "앵무새를 선택할 때는 크기, 소음, 활동량, 수명, 필요한 생활 공간 등을 종합적으로 고려해야 합니다.[1]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-11-15",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "[4] [키우기 쉬운 앵무새종류 수명 지능 새장 용품 분양 산책 : 네이버 블로그](https://www.google.com/goto?url=CAESaAHEIkXXYi7Uh2NU2x4QrDrvl4vAKawZ8MU1Xr_KlDR5FfeZKqFSi6esSZ82e7lmsBkLTvoIjqNJS",
+     "model": "serpapi/google-ai-mode",
+     "week": "2026-11-22",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "대형 앵무새(예: 아마존앵무, 회색앵무)는 지능과 소음, 긴 수명(수십 년) 때문에 전문적인 지식과 장기적인 책임감이 필요하여 초보자에게는 어려울 수 있습니다.[2] [4]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-12-13",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명: 약 10~15년",
+     "model": "google/gemini-3.5-flash-lite",
+     "week": "2026-12-20",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 퀘이커앵무: 중형종으로 말을 잘 배우고 사회성이 뛰어나나 성량이 크고 수명이 20~30년 수준으로 긴 편입니다.",
+     "model": "serpapi/google-ai-overview",
+     "week": "2026-12-20",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "[3] [모란앵무 수명 키우기, 지능이 정말 대단한 앵무새 종류](https://blog.naver.com/esallye/224329224216)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-12-20",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "대형 앵무새(예: 마카우, 회색앵무)는 지능이 높지만 큰 체구와 긴 수명, 강한 소리 등으로 인해 전문적인 지식과 환경적 조건이 필요합니다.[3] [4]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-12-20",
+     "q": "pets-best-general-2"
+    }
+   ]
+  },
+  {
+   "ko": "코니쉬 렉스",
+   "en": "Cornish Rex",
+   "kind": "cat",
+   "life": {
+    "ko": "코니쉬 렉스",
+    "en": "Cornish Rex",
+    "kind": "cat",
+    "min": 11,
+    "max": 15,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/cornish-rex",
+    "quote": "generally healthy with a lifespan of 11–15 years"
+   },
+   "genrank": [
+    {
+     "id": "6047f80f-488e-4e5f-999a-8a3a2867ef23",
+     "slug": "코니쉬-렉스",
+     "name": "코니쉬 렉스"
+    }
+   ],
+   "recs": 57,
+   "recsWithLife": 0,
+   "questions": {
+    "cats-best-general": 57
+   },
+   "quotes": []
+  },
+  {
+   "ko": "토이 푸들",
+   "en": "Toy Poodle",
+   "kind": "dog",
+   "life": {
+    "ko": "토이 푸들",
+    "en": "Toy Poodle",
+    "kind": "dog",
+    "min": 10,
+    "max": 18,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/poodle-toy/",
+    "quote": "Life Expectancy: 10-18 years"
+   },
+   "genrank": [
+    {
+     "id": "d6714c13-d082-468a-ae21-1ecafa1a89b0",
+     "slug": "토이-푸들",
+     "name": "토이 푸들"
+    }
+   ],
+   "recs": 51,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 33,
+    "dog-breeds-families-ko": 8,
+    "dog-breeds-easiest-train-ko": 6,
+    "dogs-best-general": 1,
+    "dogs-best-general-3": 3
+   },
+   "quotes": []
+  },
+  {
+   "ko": "스탠다드 푸들",
+   "en": "Standard Poodle",
+   "kind": "dog",
+   "life": {
+    "ko": "스탠다드 푸들",
+    "en": "Standard Poodle",
+    "kind": "dog",
+    "min": 10,
+    "max": 18,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/poodle-standard/",
+    "quote": "Life Expectancy: 10-18 years"
+   },
+   "genrank": [
+    {
+     "id": "826d6af7-c33d-4828-8dae-de8f292c5df0",
+     "slug": "스탠다드-푸들",
+     "name": "스탠다드 푸들"
+    }
+   ],
+   "recs": 50,
+   "recsWithLife": 0,
+   "questions": {
+    "dogs-best-general": 7,
+    "dogs-best-general-2": 43
+   },
+   "quotes": []
+  },
+  {
+   "ko": "버미즈",
+   "en": "Burmese",
+   "kind": "cat",
+   "life": {
+    "ko": "버미즈",
+    "en": "Burmese",
+    "kind": "cat",
+    "min": 10,
+    "max": 17,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/burmese",
+    "quote": "a lifespan averaging 10–17 years"
+   },
+   "genrank": [
+    {
+     "id": "302d67f9-0b60-4a68-a3c1-e7de74053a05",
+     "slug": "버미즈",
+     "name": "버미즈"
+    }
+   ],
+   "recs": 48,
+   "recsWithLife": 0,
+   "questions": {
+    "cats-best-general": 6,
+    "cat-breeds-affectionate-ko": 38,
+    "cat-breeds-families-ko": 4
+   },
+   "quotes": []
+  },
+  {
+   "ko": "플래티",
+   "en": "Platy",
+   "kind": "fish",
+   "life": {
+    "ko": "플래티",
+    "en": "Platy",
+    "kind": "fish",
+    "min": 2,
+    "max": 3,
+    "source": "WebMD",
+    "url": "https://www.webmd.com/pets/what-to-know-about-platies",
+    "quote": "the lifespan of a platy is about two to three years in captivity"
+   },
+   "genrank": [
+    {
+     "id": "7af1ebcf-4754-4b27-ad23-6062c65a4eb6",
+     "slug": "플래티-fish",
+     "name": "플래티"
+    }
+   ],
+   "recs": 46,
+   "recsWithLife": 0,
+   "questions": {
+    "pets-best-general": 46
+   },
+   "quotes": []
+  },
+  {
+   "ko": "네온 테트라",
+   "en": "Neon Tetra",
+   "kind": "fish",
+   "life": {
+    "ko": "네온 테트라",
+    "en": "Neon Tetra",
+    "kind": "fish",
+    "min": 2,
+    "max": 5,
+    "source": "Practical Fishkeeping",
+    "url": "https://www.practicalfishkeeping.co.uk/fishkeeping-answers/how-long-should-my-fish-live/",
+    "quote": "Neon tetras, lambchop rasboras and zebra danios should live something like 2-5 years",
+    "note": "관상어 전문지(취미 출처)"
+   },
+   "genrank": [
+    {
+     "id": "6eca6ff7-10d8-4c93-93c5-21ff42e00137",
+     "slug": "네온-테트라",
+     "name": "네온 테트라"
+    }
+   ],
+   "recs": 44,
+   "recsWithLife": 0,
+   "questions": {
+    "pets-best-general": 44
+   },
+   "quotes": []
+  },
+  {
+   "ko": "진돗개",
+   "en": "Korean Jindo Dog",
+   "kind": "dog",
+   "life": {
+    "ko": "진돗개",
+    "en": "Korean Jindo Dog",
+    "kind": "dog",
+    "min": 14,
+    "max": 15,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/korean-jindo-dog/",
+    "quote": "Life Expectancy: 14-15 years"
+   },
+   "genrank": [
+    {
+     "id": "159606dc-fd52-4271-953e-9334e4cb2e6c",
+     "slug": "진돗개",
+     "name": "진돗개"
+    }
+   ],
+   "recs": 42,
+   "recsWithLife": 0,
+   "questions": {
+    "dogs-best-general-2": 12,
+    "dogs-best-general-3": 30
+   },
+   "quotes": []
+  },
+  {
+   "ko": "아메리칸 숏헤어",
+   "en": "American Shorthair",
+   "kind": "cat",
+   "life": {
+    "ko": "아메리칸 숏헤어",
+    "en": "American Shorthair",
+    "kind": "cat",
+    "min": 15,
+    "max": 20,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/american-shorthair",
+    "quote": "an impressive lifespan of 15–20 years"
+   },
+   "genrank": [
+    {
+     "id": "6a65b7bb-d143-4414-bdd4-979e65efda7d",
+     "slug": "아메리칸-숏헤어",
+     "name": "아메리칸 숏헤어"
+    }
+   ],
+   "recs": 42,
+   "recsWithLife": 1,
+   "questions": {
+    "cat-breeds-affectionate-ko": 1,
+    "cat-breeds-families-ko": 22,
+    "cats-best-general-2": 19
+   },
+   "quotes": [
+    {
+     "text": "수명이 긴 편이라 아이들의 성장 과정을 함께하기 좋습니다.",
+     "model": "google/gemini-3.5-flash-lite",
+     "week": "2026-12-06",
+     "q": "cat-breeds-families-ko"
+    }
+   ]
+  },
+  {
+   "ko": "치와와",
+   "en": "Chihuahua",
+   "kind": "dog",
+   "life": {
+    "ko": "치와와",
+    "en": "Chihuahua",
+    "kind": "dog",
+    "min": 14,
+    "max": 16,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/chihuahua/",
+    "quote": "Life Expectancy: 14-16 years"
+   },
+   "genrank": [
+    {
+     "id": "187716f6-612c-4aee-8dee-3a9cd25f4219",
+     "slug": "치와와",
+     "name": "치와와"
+    }
+   ],
+   "recs": 41,
+   "recsWithLife": 3,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 4,
+    "dogs-best-general-3": 37
+   },
+   "quotes": [
+    {
+     "text": "[1] [강아지 품종 고르는 기준과 인기 순위, 견종별 수명과 병원비까지](https://blog.naver.com/youra830316/224376643911)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-11-15",
+     "q": "dogs-best-general-3"
+    },
+    {
+     "text": "[1] [강아지 품종 고르는 기준과 인기 순위, 견종별 수명과 병원비까지](https://blog.naver.com/youra830316/224376643911)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-11-22",
+     "q": "dogs-best-general-3"
+    },
+    {
+     "text": "[1] [강아지 품종 고르는 기준과 인기 순위, 견종별 수명과 병원비까지](https://blog.naver.com/youra830316/224376643911)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-12-13",
+     "q": "dogs-best-general-3"
+    }
+   ]
+  },
+  {
+   "ko": "제브라 다니오",
+   "en": "Zebra Danio",
+   "kind": "fish",
+   "life": {
+    "ko": "제브라 다니오",
+    "en": "Zebra Danio",
+    "kind": "fish",
+    "min": 2,
+    "max": 5,
+    "source": "Practical Fishkeeping",
+    "url": "https://www.practicalfishkeeping.co.uk/fishkeeping-answers/how-long-should-my-fish-live/",
+    "quote": "zebra danios should live something like 2-5 years",
+    "note": "관상어 전문지(취미 출처). ADW(미시간대)는 사육 평균 42개월"
+   },
+   "genrank": [
+    {
+     "id": "28b44e21-db4e-4d8e-bd27-8829d36c911b",
+     "slug": "제브라-다니오",
+     "name": "제브라 다니오"
+    }
+   ],
+   "recs": 40,
+   "recsWithLife": 0,
+   "questions": {
+    "pets-best-general": 40
+   },
+   "quotes": []
+  },
+  {
+   "ko": "코뉴어",
+   "en": "Conure",
+   "kind": "bird",
+   "life": {
+    "ko": "코뉴어",
+    "en": "Conure",
+    "kind": "bird",
+    "min": 20,
+    "max": 35,
+    "source": "VCA Animal Hospitals",
+    "url": "https://vcahospitals.com/know-your-pet/conures---general",
+    "quote": "Average lifespan is 20–35 years.",
+    "note": "VCA는 종별(그린칙·썬) 구분 없이 코뉴어 전체 범위만 제시"
+   },
+   "genrank": [
+    {
+     "id": "7c7b54f2-745f-4b1f-a3cc-0354e3eb3896",
+     "slug": "코뉴어",
+     "name": "코뉴어"
+    },
+    {
+     "id": "ce9590bd-174d-429e-8db1-32978bc976a5",
+     "slug": "코뉴어-conure",
+     "name": "코뉴어(Conure)"
+    }
+   ],
+   "recs": 39,
+   "recsWithLife": 12,
+   "questions": {
+    "pets-best-general-2": 39
+   },
+   "quotes": [
+    {
+     "text": "수명: 15~25년",
+     "model": "google/gemini-3.6-flash",
+     "week": "2026-10-25",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명: 15~20년",
+     "model": "google/gemini-3.6-flash",
+     "week": "2026-11-08",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명: 소형/중소형 앵무새도 평균 수명이 10년~20년 이상입니다.",
+     "model": "google/gemini-3.5-flash-lite",
+     "week": "2026-11-15",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명: 소형/중소형 앵무새도 평균 10년~20년 이상을 삽니다.",
+     "model": "google/gemini-3.5-flash-lite",
+     "week": "2026-11-22",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "앵무새는 종류에 따라 소음, 수명, 활동량, 털 먼지(파우더) 차이가 크므로, 본인의 주거 환경과 생활 패턴에 맞는 종을 고르는 것이 중요합니다.",
+     "model": "serpapi/google-ai-overview",
+     "week": "2026-11-22",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 퀘이커: 약 28~30cm 정도로 사회성이 뛰어나고 말을 잘 배우는 편이나, 수명이 길고 성량이 커서 환경 고려가 필요합니다.",
+     "model": "serpapi/google-ai-overview",
+     "week": "2026-11-29",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명: 소형~중형 앵무새도 보통 10년~20년 이상 함께 살게 됩니다.",
+     "model": "google/gemini-3.5-flash-lite",
+     "week": "2026-12-06",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "앵무새를 선택할 때는 크기, 소음, 활동량, 수명, 필요한 생활 공간 등을 종합적으로 고려해야 합니다.[1] [2]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-12-06",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "대신 수명이 길고(30년 이상도 가능) 외로움이나 스트레스에 민감해서 많은 관심이 필요합니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-13",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "대형 앵무새(예: 아마존앵무, 회색앵무)는 지능과 소음, 긴 수명(수십 년) 때문에 전문적인 지식과 장기적인 책임감이 필요하여 초보자에게는 어려울 수 있습니다.[2] [4]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-12-13",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명: 약 15~20년 이상",
+     "model": "google/gemini-3.5-flash-lite",
+     "week": "2026-12-20",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "대형 앵무새(예: 마카우, 회색앵무)는 지능이 높지만 큰 체구와 긴 수명, 강한 소리 등으로 인해 전문적인 지식과 환경적 조건이 필요합니다.[3] [4]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-12-20",
+     "q": "pets-best-general-2"
+    }
+   ]
+  },
+  {
+   "ko": "웰시 코기",
+   "en": "Pembroke Welsh Corgi",
+   "kind": "dog",
+   "life": {
+    "ko": "웰시 코기",
+    "en": "Pembroke Welsh Corgi",
+    "kind": "dog",
+    "min": 12,
+    "max": 13,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/pembroke-welsh-corgi/",
+    "quote": "Life Expectancy: 12-13 years",
+    "note": "국내 흔한 펨브록 기준. 카디건 웰시 코기는 AKC 12-15년"
+   },
+   "genrank": [
+    {
+     "id": "dd308d7a-c3fd-4a6c-b412-0aaa9447c207",
+     "slug": "웰시-코기",
+     "name": "웰시 코기"
+    }
+   ],
+   "recs": 38,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 4,
+    "dog-breeds-families-ko": 3,
+    "dog-breeds-easiest-train-ko": 4,
+    "dogs-best-general-2": 16,
+    "dogs-best-general-3": 11
+   },
+   "quotes": []
+  },
+  {
+   "ko": "벵갈",
+   "en": "Bengal",
+   "kind": "cat",
+   "life": {
+    "ko": "벵갈",
+    "en": "Bengal",
+    "kind": "cat",
+    "min": 12,
+    "max": 16,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/bengal",
+    "quote": "The average Bengal cat lifespan is 12–16 years."
+   },
+   "genrank": [
+    {
+     "id": "c23fb448-7772-4bb1-868d-c3333205dfc0",
+     "slug": "벵갈",
+     "name": "벵갈"
+    }
+   ],
+   "recs": 37,
+   "recsWithLife": 0,
+   "questions": {
+    "cats-best-general": 17,
+    "cat-breeds-affectionate-ko": 1,
+    "cat-breeds-families-ko": 4,
+    "cats-best-general-2": 15
+   },
+   "quotes": []
+  },
+  {
+   "ko": "코리도라스",
+   "en": "Corydoras",
+   "kind": "fish",
+   "life": {
+    "ko": "코리도라스",
+    "en": "Corydoras",
+    "kind": "fish",
+    "min": 5,
+    "max": 10,
+    "source": "Chewy",
+    "url": "https://www.chewy.com/education/fish/general/corydoras-catfish-care-guide",
+    "quote": "Cory cats typically live five to 10 years with proper care",
+    "note": "종마다 차이 큼, 취미/판매처 출처"
+   },
+   "genrank": [
+    {
+     "id": "7f1545d4-a764-4b8e-9e57-046c46d6811a",
+     "slug": "코리도라스",
+     "name": "코리도라스"
+    }
+   ],
+   "recs": 37,
+   "recsWithLife": 0,
+   "questions": {
+    "pets-best-general": 37
+   },
+   "quotes": []
+  },
+  {
+   "ko": "버만",
+   "en": "Birman",
+   "kind": "cat",
+   "life": {
+    "ko": "버만",
+    "en": "Birman",
+    "kind": "cat",
+    "min": 9,
+    "max": 13,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/birman",
+    "quote": "a healthy breed with a lifespan of 9–13 years"
+   },
+   "genrank": [
+    {
+     "id": "fa900ad3-faa0-4beb-a803-93a86381c8a2",
+     "slug": "버만",
+     "name": "버만"
+    }
+   ],
+   "recs": 36,
+   "recsWithLife": 0,
+   "questions": {
+    "cat-breeds-affectionate-ko": 24,
+    "cat-breeds-families-ko": 11,
+    "cats-best-general-2": 1
+   },
+   "quotes": []
+  },
+  {
+   "ko": "미니어처 슈나우저",
+   "en": "Miniature Schnauzer",
+   "kind": "dog",
+   "life": {
+    "ko": "미니어처 슈나우저",
+    "en": "Miniature Schnauzer",
+    "kind": "dog",
+    "min": 12,
+    "max": 15,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/miniature-schnauzer/",
+    "quote": "Life Expectancy: 12-15 years"
+   },
+   "genrank": [
+    {
+     "id": "7956c40f-7fc7-49ba-9997-6628565daeb1",
+     "slug": "미니어처-슈나우저",
+     "name": "미니어처 슈나우저"
+    }
+   ],
+   "recs": 34,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 1,
+    "dogs-best-general": 33
+   },
+   "quotes": []
+  },
+  {
+   "ko": "캐벌리어 킹 찰스 스패니얼",
+   "en": "Cavalier King Charles Spaniel",
+   "kind": "dog",
+   "life": {
+    "ko": "캐벌리어 킹 찰스 스패니얼",
+    "en": "Cavalier King Charles Spaniel",
+    "kind": "dog",
+    "min": 12,
+    "max": 15,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
+    "quote": "Life Expectancy: 12-15 years"
+   },
+   "genrank": [
+    {
+     "id": "65941d58-3fca-421d-8f27-03c9f78bf332",
+     "slug": "캐벌리어-킹-찰스-스패니얼",
+     "name": "캐벌리어 킹 찰스 스패니얼"
+    }
+   ],
+   "recs": 33,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 11,
+    "dog-breeds-families-ko": 21,
+    "dog-breeds-easiest-train-ko": 1
+   },
+   "quotes": []
+  },
+  {
+   "ko": "프렌치 불독",
+   "en": "French Bulldog",
+   "kind": "dog",
+   "life": {
+    "ko": "프렌치 불독",
+    "en": "French Bulldog",
+    "kind": "dog",
+    "min": 10,
+    "max": 12,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/french-bulldog/",
+    "quote": "Life Expectancy: 10-12 years"
+   },
+   "genrank": [
+    {
+     "id": "fa508aa7-0c1e-4a6d-b4e9-9726b009d850",
+     "slug": "프렌치-불독",
+     "name": "프렌치 불독"
+    }
+   ],
+   "recs": 32,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 25,
+    "dog-breeds-families-ko": 5,
+    "dogs-best-general-3": 2
+   },
+   "quotes": []
+  },
+  {
+   "ko": "저먼 셰퍼드",
+   "en": "German Shepherd Dog",
+   "kind": "dog",
+   "life": {
+    "ko": "저먼 셰퍼드",
+    "en": "German Shepherd Dog",
+    "kind": "dog",
+    "min": 12,
+    "max": 14,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/german-shepherd-dog/",
+    "quote": "Life Expectancy: 12-14 years"
+   },
+   "genrank": [
+    {
+     "id": "fec52e32-6c36-479f-9285-762e1a232b2e",
+     "slug": "저먼-셰퍼드",
+     "name": "저먼 셰퍼드"
+    }
+   ],
+   "recs": 32,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-easiest-train-ko": 30,
+    "dogs-best-general-2": 2
+   },
+   "quotes": []
+  },
+  {
+   "ko": "말티푸",
+   "en": "Maltipoo",
+   "kind": "dog",
+   "life": {
+    "ko": "말티푸",
+    "en": "Maltipoo",
+    "kind": "dog",
+    "min": 13,
+    "max": 16,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/dog/breeds/maltipoo",
+    "quote": "The average Maltipoo lifespan is 13–16 years.",
+    "note": "같은 페이지 본문에는 12–16년이라는 문장도 있음"
+   },
+   "genrank": [
+    {
+     "id": "002d9016-fd58-4027-91f9-51e56ceec700",
+     "slug": "말티푸",
+     "name": "말티푸"
+    },
+    {
+     "id": "b4e8ac71-23d3-41dd-a0e7-5912378bdd92",
+     "slug": "말티푸-말티즈-푸들-믹스",
+     "name": "말티푸 (말티즈 + 푸들 믹스)"
+    }
+   ],
+   "recs": 31,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 8,
+    "dog-breeds-families-ko": 4,
+    "dog-breeds-easiest-train-ko": 5,
+    "dogs-best-general": 6,
+    "dogs-best-general-3": 8
+   },
+   "quotes": []
+  },
+  {
+   "ko": "비글",
+   "en": "Beagle",
+   "kind": "dog",
+   "life": {
+    "ko": "비글",
+    "en": "Beagle",
+    "kind": "dog",
+    "min": 10,
+    "max": 15,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/beagle/",
+    "quote": "Life Expectancy: 10-15 years"
+   },
+   "genrank": [
+    {
+     "id": "fd937a81-fee2-498d-8f10-b3f69fdb5f6f",
+     "slug": "비글",
+     "name": "비글"
+    }
+   ],
+   "recs": 30,
+   "recsWithLife": 1,
+   "questions": {
+    "dog-breeds-families-ko": 19,
+    "dogs-best-general-2": 11
+   },
+   "quotes": [
+    {
+     "text": "품종별 자세한 건강 정보는 Royal Canin KR의 품종별 반려견 기대 수명 안내 에서 확인할 수 있습니다.",
+     "model": "serpapi/google-ai-overview",
+     "week": "2026-11-08",
+     "q": "dog-breeds-families-ko"
+    }
+   ]
+  },
+  {
+   "ko": "사모예드",
+   "en": "Samoyed",
+   "kind": "dog",
+   "life": {
+    "ko": "사모예드",
+    "en": "Samoyed",
+    "kind": "dog",
+    "min": 12,
+    "max": 14,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/samoyed/",
+    "quote": "Life Expectancy: 12-14 years"
+   },
+   "genrank": [
+    {
+     "id": "82f0d91c-7010-42f8-8908-fa7f59601c17",
+     "slug": "사모예드",
+     "name": "사모예드"
+    }
+   ],
+   "recs": 26,
+   "recsWithLife": 2,
+   "questions": {
+    "dogs-best-general-2": 26
+   },
+   "quotes": [
+    {
+     "text": "[1] [대형견 종류 성격 장단점 총정리 : 네이버 블로그](https://www.google.com/goto?url=CAESagHEIkXXf_t6jQwc1r4YFmi3XW0p7cSnlzDl5Ec8VFft-eYc2xWYgUkiRsLpOMccVOdBf5K9_jVyTVqegr3exCn2tT",
+     "model": "serpapi/google-ai-mode",
+     "week": "2026-11-22",
+     "q": "dogs-best-general-2"
+    },
+    {
+     "text": "[7] [골드 골든리트리버 수명 성격 종류 크기 알아보기](https://blog.naver.com/chestnuts_zip/224408742901)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-11-29",
+     "q": "dogs-best-general-2"
+    }
+   ]
+  },
+  {
+   "ko": "꼬똥 드 툴레아",
+   "en": "Coton de Tulear",
+   "kind": "dog",
+   "life": {
+    "ko": "꼬똥 드 툴레아",
+    "en": "Coton de Tulear",
+    "kind": "dog",
+    "min": 15,
+    "max": 19,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/coton-de-tulear/",
+    "quote": "Life Expectancy: 15-19 years"
+   },
+   "genrank": [
+    {
+     "id": "89d28643-bbaa-41ec-b3d4-fc6d13c0bbb5",
+     "slug": "꼬똥-드-툴레아",
+     "name": "꼬똥 드 툴레아"
+    }
+   ],
+   "recs": 25,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 3,
+    "dogs-best-general": 22
+   },
+   "quotes": []
+  },
+  {
+   "ko": "셰틀랜드 쉽독",
+   "en": "Shetland Sheepdog",
+   "kind": "dog",
+   "life": {
+    "ko": "셰틀랜드 쉽독",
+    "en": "Shetland Sheepdog",
+    "kind": "dog",
+    "min": 12,
+    "max": 14,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/shetland-sheepdog/",
+    "quote": "Life Expectancy: 12-14 years"
+   },
+   "genrank": [
+    {
+     "id": "d7ea61ef-d421-4a2c-bfba-0bd60e2af210",
+     "slug": "셰틀랜드-쉽독",
+     "name": "셰틀랜드 쉽독"
+    }
+   ],
+   "recs": 23,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-easiest-train-ko": 16,
+    "dogs-best-general-2": 7
+   },
+   "quotes": []
+  },
+  {
+   "ko": "시베리안",
+   "en": "Siberian",
+   "kind": "cat",
+   "life": {
+    "ko": "시베리안",
+    "en": "Siberian",
+    "kind": "cat",
+    "min": 10,
+    "max": 18,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/siberian",
+    "quote": "a long lifespan of 10–18 years"
+   },
+   "genrank": [
+    {
+     "id": "7f9a2f58-587f-4fcd-abd0-b6ee286d7ef2",
+     "slug": "시베리안",
+     "name": "시베리안"
+    }
+   ],
+   "recs": 22,
+   "recsWithLife": 0,
+   "questions": {
+    "cats-best-general": 10,
+    "cat-breeds-families-ko": 1,
+    "cats-best-general-2": 11
+   },
+   "quotes": []
+  },
+  {
+   "ko": "파피용",
+   "en": "Papillon",
+   "kind": "dog",
+   "life": {
+    "ko": "파피용",
+    "en": "Papillon",
+    "kind": "dog",
+    "min": 14,
+    "max": 16,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/papillon/",
+    "quote": "Life Expectancy: 14-16 years"
+   },
+   "genrank": [
+    {
+     "id": "8004d0bc-0030-4ee2-8f2d-425aa156708d",
+     "slug": "파피용",
+     "name": "파피용"
+    }
+   ],
+   "recs": 21,
+   "recsWithLife": 1,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 3,
+    "dog-breeds-easiest-train-ko": 18
+   },
+   "quotes": [
+    {
+     "text": "[4] [빠삐용 성격 특징 총정리, 털빠짐부터 수명 유전병까지](https://blog.naver.com/sendoh0326/224483932499)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-12-06",
+     "q": "dog-breeds-easiest-train-ko"
+    }
+   ]
+  },
+  {
+   "ko": "오리엔탈 숏헤어",
+   "en": "Oriental Shorthair",
+   "kind": "cat",
+   "life": {
+    "ko": "오리엔탈 숏헤어",
+    "en": "Oriental Shorthair",
+    "kind": "cat",
+    "min": 12,
+    "max": 15,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/oriental-shorthair",
+    "quote": "averaging a 12–15-year lifespan"
+   },
+   "genrank": [
+    {
+     "id": "5acca0b7-42dd-4c39-aa84-69c9093e5ce1",
+     "slug": "오리엔탈-숏헤어",
+     "name": "오리엔탈 숏헤어"
+    }
+   ],
+   "recs": 21,
+   "recsWithLife": 0,
+   "questions": {
+    "cats-best-general": 20,
+    "cat-breeds-affectionate-ko": 1
+   },
+   "quotes": []
+  },
+  {
+   "ko": "퍼그",
+   "en": "Pug",
+   "kind": "dog",
+   "life": {
+    "ko": "퍼그",
+    "en": "Pug",
+    "kind": "dog",
+    "min": 13,
+    "max": 15,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/pug/",
+    "quote": "Life Expectancy: 13-15 years"
+   },
+   "genrank": [
+    {
+     "id": "f2965ada-a5a7-4772-b383-5e58282871e7",
+     "slug": "퍼그",
+     "name": "퍼그"
+    }
+   ],
+   "recs": 20,
+   "recsWithLife": 1,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 7,
+    "dog-breeds-families-ko": 11,
+    "dog-breeds-easiest-train-ko": 1,
+    "dogs-best-general-3": 1
+   },
+   "quotes": [
+    {
+     "text": "반려견의 평균 수명은 약 15년 이상이므로, 장기간 함께할 책임감을 가지고 결정해야 합니다.[8]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-11-29",
+     "q": "dog-breeds-families-ko"
+    }
+   ]
+  },
+  {
+   "ko": "미니어처 푸들",
+   "en": "Miniature Poodle",
+   "kind": "dog",
+   "life": {
+    "ko": "미니어처 푸들",
+    "en": "Miniature Poodle",
+    "kind": "dog",
+    "min": 10,
+    "max": 18,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/poodle-miniature/",
+    "quote": "Life Expectancy: 10-18 years"
+   },
+   "genrank": [
+    {
+     "id": "31c49f6c-1ee1-45c1-80e8-f042ca2889b8",
+     "slug": "미니어처-푸들",
+     "name": "미니어처 푸들"
+    }
+   ],
+   "recs": 19,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 13,
+    "dog-breeds-families-ko": 5,
+    "dogs-best-general": 1
+   },
+   "quotes": []
+  },
+  {
+   "ko": "슈나우저(스탠다드)",
+   "en": "Standard Schnauzer",
+   "kind": "dog",
+   "life": {
+    "ko": "슈나우저(스탠다드)",
+    "en": "Standard Schnauzer",
+    "kind": "dog",
+    "min": 13,
+    "max": 16,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/standard-schnauzer/",
+    "quote": "Life Expectancy: 13-16 years"
+   },
+   "genrank": [
+    {
+     "id": "5bb733f2-7051-47f1-bdd8-c28283cb697f",
+     "slug": "슈나우저",
+     "name": "슈나우저"
+    }
+   ],
+   "recs": 19,
+   "recsWithLife": 0,
+   "questions": {
+    "dogs-best-general": 18,
+    "dogs-best-general-2": 1
+   },
+   "quotes": []
+  },
+  {
+   "ko": "봄베이",
+   "en": "Bombay",
+   "kind": "cat",
+   "life": {
+    "ko": "봄베이",
+    "en": "Bombay",
+    "kind": "cat",
+    "min": 9,
+    "max": 15,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/bombay",
+    "quote": "a typical lifespan of 9–15 years"
+   },
+   "genrank": [
+    {
+     "id": "50207c7c-c172-439d-b3c9-823710a42708",
+     "slug": "봄베이",
+     "name": "봄베이"
+    }
+   ],
+   "recs": 19,
+   "recsWithLife": 0,
+   "questions": {
+    "cats-best-general": 5,
+    "cat-breeds-affectionate-ko": 14
+   },
+   "quotes": []
+  },
+  {
+   "ko": "엑조틱 숏헤어",
+   "en": "Exotic Shorthair",
+   "kind": "cat",
+   "life": {
+    "ko": "엑조틱 숏헤어",
+    "en": "Exotic Shorthair",
+    "kind": "cat",
+    "min": 8,
+    "max": 15,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/exotic-shorthair",
+    "quote": "The Exotic Shorthair lifespan is typically 8–15 years"
+   },
+   "genrank": [
+    {
+     "id": "bda16525-2fbb-4ae0-a35b-9e417d0e7c56",
+     "slug": "엑조틱-숏헤어",
+     "name": "엑조틱 숏헤어"
+    }
+   ],
+   "recs": 19,
+   "recsWithLife": 0,
+   "questions": {
+    "cat-breeds-affectionate-ko": 3,
+    "cats-best-general-2": 16
+   },
+   "quotes": []
+  },
+  {
+   "ko": "퀘이커앵무",
+   "en": "Quaker (Monk) Parakeet",
+   "kind": "bird",
+   "life": {
+    "ko": "퀘이커앵무",
+    "en": "Quaker (Monk) Parakeet",
+    "kind": "bird",
+    "min": 20,
+    "max": 30,
+    "source": "VCA Animal Hospitals",
+    "url": "https://vcahospitals.com/know-your-pet/quaker-or-monk-parakeets---general",
+    "quote": "Lifespan: 20–30 years",
+    "note": "PetMD는 15~20년"
+   },
+   "genrank": [
+    {
+     "id": "c2b347f1-07f2-4105-a732-28fe2f42cf49",
+     "slug": "퀘이커앵무-quaker-parrot",
+     "name": "퀘이커앵무"
+    }
+   ],
+   "recs": 17,
+   "recsWithLife": 6,
+   "questions": {
+    "pets-best-general-2": 17
+   },
+   "quotes": [
+    {
+     "text": "[5] [퀘이커 앵무새 키우기 퀘이커앵무 지능 수명 새키우기 특징](https://blog.naver.com/blue_bells82/224402744754)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-11-01",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "앵무새는 종류에 따라 소음, 수명, 활동량, 털 먼지(파우더) 차이가 크므로, 본인의 주거 환경과 생활 패턴에 맞는 종을 고르는 것이 중요합니다.",
+     "model": "serpapi/google-ai-overview",
+     "week": "2026-11-22",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "앵무새는 종류에 따라 크기, 성격, 울음소리, 수명 등이 매우 다양하므로 자신의 주거 환경과 함께 보낼 수 있는 시간을 고려하여 선택해야 합니다.[1] [3]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-11-22",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "앵무새를 선택할 때는 크기, 소음, 활동량, 수명, 필요한 생활 공간 등을 종합적으로 고려해야 합니다.[1] [4]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-11-29",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "[4] [퀘이커 앵무새 키우기 퀘이커앵무 지능 수명 새키우기 특징](https://blog.naver.com/blue_bells82/224402744754)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-12-06",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 퀘이커앵무: 중형종으로 말을 잘 배우고 사회성이 뛰어나나 성량이 크고 수명이 20~30년 수준으로 긴 편입니다.",
+     "model": "serpapi/google-ai-overview",
+     "week": "2026-12-20",
+     "q": "pets-best-general-2"
+    }
+   ]
+  },
+  {
+   "ko": "싱가푸라",
+   "en": "Singapura",
+   "kind": "cat",
+   "life": {
+    "ko": "싱가푸라",
+    "en": "Singapura",
+    "kind": "cat",
+    "min": 9,
+    "max": 15,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/singapura",
+    "quote": "Their average lifespan is 9–15 years."
+   },
+   "genrank": [
+    {
+     "id": "a58508ad-f37a-4fbb-a4b3-2e8228de07b5",
+     "slug": "싱가푸라",
+     "name": "싱가푸라"
+    }
+   ],
+   "recs": 16,
+   "recsWithLife": 0,
+   "questions": {
+    "cats-best-general": 10,
+    "cat-breeds-affectionate-ko": 6
+   },
+   "quotes": []
+  },
+  {
+   "ko": "몰리",
+   "en": "Molly",
+   "kind": "fish",
+   "life": {
+    "ko": "몰리",
+    "en": "Molly",
+    "kind": "fish",
+    "min": 2,
+    "max": 5,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/fish/molly-fish-care-sheet",
+    "quote": "they can live an average of 2 to 5 years"
+   },
+   "genrank": [
+    {
+     "id": "149053dc-f001-47c7-9daa-fee1c171a6af",
+     "slug": "몰리-fish",
+     "name": "몰리 (물고기)"
+    }
+   ],
+   "recs": 16,
+   "recsWithLife": 0,
+   "questions": {
+    "pets-best-general": 16
+   },
+   "quotes": []
+  },
+  {
+   "ko": "뉴펀들랜드",
+   "en": "Newfoundland",
+   "kind": "dog",
+   "life": {
+    "ko": "뉴펀들랜드",
+    "en": "Newfoundland",
+    "kind": "dog",
+    "min": 9,
+    "max": 10,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/newfoundland/",
+    "quote": "Life Expectancy: 9-10 years"
+   },
+   "genrank": [
+    {
+     "id": "5f7c6383-b1d5-43b0-9617-8f6955ed5ec8",
+     "slug": "뉴펀들랜드",
+     "name": "뉴펀들랜드"
+    }
+   ],
+   "recs": 14,
+   "recsWithLife": 1,
+   "questions": {
+    "dogs-best-general-2": 14
+   },
+   "quotes": [
+    {
+     "text": "- 그레이트 데인: 성격은 온순하지만 수명이 짧은 편이고 관절 질환에 주의가 필요합니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-20",
+     "q": "dogs-best-general-2"
+    }
+   ]
+  },
+  {
+   "ko": "셀커크렉스",
+   "en": "Selkirk Rex",
+   "kind": "cat",
+   "life": {
+    "ko": "셀커크렉스",
+    "en": "Selkirk Rex",
+    "kind": "cat",
+    "min": 14,
+    "max": 20,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/selkirk-rex",
+    "quote": "Selkirk Rex cats can have a long lifespan of 14–20 years"
+   },
+   "genrank": [
+    {
+     "id": "0aea1c7f-6224-43d5-87c5-12b47500d78a",
+     "slug": "셀커크렉스",
+     "name": "셀커크렉스"
+    }
+   ],
+   "recs": 14,
+   "recsWithLife": 0,
+   "questions": {
+    "cats-best-general": 10,
+    "cats-best-general-2": 4
+   },
+   "quotes": []
+  },
+  {
+   "ko": "발리네즈",
+   "en": "Balinese",
+   "kind": "cat",
+   "life": {
+    "ko": "발리네즈",
+    "en": "Balinese",
+    "kind": "cat",
+    "min": 18,
+    "max": 22,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/balinese",
+    "quote": "with an average lifespan of 18–22 years"
+   },
+   "genrank": [
+    {
+     "id": "a9a4562d-e992-4b17-9ab5-9fc71ca6feae",
+     "slug": "발리네즈",
+     "name": "발리네즈"
+    }
+   ],
+   "recs": 13,
+   "recsWithLife": 0,
+   "questions": {
+    "cats-best-general": 11,
+    "cat-breeds-families-ko": 2
+   },
+   "quotes": []
+  },
+  {
+   "ko": "회색앵무",
+   "en": "African Grey Parrot (Congo)",
+   "kind": "bird",
+   "life": {
+    "ko": "회색앵무",
+    "en": "African Grey Parrot (Congo)",
+    "kind": "bird",
+    "min": 45,
+    "max": 55,
+    "source": "VCA Animal Hospitals",
+    "url": "https://vcahospitals.com/know-your-pet/african-grey-parrots---general",
+    "quote": "Congo: 45 to 55 years",
+    "note": "팀네 아종은 40~50년"
+   },
+   "genrank": [
+    {
+     "id": "6b6a1ac4-ab77-47f8-8d01-e002af54cefe",
+     "slug": "회색앵무",
+     "name": "회색앵무"
+    },
+    {
+     "id": "1149ca15-8f76-4b6f-97b0-304c2ca5da53",
+     "slug": "회색앵무-아프리카그레이",
+     "name": "회색앵무(아프리카그레이)"
+    },
+    {
+     "id": "a9600454-d062-476a-bde0-4d0ca6995c6a",
+     "slug": "회색앵무-african-grey",
+     "name": "회색앵무(African grey)"
+    }
+   ],
+   "recs": 13,
+   "recsWithLife": 7,
+   "questions": {
+    "pets-best-general-2": 13
+   },
+   "quotes": [
+    {
+     "text": "앵무새는 높은 지능과 긴 수명을 가진 사회적 반려동물이므로, 장기적인 책임감을 가지고 입양해야 합니다.[2] [5]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-10-25",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명이 길고 예민한 편이라 충분한 교감이 필요합니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-01",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 회색앵무: 지능·수명 매우 높아 장기 책임 필요 2",
+     "model": "serpapi/bing-copilot",
+     "week": "2026-11-01",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명이 40년 이상으로 긴 편이라 장기간 돌볼 각오가 필요합니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-08",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명이 길고 정서적 관리가 많이 필요합니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-22",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명이 40~60년으로 길다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-29",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "대신 수명이 길고(30년 이상도 가능) 외로움이나 스트레스에 민감해서 많은 관심이 필요합니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-13",
+     "q": "pets-best-general-2"
+    }
+   ]
+  },
+  {
+   "ko": "골든두들",
+   "en": "Goldendoodle",
+   "kind": "dog",
+   "life": {
+    "ko": "골든두들",
+    "en": "Goldendoodle",
+    "kind": "dog",
+    "min": 10,
+    "max": 15,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/dog/breeds/goldendoodle",
+    "quote": "the average Goldendoodle lifespan is 10–15 years"
+   },
+   "genrank": [
+    {
+     "id": "c2074cdd-c912-4f75-a46b-e7ab5c579031",
+     "slug": "골든두들",
+     "name": "골든두들"
+    }
+   ],
+   "recs": 12,
+   "recsWithLife": 1,
+   "questions": {
+    "dog-breeds-families-ko": 1,
+    "dogs-best-general": 1,
+    "dogs-best-general-2": 10
+   },
+   "quotes": [
+    {
+     "text": "[4] [골드 골든리트리버 수명 성격 종류 크기 알아보기](https://blog.naver.com/chestnuts_zip/224408742901)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-12-13",
+     "q": "dogs-best-general-2"
+    }
+   ]
+  },
+  {
+   "ko": "코커 스패니얼(아메리칸)",
+   "en": "Cocker Spaniel (American)",
+   "kind": "dog",
+   "life": {
+    "ko": "코커 스패니얼(아메리칸)",
+    "en": "Cocker Spaniel (American)",
+    "kind": "dog",
+    "min": 10,
+    "max": 14,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/cocker-spaniel/",
+    "quote": "Life Expectancy: 10-14 years"
+   },
+   "genrank": [
+    {
+     "id": "45d84c7f-1570-4add-8d3e-4f6c9ce632f2",
+     "slug": "코커-스패니얼",
+     "name": "코커 스패니얼"
+    }
+   ],
+   "recs": 12,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-families-ko": 5,
+    "dogs-best-general-2": 7
+   },
+   "quotes": []
+  },
+  {
+   "ko": "그레이트 데인",
+   "en": "Great Dane",
+   "kind": "dog",
+   "life": {
+    "ko": "그레이트 데인",
+    "en": "Great Dane",
+    "kind": "dog",
+    "min": 7,
+    "max": 10,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/great-dane/",
+    "quote": "Life Expectancy: 7-10 years"
+   },
+   "genrank": [
+    {
+     "id": "d146e830-0986-421e-8445-8156d8b0b5aa",
+     "slug": "그레이트-데인-개-품종",
+     "name": "그레이트 데인 (개 품종)"
+    }
+   ],
+   "recs": 12,
+   "recsWithLife": 1,
+   "questions": {
+    "dogs-best-general-2": 12
+   },
+   "quotes": [
+    {
+     "text": "- 그레이트 데인: 성격은 온순하지만 수명이 짧은 편이고 관절 질환에 주의가 필요합니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-20",
+     "q": "dogs-best-general-2"
+    }
+   ]
+  },
+  {
+   "ko": "그레이하운드",
+   "en": "Greyhound",
+   "kind": "dog",
+   "life": {
+    "ko": "그레이하운드",
+    "en": "Greyhound",
+    "kind": "dog",
+    "min": 10,
+    "max": 13,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/greyhound/",
+    "quote": "Life Expectancy: 10-13 years"
+   },
+   "genrank": [
+    {
+     "id": "bf67b523-5dbd-466b-b3d9-2fe7fb916978",
+     "slug": "그레이하운드",
+     "name": "그레이하운드"
+    }
+   ],
+   "recs": 11,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 6,
+    "dogs-best-general": 2,
+    "dogs-best-general-2": 3
+   },
+   "quotes": []
+  },
+  {
+   "ko": "아마존앵무",
+   "en": "Amazon Parrot",
+   "kind": "bird",
+   "life": {
+    "ko": "아마존앵무",
+    "en": "Amazon Parrot",
+    "kind": "bird",
+    "min": 55,
+    "max": 60,
+    "source": "VCA Animal Hospitals",
+    "url": "https://vcahospitals.com/know-your-pet/amazon-parrots---general",
+    "quote": "Average: 55 to 60 years",
+    "note": "PetMD는 40~70년"
+   },
+   "genrank": [
+    {
+     "id": "87a86c96-8e99-43f7-b774-d0c7a721983b",
+     "slug": "아마존앵무",
+     "name": "아마존앵무"
+    }
+   ],
+   "recs": 11,
+   "recsWithLife": 7,
+   "questions": {
+    "pets-best-general-2": 11
+   },
+   "quotes": [
+    {
+     "text": "수명이 길고 개체 차가 있으며, 울음소리가 큰 편입니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-10-25",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 수명: 사랑앵무·왕관앵무는 대략 10~20년, 회색앵무·아마존앵무는 30~50년 이상 살 수 있어 장기 책임이 큽니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-01",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "대신 소리가 크고 수명이 길며, 스트레스를 받으면 깃털을 뽑는 행동을 보일 수 있습니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-08",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "다만 소리가 크고 수명이 길며(50년 이상도 가능) 관심 부족 시 스트레스를 받기 쉽습니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-15",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "울음소리가 크고 수명이 길어 장기간 돌볼 각오가 필요합니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-22",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "대형 앵무새(예: 아마존앵무, 마카우)는 지능이 높고 소리가 크며 긴 수명을 가지므로, 충분한 시간과 환경적 준비가 필요합니다.[4] [7]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-12-06",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 수명: 중대형 앵무는 수십 년을 살 수 있으므로 장기간 책임질 수 있는지 먼저 생각해 보세요.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-20",
+     "q": "pets-best-general-2"
+    }
+   ]
+  },
+  {
+   "ko": "금붕어",
+   "en": "Goldfish",
+   "kind": "fish",
+   "life": {
+    "ko": "금붕어",
+    "en": "Goldfish",
+    "kind": "fish",
+    "min": 5,
+    "max": 10,
+    "source": "Animal Diversity Web (University of Michigan)",
+    "url": "https://animaldiversity.org/accounts/Carassius_auratus/",
+    "quote": "5 to 10 years in captivity",
+    "note": "PetMD는 30년 이상, Practical Fishkeeping은 최소 15년"
+   },
+   "genrank": [
+    {
+     "id": "adbb3b82-b235-4de5-b94b-9158698b3271",
+     "slug": "금붕어",
+     "name": "금붕어"
+    }
+   ],
+   "recs": 10,
+   "recsWithLife": 1,
+   "questions": {
+    "pets-best-general": 7,
+    "small-pets-beginners-ko": 3
+   },
+   "quotes": [
+    {
+     "text": "금붕어 ★☆☆☆☆ 1 냄새·소음 없음, 수명 길다(10–15년) 1 물갈이·수온 유지 필요",
+     "model": "serpapi/bing-copilot",
+     "week": "2026-10-25",
+     "q": "small-pets-beginners-ko"
+    }
+   ]
+  },
+  {
+   "ko": "포르투갈 워터 독",
+   "en": "Portuguese Water Dog",
+   "kind": "dog",
+   "life": {
+    "ko": "포르투갈 워터 독",
+    "en": "Portuguese Water Dog",
+    "kind": "dog",
+    "min": 11,
+    "max": 13,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/portuguese-water-dog/",
+    "quote": "Life Expectancy: 11-13 years"
+   },
+   "genrank": [
+    {
+     "id": "dfde7085-9e43-43ba-bdd9-a66e5534d8f1",
+     "slug": "포르투갈-워터-독",
+     "name": "포르투갈 워터 독"
+    }
+   ],
+   "recs": 9,
+   "recsWithLife": 0,
+   "questions": {
+    "dogs-best-general": 9
+   },
+   "quotes": []
+  },
+  {
+   "ko": "노르웨이 숲고양이",
+   "en": "Norwegian Forest Cat",
+   "kind": "cat",
+   "life": {
+    "ko": "노르웨이 숲고양이",
+    "en": "Norwegian Forest Cat",
+    "kind": "cat",
+    "min": 14,
+    "max": 16,
+    "source": "Royal Canin",
+    "url": "https://www.royalcanin.com/us/cats/breeds/norwegian-forest-cat",
+    "quote": "an average age of 14 to 16 years"
+   },
+   "genrank": [
+    {
+     "id": "e9dedb66-170c-41b3-a803-aa26b826a8c9",
+     "slug": "노르웨이-숲고양이",
+     "name": "노르웨이 숲고양이"
+    }
+   ],
+   "recs": 9,
+   "recsWithLife": 0,
+   "questions": {
+    "cat-breeds-families-ko": 2,
+    "cats-best-general-2": 7
+   },
+   "quotes": []
+  },
+  {
+   "ko": "하바니즈",
+   "en": "Havanese",
+   "kind": "dog",
+   "life": {
+    "ko": "하바니즈",
+    "en": "Havanese",
+    "kind": "dog",
+    "min": 14,
+    "max": 16,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/havanese/",
+    "quote": "Life Expectancy: 14-16 years"
+   },
+   "genrank": [
+    {
+     "id": "28415589-fd59-4093-bb0e-216f47bc8386",
+     "slug": "하바니즈",
+     "name": "하바니즈"
+    },
+    {
+     "id": "c0e915c3-8972-4d06-9496-137b7fd56a80",
+     "slug": "하바니즈-havanese",
+     "name": "하바니즈 (Havanese)"
+    }
+   ],
+   "recs": 8,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 3,
+    "dogs-best-general": 5
+   },
+   "quotes": []
+  },
+  {
+   "ko": "버니즈 마운틴 도그",
+   "en": "Bernese Mountain Dog",
+   "kind": "dog",
+   "life": {
+    "ko": "버니즈 마운틴 도그",
+    "en": "Bernese Mountain Dog",
+    "kind": "dog",
+    "min": 7,
+    "max": 10,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/bernese-mountain-dog/",
+    "quote": "Life Expectancy: 7-10 years"
+   },
+   "genrank": [
+    {
+     "id": "59cdf4aa-1ab1-4fa0-9bd0-c0effb3d979d",
+     "slug": "버니즈-마운틴-도그",
+     "name": "버니즈 마운틴 도그"
+    }
+   ],
+   "recs": 8,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-families-ko": 2,
+    "dogs-best-general-2": 6
+   },
+   "quotes": []
+  },
+  {
+   "ko": "통키니즈",
+   "en": "Tonkinese",
+   "kind": "cat",
+   "life": {
+    "ko": "통키니즈",
+    "en": "Tonkinese",
+    "kind": "cat",
+    "min": 15,
+    "max": 20,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/tonkinese",
+    "quote": "Tonkinese cats have an average lifespan of 15–20 years."
+   },
+   "genrank": [
+    {
+     "id": "ecd6d80e-996c-42dc-b01e-f3cb617b7672",
+     "slug": "통키니즈",
+     "name": "통키니즈"
+    }
+   ],
+   "recs": 8,
+   "recsWithLife": 0,
+   "questions": {
+    "cats-best-general": 1,
+    "cat-breeds-affectionate-ko": 7
+   },
+   "quotes": []
+  },
+  {
+   "ko": "버크앵무",
+   "en": "Bourke's Parakeet",
+   "kind": "bird",
+   "life": {
+    "ko": "버크앵무",
+    "en": "Bourke's Parakeet",
+    "kind": "bird",
+    "min": 5,
+    "max": 8,
+    "source": "Animal Diversity Web (University of Michigan)",
+    "url": "https://animaldiversity.org/accounts/Neopsephotus_bourkii/",
+    "quote": "around five to eight years while in captivity",
+    "note": "같은 페이지 AnAge 수치는 사육 평균 12.6년, Lafeber는 10~12년 이상"
+   },
+   "genrank": [
+    {
+     "id": "18dea44a-b967-42da-9132-f174c998be5f",
+     "slug": "버크앵무",
+     "name": "버크앵무"
+    }
+   ],
+   "recs": 8,
+   "recsWithLife": 1,
+   "questions": {
+    "pets-best-general-2": 8
+   },
+   "quotes": [
+    {
+     "text": "[2] [모란앵무 앵무새 종류 키우기 수명은 몇년이나 살 수 있을까?](https://blog.naver.com/chestnuts_zip/224437022119)",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-11-08",
+     "q": "pets-best-general-2"
+    }
+   ]
+  },
+  {
+   "ko": "보스턴 테리어",
+   "en": "Boston Terrier",
+   "kind": "dog",
+   "life": {
+    "ko": "보스턴 테리어",
+    "en": "Boston Terrier",
+    "kind": "dog",
+    "min": 11,
+    "max": 13,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/boston-terrier/",
+    "quote": "Life Expectancy: 11-13 years"
+   },
+   "genrank": [
+    {
+     "id": "65bd8826-b985-4ecd-a929-d09ac1143e94",
+     "slug": "보스턴-테리어",
+     "name": "보스턴 테리어"
+    }
+   ],
+   "recs": 7,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 6,
+    "dogs-best-general-2": 1
+   },
+   "quotes": []
+  },
+  {
+   "ko": "이탈리안 그레이하운드",
+   "en": "Italian Greyhound",
+   "kind": "dog",
+   "life": {
+    "ko": "이탈리안 그레이하운드",
+    "en": "Italian Greyhound",
+    "kind": "dog",
+    "min": 14,
+    "max": 15,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/italian-greyhound/",
+    "quote": "Life Expectancy: 14-15 years"
+   },
+   "genrank": [
+    {
+     "id": "3cdf3e28-f75a-43fe-bb7e-778f698574ca",
+     "slug": "이탈리안-그레이하운드",
+     "name": "이탈리안 그레이하운드"
+    }
+   ],
+   "recs": 7,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 7
+   },
+   "quotes": []
+  },
+  {
+   "ko": "아이리시 워터 스패니얼",
+   "en": "Irish Water Spaniel",
+   "kind": "dog",
+   "life": {
+    "ko": "아이리시 워터 스패니얼",
+    "en": "Irish Water Spaniel",
+    "kind": "dog",
+    "min": 12,
+    "max": 13,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/irish-water-spaniel/",
+    "quote": "Life Expectancy: 12-13 years"
+   },
+   "genrank": [
+    {
+     "id": "f4d3eddd-7c10-4a8c-b3f9-3f3a3311f347",
+     "slug": "아이리시-워터-스패니얼",
+     "name": "아이리시 워터 스패니얼"
+    }
+   ],
+   "recs": 7,
+   "recsWithLife": 0,
+   "questions": {
+    "dogs-best-general": 7
+   },
+   "quotes": []
+  },
+  {
+   "ko": "세인트 버나드",
+   "en": "St. Bernard",
+   "kind": "dog",
+   "life": {
+    "ko": "세인트 버나드",
+    "en": "St. Bernard",
+    "kind": "dog",
+    "min": 8,
+    "max": 10,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/st-bernard/",
+    "quote": "Life Expectancy: 8-10 years"
+   },
+   "genrank": [
+    {
+     "id": "8931b3d5-496f-4aa1-94b6-f5ad168c86ae",
+     "slug": "세인트-버나드",
+     "name": "세인트 버나드"
+    }
+   ],
+   "recs": 7,
+   "recsWithLife": 0,
+   "questions": {
+    "dogs-best-general-2": 7
+   },
+   "quotes": []
+  },
+  {
+   "ko": "히말라얀",
+   "en": "Himalayan",
+   "kind": "cat",
+   "life": {
+    "ko": "히말라얀",
+    "en": "Himalayan",
+    "kind": "cat",
+    "min": 9,
+    "max": 15,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/himalayan",
+    "quote": "Himalayan cats can live for 9–15 years."
+   },
+   "genrank": [
+    {
+     "id": "18e18055-d134-4c1c-ae32-20ca12b331dc",
+     "slug": "히말라얀-고양이-품종",
+     "name": "히말라얀 (고양이 품종)"
+    }
+   ],
+   "recs": 7,
+   "recsWithLife": 0,
+   "questions": {
+    "cats-best-general-2": 7
+   },
+   "quotes": []
+  },
+  {
+   "ko": "코카투",
+   "en": "Cockatoo",
+   "kind": "bird",
+   "life": {
+    "ko": "코카투",
+    "en": "Cockatoo",
+    "kind": "bird",
+    "min": 25,
+    "max": 45,
+    "source": "VCA Animal Hospitals",
+    "url": "https://vcahospitals.com/know-your-pet/cockatoos---general-information",
+    "quote": "Life span: 25 to 45 years",
+    "aliases": [
+     "유황앵무"
+    ],
+    "note": "PetMD는 40~70년"
+   },
+   "genrank": [
+    {
+     "id": "a4c3008f-9a8d-4521-b686-b8c9101e2add",
+     "slug": "코카투",
+     "name": "코카투"
+    },
+    {
+     "id": "42adaab4-e958-4f93-816a-f0276416062b",
+     "slug": "유황앵무-코카투",
+     "name": "유황앵무(코카투)"
+    },
+    {
+     "id": "f123aaf9-637f-476a-95e3-e52a69de50be",
+     "slug": "코카투-cockatoo",
+     "name": "코카투(cockatoo)"
+    }
+   ],
+   "recs": 7,
+   "recsWithLife": 5,
+   "questions": {
+    "pets-best-general-2": 7
+   },
+   "quotes": [
+    {
+     "text": "수명이 40년 이상으로 길고, 털 뽑기 같은 행동 문제가 생기기도 합니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-10-25",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 마코앵무, 유황앵무(코카투) 등은 수명이 50년 이상이고 소리가 매우 큽니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-22",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명이 길고 관리 부담이 크다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-29",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 수명이 50년 이상일 수 있고 소음과 관리 부담이 크며, 가격도 높습니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-06",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명이 길어 50년 이상 살기도 함 장기간 돌볼 수 있고 공간이 넉넉한 사람",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-20",
+     "q": "pets-best-general-2"
+    }
+   ]
+  },
+  {
+   "ko": "휘핏",
+   "en": "Whippet",
+   "kind": "dog",
+   "life": {
+    "ko": "휘핏",
+    "en": "Whippet",
+    "kind": "dog",
+    "min": 12,
+    "max": 15,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/whippet/",
+    "quote": "Life Expectancy: 12-15 years"
+   },
+   "genrank": [
+    {
+     "id": "8b796488-eee5-4141-962f-f5aab5f2b1d4",
+     "slug": "휘핏",
+     "name": "휘핏"
+    }
+   ],
+   "recs": 6,
+   "recsWithLife": 0,
+   "questions": {
+    "dogs-best-general-2": 6
+   },
+   "quotes": []
+  },
+  {
+   "ko": "마스티프",
+   "en": "Mastiff",
+   "kind": "dog",
+   "life": {
+    "ko": "마스티프",
+    "en": "Mastiff",
+    "kind": "dog",
+    "min": 6,
+    "max": 10,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/mastiff/",
+    "quote": "Life Expectancy: 6-10 years"
+   },
+   "genrank": [
+    {
+     "id": "0aeae0c6-efb9-413d-b3e3-20df29cfaa3c",
+     "slug": "마스티프",
+     "name": "마스티프"
+    }
+   ],
+   "recs": 4,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 1,
+    "dogs-best-general-2": 3
+   },
+   "quotes": []
+  },
+  {
+   "ko": "콜리",
+   "en": "Collie",
+   "kind": "dog",
+   "life": {
+    "ko": "콜리",
+    "en": "Collie",
+    "kind": "dog",
+    "min": 12,
+    "max": 14,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/collie/",
+    "quote": "Life Expectancy: 12-14 years"
+   },
+   "genrank": [
+    {
+     "id": "dddee479-23ac-4673-bf47-de3bdcc9cdab",
+     "slug": "콜리-개-품종",
+     "name": "콜리 (개 품종)"
+    }
+   ],
+   "recs": 4,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-families-ko": 1,
+    "dogs-best-general-2": 3
+   },
+   "quotes": []
+  },
+  {
+   "ko": "복서",
+   "en": "Boxer",
+   "kind": "dog",
+   "life": {
+    "ko": "복서",
+    "en": "Boxer",
+    "kind": "dog",
+    "min": 10,
+    "max": 12,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/boxer/",
+    "quote": "Life Expectancy: 10-12 years"
+   },
+   "genrank": [
+    {
+     "id": "cc6e7145-6fc5-4a6b-b63b-dc145baad258",
+     "slug": "복서",
+     "name": "복서"
+    }
+   ],
+   "recs": 4,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-families-ko": 2,
+    "dogs-best-general": 1,
+    "dogs-best-general-2": 1
+   },
+   "quotes": []
+  },
+  {
+   "ko": "터키시앙고라",
+   "en": "Turkish Angora",
+   "kind": "cat",
+   "life": {
+    "ko": "터키시앙고라",
+    "en": "Turkish Angora",
+    "kind": "cat",
+    "min": 13,
+    "max": 17,
+    "source": "Zoetis Petcare",
+    "url": "https://www.zoetispetcare.com/breed-explorer/breed/turkish-angora",
+    "quote": "13-17 years"
+   },
+   "genrank": [
+    {
+     "id": "3f0e1526-5a3d-400b-a54b-23cff4dcf806",
+     "slug": "터키시앙고라",
+     "name": "터키시앙고라"
+    }
+   ],
+   "recs": 4,
+   "recsWithLife": 0,
+   "questions": {
+    "cat-breeds-affectionate-ko": 1,
+    "cats-best-general-2": 3
+   },
+   "quotes": []
+  },
+  {
+   "ko": "화이트 클라우드 마운틴 미노우",
+   "en": "White Cloud Mountain Minnow",
+   "kind": "fish",
+   "life": {
+    "ko": "화이트 클라우드 마운틴 미노우",
+    "en": "White Cloud Mountain Minnow",
+    "kind": "fish",
+    "min": 3,
+    "max": 5,
+    "source": "WebMD",
+    "url": "https://www.webmd.com/pets/what-to-know-about-white-cloud-minnows",
+    "quote": "the expected white cloud minnow lifespan is 3 to 5 years"
+   },
+   "genrank": [
+    {
+     "id": "1dc80145-8d9e-4e47-989f-f7e75784df7d",
+     "slug": "화이트클라우드마운틴미노우",
+     "name": "화이트클라우드마운틴미노우"
+    }
+   ],
+   "recs": 4,
+   "recsWithLife": 0,
+   "questions": {
+    "pets-best-general": 4
+   },
+   "quotes": []
+  },
+  {
+   "ko": "잉글리시 코커 스패니얼",
+   "en": "English Cocker Spaniel",
+   "kind": "dog",
+   "life": {
+    "ko": "잉글리시 코커 스패니얼",
+    "en": "English Cocker Spaniel",
+    "kind": "dog",
+    "min": 12,
+    "max": 14,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/english-cocker-spaniel/",
+    "quote": "Life Expectancy: 12-14 years"
+   },
+   "genrank": [
+    {
+     "id": "d67645de-edd9-4373-b9ef-90af29302a1f",
+     "slug": "잉글리시-코커-스패니얼",
+     "name": "잉글리시 코커 스패니얼"
+    }
+   ],
+   "recs": 3,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 2,
+    "dogs-best-general-2": 1
+   },
+   "quotes": []
+  },
+  {
+   "ko": "푸숑",
+   "en": "Poochon (Bichon Frise x Poodle)",
+   "kind": "dog",
+   "life": {
+    "ko": "푸숑",
+    "en": "Poochon (Bichon Frise x Poodle)",
+    "kind": "dog",
+    "min": null,
+    "max": null,
+    "source": null,
+    "url": null,
+    "quote": null,
+    "note": "출처 못 찾음 (수의학 출처 없음, 애견 사이트만 있음)"
+   },
+   "genrank": [
+    {
+     "id": "e228a86e-2976-42ea-9785-711c80a693b7",
+     "slug": "푸숑",
+     "name": "푸숑"
+    }
+   ],
+   "recs": 3,
+   "recsWithLife": 0,
+   "questions": {
+    "dogs-best-general": 1,
+    "dogs-best-general-3": 2
+   },
+   "quotes": []
+  },
+  {
+   "ko": "마카우",
+   "en": "Macaw",
+   "kind": "bird",
+   "life": {
+    "ko": "마카우",
+    "en": "Macaw",
+    "kind": "bird",
+    "min": 50,
+    "max": 60,
+    "source": "VCA Animal Hospitals",
+    "url": "https://vcahospitals.com/know-your-pet/macaws---general",
+    "quote": "Average 50–60 years (maximum 75 years)",
+    "note": "미니 마카우는 30~40년"
+   },
+   "genrank": [
+    {
+     "id": "f3549199-2db7-4493-b8ed-8bfa7f714b85",
+     "slug": "마카우",
+     "name": "마카우"
+    }
+   ],
+   "recs": 3,
+   "recsWithLife": 1,
+   "questions": {
+    "pets-best-general-2": 3
+   },
+   "quotes": [
+    {
+     "text": "대형 앵무새(예: 아마존앵무, 마카우)는 지능이 높고 소리가 크며 긴 수명을 가지므로, 충분한 시간과 환경적 준비가 필요합니다.[4] [7]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-12-06",
+     "q": "pets-best-general-2"
+    }
+   ]
+  },
+  {
+   "ko": "세네갈앵무",
+   "en": "Senegal Parrot",
+   "kind": "bird",
+   "life": {
+    "ko": "세네갈앵무",
+    "en": "Senegal Parrot",
+    "kind": "bird",
+    "min": 25,
+    "max": 30,
+    "source": "VCA Animal Hospitals",
+    "url": "https://vcahospitals.com/know-your-pet/senegal-parrots---general",
+    "quote": "Average lifespan is 25–30 years"
+   },
+   "genrank": [
+    {
+     "id": "7a35f442-e59e-40a0-8bf7-206bdad535ac",
+     "slug": "세네갈앵무",
+     "name": "세네갈앵무"
+    }
+   ],
+   "recs": 3,
+   "recsWithLife": 0,
+   "questions": {
+    "pets-best-general-2": 3
+   },
+   "quotes": []
+  },
+  {
+   "ko": "사자나미",
+   "en": "Lineolated (Barred) Parakeet",
+   "kind": "bird",
+   "life": {
+    "ko": "사자나미",
+    "en": "Lineolated (Barred) Parakeet",
+    "kind": "bird",
+    "min": null,
+    "max": 15,
+    "source": "Smithsonian's National Zoo",
+    "url": "https://nationalzoo.si.edu/animals/barred-parakeet",
+    "quote": "up to 15 years in human care",
+    "note": "최대값만 제시(야생은 약 10년)"
+   },
+   "genrank": [
+    {
+     "id": "157b5a53-72ce-4284-82f0-e66e4556b8a4",
+     "slug": "사자나미",
+     "name": "사자나미"
+    }
+   ],
+   "recs": 3,
+   "recsWithLife": 1,
+   "questions": {
+    "pets-best-general-2": 3
+   },
+   "quotes": [
+    {
+     "text": "수명: 10~15년",
+     "model": "google/gemini-3.6-flash",
+     "week": "2026-11-08",
+     "q": "pets-best-general-2"
+    }
+   ]
+  },
+  {
+   "ko": "웨스트 하이랜드 화이트 테리어",
+   "en": "West Highland White Terrier",
+   "kind": "dog",
+   "life": {
+    "ko": "웨스트 하이랜드 화이트 테리어",
+    "en": "West Highland White Terrier",
+    "kind": "dog",
+    "min": 13,
+    "max": 15,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/west-highland-white-terrier/",
+    "quote": "Life Expectancy: 13-15 years"
+   },
+   "genrank": [
+    {
+     "id": "92309f55-c074-42be-a426-55a2000fb3df",
+     "slug": "웨스트-하이랜드-화이트-테리어",
+     "name": "웨스트 하이랜드 화이트 테리어"
+    }
+   ],
+   "recs": 2,
+   "recsWithLife": 0,
+   "questions": {
+    "dogs-best-general": 2
+   },
+   "quotes": []
+  },
+  {
+   "ko": "로트와일러",
+   "en": "Rottweiler",
+   "kind": "dog",
+   "life": {
+    "ko": "로트와일러",
+    "en": "Rottweiler",
+    "kind": "dog",
+    "min": 9,
+    "max": 10,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/rottweiler/",
+    "quote": "Life Expectancy: 9-10 years"
+   },
+   "genrank": [
+    {
+     "id": "30b68030-f42a-491d-8e6e-8a4ba4a8f95e",
+     "slug": "로트와일러",
+     "name": "로트와일러"
+    }
+   ],
+   "recs": 2,
+   "recsWithLife": 0,
+   "questions": {
+    "dogs-best-general-2": 2
+   },
+   "quotes": []
+  },
+  {
+   "ko": "체리새우",
+   "en": "Cherry Shrimp",
+   "kind": "shrimp",
+   "life": {
+    "ko": "체리새우",
+    "en": "Cherry Shrimp",
+    "kind": "shrimp",
+    "min": null,
+    "max": 2,
+    "source": "WebMD",
+    "url": "https://www.webmd.com/pets/what-to-know-about-red-cherry-shrimp",
+    "quote": "It’s rare for them to live for more than two years.",
+    "note": "최대값만 제시"
+   },
+   "genrank": [
+    {
+     "id": "5f68b1d1-e2a3-4c8d-8795-6651b0c6019b",
+     "slug": "체리새우",
+     "name": "체리새우"
+    }
+   ],
+   "recs": 2,
+   "recsWithLife": 0,
+   "questions": {
+    "pets-best-general": 1,
+    "low-maintenance-pets-ko": 1
+   },
+   "quotes": []
+  },
+  {
+   "ko": "라고토 로마그놀로",
+   "en": "Lagotto Romagnolo",
+   "kind": "dog",
+   "life": {
+    "ko": "라고토 로마그놀로",
+    "en": "Lagotto Romagnolo",
+    "kind": "dog",
+    "min": 15,
+    "max": 17,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/lagotto-romagnolo/",
+    "quote": "Life Expectancy: 15-17 years"
+   },
+   "genrank": [
+    {
+     "id": "ecc3f557-cc4d-4959-8f38-a15207388d9c",
+     "slug": "라고토-로마그놀로",
+     "name": "라고토 로마그놀로"
+    }
+   ],
+   "recs": 1,
+   "recsWithLife": 0,
+   "questions": {
+    "dogs-best-general": 1
+   },
+   "quotes": []
+  },
+  {
+   "ko": "미누에트",
+   "en": "Minuet (Napoleon)",
+   "kind": "cat",
+   "life": {
+    "ko": "미누에트",
+    "en": "Minuet (Napoleon)",
+    "kind": "cat",
+    "min": 13,
+    "max": 17,
+    "source": "Zoetis Petcare",
+    "url": "https://www.zoetispetcare.com/breed-explorer/breed/minuet",
+    "quote": "13-17 years",
+    "note": "신생 품종이라 자료가 적음"
+   },
+   "genrank": [
+    {
+     "id": "01a88c53-385f-43f3-a89f-944a27ee6624",
+     "slug": "미누에트",
+     "name": "미누에트"
+    }
+   ],
+   "recs": 1,
+   "recsWithLife": 0,
+   "questions": {
+    "cats-best-general-2": 1
+   },
+   "quotes": []
+  },
+  {
+   "ko": "베타",
+   "en": "Betta",
+   "kind": "fish",
+   "life": {
+    "ko": "베타",
+    "en": "Betta",
+    "kind": "fish",
+    "min": 3,
+    "max": 5,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/fish/care/betta-fish-facts",
+    "quote": "Most bettas live three to five years"
+   },
+   "genrank": [
+    {
+     "id": "0ca5a3cc-cac9-46c7-a359-51a15312bbe2",
+     "slug": "베타-시암싸움물고기",
+     "name": "베타(시암싸움물고기)"
+    }
+   ],
+   "recs": 1,
+   "recsWithLife": 0,
+   "questions": {
+    "pets-best-general": 1
+   },
+   "quotes": []
+  },
+  {
+   "ko": "아마노새우",
+   "en": "Amano Shrimp",
+   "kind": "shrimp",
+   "life": {
+    "ko": "아마노새우",
+    "en": "Amano Shrimp",
+    "kind": "shrimp",
+    "min": null,
+    "max": 4,
+    "source": "Practical Fishkeeping",
+    "url": "https://www.practicalfishkeeping.co.uk/features/amano-shrimp-spineless-heroes/",
+    "quote": "you can expect a lifespan of up to four years",
+    "note": "최대값만 제시, 관상어 전문지(취미 출처)"
+   },
+   "genrank": [
+    {
+     "id": "997dcbdc-8122-4a78-b999-715dec58132d",
+     "slug": "아마노새우",
+     "name": "아마노새우"
+    }
+   ],
+   "recs": 1,
+   "recsWithLife": 0,
+   "questions": {
+    "pets-best-general": 1
+   },
+   "quotes": []
+  },
+  {
+   "ko": "패럿렛",
+   "en": "Parrotlet",
+   "kind": "bird",
+   "life": {
+    "ko": "패럿렛",
+    "en": "Parrotlet",
+    "kind": "bird",
+    "min": 15,
+    "max": 20,
+    "source": "WebMD",
+    "url": "https://www.webmd.com/pets/what-to-know-parrotlet",
+    "quote": "The typical parrotlet lifespan is between 15 and 20 years."
+   },
+   "genrank": [
+    {
+     "id": "94d15395-d6bd-4534-a839-05676b8b647b",
+     "slug": "패럿렛-parrotlet",
+     "name": "패럿렛(parrotlet)"
+    }
+   ],
+   "recs": 1,
+   "recsWithLife": 0,
+   "questions": {
+    "pets-best-general-2": 1
+   },
+   "quotes": []
+  }
+ ]
+}
