@@ -113,6 +113,7 @@ urls.push(page({ file: "/findings/index.html", nav: "find", title: "AI는 강아
 urls.push(page({ file: "/saved/index.html", nav: "saved", title: "담은 동물 — 나란히 재 보기 | 키우기 전에", desc: "후보로 담은 동물의 수명을 나란히 놓고 봅니다.",
   body: `<h1>담은 동물</h1><p class="lede">후보로 담은 동물을 나란히 놓고 함께할 시간을 견줘 봐요. 이 기기에만 저장돼요.</p>${whoBox}<ol class="list" id="savedlist"></ol><p class="empty" id="savedempty">아직 담은 동물이 없어요. <a href="/">동물 고르러 가기</a></p>` }));
 
+page({ file: "/404.html", title: "없는 쪽이에요 | 키우기 전에", desc: "주소를 다시 확인해 주세요.", body: `<h1>없는 쪽이에요</h1><p class="lede">주소가 바뀌었거나 아직 자료가 없는 동물이에요.</p><p><a class="btn main" href="/">처음 화면에서 동물 고르기</a></p>` });
 writeFileSync(`${out}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map((u) => `<url><loc>${esc(u)}</loc></url>`).join("")}</urlset>`);
 writeFileSync(`${out}/robots.txt`, `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log(`페이지 ${urls.length}개 → dist/`);
