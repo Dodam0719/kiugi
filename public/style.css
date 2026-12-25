@@ -99,3 +99,22 @@ footer p { margin: 4px 0; }
   nav.top { display: flex; gap: 14px; }
   nav.top a { margin-left: 0; white-space: nowrap; }
 }
+
+/* 첫 화면 발견 */
+.found { border-top: 3px solid var(--ink); padding: 14px 0 4px; margin: 8px 0 22px; }
+.found .num { font-size: 56px; font-weight: 800; letter-spacing: -0.04em; line-height: 1; margin: 0 0 8px; color: var(--over); font-variant-numeric: tabular-nums; }
+.found .num span { font-size: 24px; color: var(--muted); font-weight: 700; }
+.found .what { margin: 0 0 8px; }
+.ex { color: var(--muted); }
+.h3 { font-size: 17px; margin: 0 0 6px; }
+.week { border: 1px dashed #c9ccd2; border-radius: var(--r); padding: 12px 14px; margin: 22px 0; }
+.week p { margin: 4px 0; }
+/* 가족 일 · 다음에 할 일 */
+.events { list-style: none; padding: 0; margin: 8px 0; }
+.events li { padding: 7px 0; border-bottom: 1px dashed var(--line); }
+.events b { display: inline-block; min-width: 3.2em; font-variant-numeric: tabular-nums; }
+.tape .ev { position: absolute; top: 0; bottom: 0; width: 3px; margin-left: -1px; background: var(--span); }
+.next { padding-left: 1.2em; }
+.next li { margin: 0 0 18px; }
+canvas.card { display: block; width: 100%; max-width: 360px; height: auto; border: 1px solid var(--line); margin-top: 10px; }
+td.over, b.over { color: var(--over); font-weight: 700; }

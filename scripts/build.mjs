@@ -16,7 +16,7 @@ rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
 cpSync(`${root}/public`, out, { recursive: true });
 
-const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const slug = (s) => s.replace(/\s+/g, "-").replace(/[()·,/]/g, "");
 const KIND = { dog: "강아지", cat: "고양이", bird: "앵무새", fish: "물고기", shrimp: "새우" };
 const MODEL = (m) => ({ "anthropic/claude-haiku-5.5": "Claude", "openai/gpt-6-luna": "ChatGPT", "google/gemini-3.5-flash-lite": "Gemini", "google/gemini-3.6-flash": "Gemini", "serpapi/google-ai-overview": "구글 AI 개요", "serpapi/google-ai-mode": "구글 AI 모드", "serpapi/naver-ai-mode": "네이버 AI탭", "serpapi/naver-ai-overview": "네이버 AI 브리핑", "serpapi/bing-copilot": "Copilot" })[m] || m.split("/").pop();
@@ -48,7 +48,7 @@ function page({ file, title, desc, body, nav = "", og = "/og.png" }) {
 <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${esc(url)}"><meta property="og:image" content="${SITE}${og}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="stylesheet" href="/style.css">
 </head><body><header class="top"><div class="wrap"><a class="mark" href="/"><i aria-hidden="true"></i>키우기 전에</a><nav class="top"><a href="/"${nav === "home" ? ' aria-current="page"' : ""}>재 보기</a><a href="/findings/"${nav === "find" ? ' aria-current="page"' : ""}>AI가 빠뜨린 것</a><a href="/saved/"${nav === "saved" ? ' aria-current="page"' : ""}>담은 동물</a></nav></div></header>
-<main class="wrap">${status.ok ? "" : `<p class="notice">GenRank.com 새 측정을 읽지 못해 ${wk(D.latest)} 측정 자료를 보여 주고 있어요. (${esc(status.error || "")})</p>`}${body}</main>
+<main class="wrap">${status.ok ? (status.slow ? `<p class="notice">GenRank.com 응답이 느려 ${status.slow}번 다시 받았어요. 측정 주 ${wk(D.latest)} 자료예요.</p>` : "") : `<p class="notice">GenRank.com 새 측정을 읽지 못해 ${wk(D.latest)} 측정 자료를 보여 주고 있어요. (${esc(status.error || "")})</p>`}${body}</main>
 <footer class="wrap"><p>데이터 출처: <a href="https://www.genrank.com/ko-kr">GenRank.com</a> · 측정 주 ${wk(D.latest)} (매주 일요일 새 측정) · 답변 원문 ${D.questions.reduce((s, q) => s + q.answers, 0).toLocaleString()}개, ${wk(D.questions[0].weeks[0])}~${wk(D.latest)}</p><p>평균 수명은 미국애견협회(AKC), 고양이애호가협회(CFA), VCA 동물병원 등 공식 자료입니다. 개체마다 다르며 수의사 상담을 대신하지 않습니다.</p><p>만든 곳: 도담랩 · <a href="https://github.com/Dodam0719/kiugi">소스 코드</a></p></footer>
 <script src="/app.js" defer></script></body></html>`;
   mkdirSync(path.dirname(`${out}${file}`), { recursive: true });
@@ -71,44 +71,69 @@ function listFor(q, limit = 30) {
 // 첫 화면: 가장 많이 물은 '아파트 강아지' 질문
 const homeQ = qs.find((q) => q.slug === "dog-breeds-apartment-living-ko") || qs[0];
 const chips = (cur) => `<nav class="qs" aria-label="AI에게 물은 질문">${qs.filter((q) => q.status === "active").map((q) => `<a href="/q/${q.slug}/"${q.slug === cur ? ' aria-current="page"' : ""}>${esc(qShort(q.text))}</a>`).join("")}</nav>`;
-const qHead = (q) => `<p class="small">AI 6곳에 매주 묻는 질문 <a href="${GR}/q/${q.slug}">“${esc(q.text)}”</a> · ${q.weeks.length}주 동안 답 ${q.answers}개 · 수명을 말한 답 <b>${q.withLife}개</b></p>`;
+const qHead = (q) => `<p class="small">AI 6곳에 매주 묻는 질문 <a href="${GR}/q/${q.slug}">“${esc(q.text)}”</a> · ${q.weeks.length}주 동안 답 ${q.answers}개 · 수명을 말한 답 <b${q.withLife ? "" : ' class="over"'}>${q.withLife}개</b>${q.avgLife ? ` · 추천된 동물의 평균 수명 <b>${q.avgLife}년</b>` : ""}</p>`;
+const aLink = (ko) => (byKo.has(ko) ? `<a href="/a/${slug(ko)}/">${esc(ko)}</a>` : esc(ko));
+const weekly = (q) => (q.added?.length || q.dropped?.length) ? `<section class="week" aria-label="이번 주 달라진 것"><h2 class="h3">이번 주(${wk(q.weeks.at(-1))} 측정) 달라진 것</h2>
+<p>${q.added?.length ? `새로 추천: ${q.added.map(aLink).join(", ")}` : "새로 추천된 동물 없음"}<br>${q.dropped?.length ? `지난주엔 있었는데 빠짐: ${q.dropped.map(aLink).join(", ")}` : "빠진 동물 없음"}</p>
+<p class="small">GenRank.com은 매주 일요일 새로 측정해요. 다음 주에 다시 오면 AI의 추천이 어떻게 바뀌었는지 볼 수 있어요.</p></section>` : "";
+// 첫 화면의 발견: 수명을 한 번도 말하지 않은 강아지 질문들 vs '대형견은 수명이 짧다'고 경고한 중대형견 질문
+const SHORT = { "dog-breeds-apartment-living-ko": "아파트", "dog-breeds-easiest-train-ko": "훈련 쉬운", "dogs-best-general": "털 안 빠지는", "dogs-best-general-3": "많이 키우는", "dog-breeds-families-ko": "가족" };
+const zeroDog = qs.filter((q) => q.kind === "dog" && q.status === "active" && q.withLife === 0);
+const bigDog = qs.find((q) => q.slug === "dogs-best-general-2");
+const zN = zeroDog.reduce((s, q) => s + q.answers, 0);
+const zAvg = +(zeroDog.reduce((s, q) => s + q.avgLife * q.answers, 0) / zN).toFixed(1);
+const bigQuote = bigDog?.quotes.filter((x) => /대형견.*수명이 짧/.test(x.text)).map((x) => ({ ...x, text: x.text.replace(/^[-•\s]*(주의점|수명)?\s*:?\s*/, "") })).sort((x, y) => x.text.length - y.text.length)[0];
+const finding = `<section class="found" aria-label="데이터에서 찾은 사실"><p class="num">0<span> / ${zN}</span></p>
+<p class="what">강아지 품종을 물은 질문 ${zeroDog.length}개(${zeroDog.map((q) => `<a href="${GR}/q/${q.slug}" title="${esc(q.text)}">${esc(SHORT[q.slug] || qShort(q.text))}</a>`).join("·")})의 AI 답 ${zN}개 가운데 <b>수명을 말한 답은 하나도 없었어요.</b> 이 답들이 권한 품종은 평균 ${zAvg}년을 삽니다.</p>
+${bigDog ? `<p class="what small">수명이 더 짧은 <a href="${GR}/q/${bigDog.slug}">중대형견</a>(평균 ${bigDog.avgLife}년)을 물었을 때만 ${bigDog.withLife}개 답이 수명을 말했어요.${bigQuote ? ` “${esc(bigQuote.text.slice(0, 70))}” — ${MODEL(bigQuote.model)}, ${wk(bigQuote.week)}` : ""}</p>` : ""}
+<p class="small">${wk(qs[0].weeks[0])}~${wk(D.latest)} GenRank.com 측정 · <a href="/findings/">어떻게 세었나</a></p></section>`;
 
-urls.push(page({ file: "/index.html", nav: "home", title: "키우기 전에 — AI가 추천한 반려동물, 함께할 시간을 재 보세요", desc: "AI가 '키우기 좋다'고 한 강아지·고양이·앵무새의 평균 수명을 내 나이로 바꿔 봅니다. 이 아이가 떠날 때 나는 몇 살일까요.",
-  body: `<h1>데려오기 전에,<br>함께할 시간을 재 보세요</h1><p class="lede">AI가 “키우기 좋다”고 한 동물이 몇 년을 사는지, 그때 나와 가족은 몇 살인지 줄자로 보여 줍니다.</p>${whoBox}${chips(homeQ.slug)}${qHead(homeQ)}${listFor(homeQ)}` }));
+urls.push(page({ file: "/index.html", nav: "home", title: "키우기 전에 — AI가 추천한 반려동물, 함께할 시간을 재 보세요", desc: "AI가 “키우기 좋다”고 한 강아지·고양이·앵무새의 평균 수명을 내 나이로 바꿔 봅니다. 이 아이가 떠날 때 나는 몇 살일까요.",
+  body: `<h1>데려오기 전에,<br>함께할 시간을 재 보세요</h1><p class="lede">AI가 “키우기 좋다”고 한 동물이 몇 년을 사는지, 그때 나와 가족은 몇 살인지 줄자로 보여 줍니다.</p>${finding}${whoBox}${chips(homeQ.slug)}${qHead(homeQ)}${listFor(homeQ)}${weekly(homeQ)}` }));
 
 for (const q of qs) urls.push(page({ file: `/q/${q.slug}/index.html`, nav: "home", title: `${qShort(q.text)} — 함께할 시간 재 보기 | 키우기 전에`, desc: `“${q.text}” AI 답에 나온 동물의 평균 수명과, 그때 나의 나이.`,
-  body: `<h1>${esc(q.text)}</h1><p class="lede">AI가 꼽은 동물을 데려오면 몇 년을 함께하는지 재 봅니다.</p>${whoBox}${chips(q.slug)}${qHead(q)}${q.status !== "active" ? `<p class="notice">GenRank.com이 이 질문을 더 묻지 않아요. ${wk(q.weeks.at(-1))} 측정까지의 답입니다.</p>` : ""}${listFor(q)}` }));
+  body: `<h1>${esc(q.text)}</h1><p class="lede">AI가 꼽은 동물을 데려오면 몇 년을 함께하는지 재 봅니다.</p>${whoBox}${chips(q.slug)}${qHead(q)}${q.status !== "active" ? `<p class="notice">GenRank.com이 이 질문을 더 묻지 않아요. ${wk(q.weeks.at(-1))} 측정까지의 답입니다.</p>` : ""}${listFor(q)}${weekly(q)}` }));
 
 for (const a of animals) {
   const qList = Object.entries(a.questions).sort((x, y) => y[1] - x[1]).map(([s, n]) => { const q = qs.find((x) => x.slug === s); return q ? `<li><a href="/q/${s}/">${esc(q.text)}</a> — AI 답 ${n}개 (<a href="${GR}/q/${s}">GenRank.com</a>)</li>` : ""; }).join("");
   const quotes = a.quotes.slice(-5).reverse();
   const sm = scaleOf([a]);
-  const over = ADOPT + a.life.max;
-  urls.push(page({ file: `/a/${slug(a.ko)}/index.html`, nav: "home", title: `${a.ko}, 데려오면 몇 년 함께할까 — 평균 수명 ${a.life.min}~${a.life.max}년 | 키우기 전에`, desc: `AI 답 ${a.recs}개가 ${a.ko}를 추천했고, 그중 수명을 말한 답은 ${a.recsWithLife}개였어요. 평균 수명 ${a.life.min}~${a.life.max}년.`,
+  // 견줘 볼 후보: 같은 종류에서 많이 추천된 동물 중 더 짧게·더 길게 사는 하나씩
+  const same = animals.filter((b) => b.kind === a.kind && b.ko !== a.ko).sort((x, y) => y.recs - x.recs);
+  const alts = [same.find((b) => b.life.max <= a.life.max - 3), same.find((b) => b.life.max >= a.life.max + 3)].filter(Boolean);
+  urls.push(page({ file: `/a/${slug(a.ko)}/index.html`, nav: "home", title: `${a.ko}, 데려오면 몇 년 함께할까 — 평균 수명 ${a.life.min}~${a.life.max}년 | 키우기 전에`, desc: `${a.ko} 평균 수명 ${a.life.min}~${a.life.max}년. 데려오면 몇 살까지 함께하는지 내 나이로 재 봅니다. AI 답 ${a.recs}개가 ${a.ko}를 추천했고, 그중 수명을 말한 답은 ${a.recsWithLife}개였어요. `,
     body: `<p class="small">${KIND[a.kind] || ""} · <a href="${GR}/e/${encodeURIComponent(a.genrank[0].slug)}">GenRank.com에서 보기</a></p><h1>${esc(a.ko)}</h1>
 <p class="big" data-min="${a.life.min}" data-max="${a.life.max}">${a.life.min}~${a.life.max}<span class="u">년</span></p>${srcLine(a)}
 <blockquote>“${esc(a.life.quote)}” — ${esc(a.life.source)}</blockquote>
-<h2>그때 우리 가족은</h2>${whoBox}<div data-min="${a.life.min}" data-max="${a.life.max}"><p class="say">${ADOPT}년에 데려오면 ${ADOPT + a.life.max}년까지 함께할 수 있어요.</p><ul class="fam" id="fam"></ul></div>${tape(a, sm)}<div class="scale"><span>데려온 해</span><span>${sm}년 뒤</span></div>
-<div class="actions"><button class="btn main" type="button" data-save="${esc(a.ko)}" data-min="${a.life.min}" data-max="${a.life.max}" data-href="/a/${slug(a.ko)}/">후보에 담기</button><button class="btn" type="button" data-share>가족에게 보내기</button></div>
+<h2>그때 우리 가족은</h2>${whoBox}<div data-min="${a.life.min}" data-max="${a.life.max}"><p class="say">${ADOPT}년에 데려오면 ${ADOPT + a.life.max}년까지 함께할 수 있어요.</p><ul class="fam" id="fam"></ul></div><div id="evtape" data-scale="${sm}">${tape(a, sm)}</div><div class="scale"><span>데려온 해</span><span>${sm}년 뒤</span></div>
+<h2>함께하는 동안 우리 집에 일어날 일</h2><ol class="events" id="events" data-ko="${esc(a.ko)}" data-min="${a.life.min}" data-max="${a.life.max}"><li class="small">위에 태어난 해를 넣으면, ${esc(a.ko)}와 함께하는 동안 가족에게 일어날 일(아이 입학·수능, 내 환갑 등)이 해마다 나와요.</li></ol>
+<h2>다음에 할 일</h2><ol class="next">
+<li><b>가족과 약속하기</b> — 누가 언제까지 돌볼지 한 장으로 정리해 가족에게 보내요.<div class="actions"><button class="btn main" type="button" data-card>가족 약속 카드 만들기</button><button class="btn" type="button" data-share>링크 보내기</button></div><canvas id="card" width="1080" height="1350" hidden></canvas><p class="small" id="cardmsg" role="status"></p></li>
+<li><b>다른 후보와 견주기</b> — ${alts.length ? alts.map((b) => `<a href="/a/${slug(b.ko)}/">${esc(b.ko)}</a>(${b.life.min}~${b.life.max}년)`).join(", ") + "와 함께할 시간을 견줘 봐요." : "같은 종류의 다른 동물과 견줘 봐요."}<div class="actions"><button class="btn" type="button" data-save="${esc(a.ko)}" data-min="${a.life.min}" data-max="${a.life.max}" data-href="/a/${slug(a.ko)}/">후보에 담기</button></div></li>
+<li><b>AI 답 원문 보기</b> — <a href="${GR}/e/${encodeURIComponent(a.genrank[0].slug)}">GenRank.com에서 ${esc(a.ko)}</a>를 추천한 AI 답을 직접 읽어 봐요.</li></ol>
 <h2>AI는 수명을 말했을까</h2><p>${D.questions[0] ? `${wk(qs[0].weeks[0])}부터 ${wk(D.latest)}까지` : ""} AI 답 <b>${a.recs}개</b>가 ${esc(a.ko)}를 추천했고, 그 가운데 ${esc(a.ko)}의 수명을 말한 답은 <b class="${a.recsWithLife / a.recs < 0.2 ? "over" : ""}">${a.recsWithLife}개(${pct(a.recsWithLife, a.recs)}%)</b>였어요.</p>
 ${quotes.length ? `<ul class="quotes">${quotes.map((x) => `<li><blockquote>${esc(x.text)}<span class="by">${MODEL(x.model)} · ${wk(x.week)} 측정 · <a href="${GR}/q/${x.q}">질문 원문</a></span></blockquote></li>`).join("")}</ul>` : `<p class="empty">수명을 말한 답이 없었어요.</p>`}
 <h2>어떤 질문에서 추천됐나</h2><ul>${qList}</ul>` }));
 }
 
-// 발견: 종류별로 '수명'을 말한 답의 비율
+// 발견: 종류별로 '수명'을 말한 답의 비율, 질문별로 '추천된 동물의 평균 수명'과 함께
 const group = (kinds) => { let n = 0, l = 0; for (const q of qs) if (kinds.includes(q.kind)) { n += q.answers; l += q.withLife; } return { n, l }; };
 const dog = group(["dog"]), cat = group(["cat"]);
 const bird = qs.filter((q) => q.slug === "pets-best-general-2").reduce((s, q) => ({ n: s.n + q.answers, l: s.l + q.withLife }), { n: 0, l: 0 });
 const row = (label, g) => `<div class="v">${pct(g.l, g.n)}%</div><div><b>${label}</b> 답 ${g.n}개 중 ${g.l}개<div class="bar"><i style="width:${pct(g.l, g.n)}%"></i></div></div>`;
 const longBirds = animals.filter((a) => a.kind === "bird" && a.life.max >= 40);
-urls.push(page({ file: "/findings/index.html", nav: "find", title: "AI는 강아지를 추천하며 수명을 거의 말하지 않았다 | 키우기 전에", desc: `강아지 품종을 추천한 AI 답 ${dog.n}개 중 '수명'을 말한 답은 ${dog.l}개(${pct(dog.l, dog.n)}%). GenRank.com 답변 원문 9주치를 세었습니다.`,
-  body: `<h1>AI는 강아지를 추천하며<br>수명을 거의 말하지 않았어요</h1><p class="lede">GenRank.com이 AI 6곳에 매주 묻는 반려동물 질문 ${qs.length}개, ${wk(qs[0].weeks[0])}~${wk(D.latest)} 답변 원문을 세었습니다. ‘수명’이라는 말이 들어간 답의 비율입니다.</p>
-<section class="stat">${row("강아지 품종 질문", dog)}${row("고양이 품종 질문", cat)}${row("앵무새 질문", bird)}</section>
-<p>앵무새를 물으면 대부분 수명을 말해요. 그런데 10~16년을 함께하는 강아지와 고양이는 거의 말하지 않았어요. 가족에게 맞는 품종을 물었는데, 그 가족이 몇 년을 함께해야 하는지는 빠져 있었어요.</p>
+const dogQs = qs.filter((q) => q.kind === "dog" && q.answers > 20).sort((x, y) => x.avgLife - y.avgLife);
+urls.push(page({ file: "/findings/index.html", nav: "find", title: "AI는 오래 사는 강아지일수록 수명을 말하지 않았다 | 키우기 전에", desc: `작은 강아지를 물은 AI 답 ${zN}개 중 수명을 말한 답은 0개. 수명이 더 짧은 중대형견을 물을 때만 수명을 말했어요. GenRank.com 답변 원문 9주치를 세었습니다.`,
+  body: `<h1>AI는 오래 사는 강아지일수록<br>수명을 말하지 않았어요</h1><p class="lede">GenRank.com이 AI 6곳에 매주 묻는 반려동물 질문 ${qs.length}개, ${wk(qs[0].weeks[0])}~${wk(D.latest)} 답변 원문 ${qs.reduce((s, q) => s + q.answers, 0)}개를 세었습니다.</p>
+${finding}
+<h2>강아지 질문마다: 추천된 품종의 평균 수명과, 수명을 말한 답</h2>
+<table><thead><tr><th>질문</th><th>추천된 품종 평균 수명</th><th>수명을 말한 답</th></tr></thead><tbody>${dogQs.map((q) => `<tr><td><a href="/q/${q.slug}/">${esc(qShort(q.text))}</a> <a class="small" href="${GR}/q/${q.slug}">원문</a></td><td>${q.avgLife}년</td><td${q.withLife ? "" : ' class="over"'}>${q.withLife} / ${q.answers}</td></tr>`).join("")}</tbody></table>
+<p>수명을 말한 답은 대부분 “대형견은 수명이 짧은 편”이라는 경고였어요. 14년 가까이 사는 작은 품종을 권할 때는 그 시간이 얼마나 긴지 말하지 않았어요.</p>
+<h2>종류마다</h2><section class="stat">${row("강아지 품종 질문", dog)}${row("고양이 품종 질문", cat)}${row("앵무새 질문", bird)}</section>
 <h2>나보다 오래 살 수 있는 새</h2><p>“키우기 좋은 앵무새”라는 질문에 AI가 꼽은 새 중에는 평균 수명이 40년이 넘는 새도 있어요. 한국인 기대수명은 ${LIFE_KR}세예요(통계청 2023년 생명표).</p>
 <ol class="list">${longBirds.map((a) => `<li><div class="head"><a href="/a/${slug(a.ko)}/">${esc(a.ko)}</a><span class="n">AI 답 ${a.recs}개가 추천</span></div>${say(a)}${tape(a, 80)}<div class="scale"><span>데려온 해</span><span>80년 뒤</span></div>${srcLine(a)}</li>`).join("")}</ol>
-<h2>질문마다</h2><table><thead><tr><th>질문</th><th>답</th><th>수명을 말한 답</th></tr></thead><tbody>${qs.map((q) => `<tr><td><a href="/q/${q.slug}/">${esc(q.text)}</a> <a class="small" href="${GR}/q/${q.slug}">원문</a></td><td>${q.answers}</td><td>${q.withLife} (${pct(q.withLife, q.answers)}%)</td></tr>`).join("")}</tbody></table>
-<h2>어떻게 세었나</h2><p class="small">GenRank.com API v2의 /questions/{slug}/results 로 받은 답변 원문(response_text)에 ‘수명’이 들어 있는지 셌어요. 동물마다의 숫자는 그 동물 이름 가까운 문장에서 ‘수명’을 말한 경우만 셌어요. ‘몇 년을 산다’처럼 ‘수명’ 없이 말한 답은 빠졌을 수 있어요.</p>` }));
+<h2>질문 전체</h2><table><thead><tr><th>질문</th><th>답</th><th>수명을 말한 답</th></tr></thead><tbody>${qs.map((q) => `<tr><td><a href="/q/${q.slug}/">${esc(q.text)}</a> <a class="small" href="${GR}/q/${q.slug}">원문</a></td><td>${q.answers}</td><td>${q.withLife} (${pct(q.withLife, q.answers)}%)</td></tr>`).join("")}</tbody></table>
+<h2>어떻게 세었나</h2><p class="small">GenRank.com API v2의 /questions/{slug}/results 로 받은 답변 원문(response_text)에 ‘수명’이 들어 있는지 셌어요. 답 끝에 붙은 출처 링크의 제목(예: “골든리트리버 수명 성격…” 블로그 제목)은 AI가 한 말이 아니라서 빼고 셌어요(12월 25일에 바꿈. 링크 제목까지 세면 강아지 9%, 고양이 2%). 평균 수명은 추천 1번마다 그 품종 평균 수명의 가운데 값을 더해 나눴어요. ‘몇 년을 산다’처럼 ‘수명’ 없이 말한 답은 빠졌을 수 있어요.</p>` }));
 
 urls.push(page({ file: "/saved/index.html", nav: "saved", title: "담은 동물 — 나란히 재 보기 | 키우기 전에", desc: "후보로 담은 동물의 수명을 나란히 놓고 봅니다.",
   body: `<h1>담은 동물</h1><p class="lede">후보로 담은 동물을 나란히 놓고 함께할 시간을 견줘 봐요. 이 기기에만 저장돼요.</p>${whoBox}<ol class="list" id="savedlist"></ol><p class="empty" id="savedempty">아직 담은 동물이 없어요. <a href="/">동물 고르러 가기</a></p>` }));

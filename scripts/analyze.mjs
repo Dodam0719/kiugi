@@ -21,22 +21,30 @@ function findLife(name) {
   return null;
 }
 
+// 출처 링크 제목("[… 수명 …](https://…)")과 주소는 AI가 한 말이 아니라서 빼고 센다
+const said = (t) => t.replace(/\[[^\]]*\]\([^)]*\)/g, " ").replace(/https?:\/\/\S+/g, " ");
 const animals = new Map(); // key = 수명표 항목 ko (같은 동물의 여러 GenRank 이름을 하나로)
 const questions = [];
 for (const [cat, c] of Object.entries(index.categories)) {
   for (const q of c.questions) {
     const dir = `${raw}/${q.slug}`;
     if (!existsSync(dir)) continue;
-    const qa = { slug: q.slug, text: q.text, status: q.status, cat, kind: KIND[cat], weeks: [], answers: 0, withLife: 0, counts: {} };
+    const qa = { slug: q.slug, text: q.text, status: q.status, cat, kind: KIND[cat], weeks: [], answers: 0, withLife: 0, counts: {}, series: [], quotes: [] };
     for (const f of readdirSync(dir).sort()) {
       const d = JSON.parse(readFileSync(`${dir}/${f}`, "utf8"));
       if (d.not_measured) continue;
       qa.weeks.push(d.week_start);
+      const wk = { week: d.week_start, answers: 0, withLife: 0, counts: {} };
+      qa.series.push(wk);
       for (const r of d.responses) {
         if (r.status !== "ok") continue;
-        qa.answers++;
-        const said = /수명/.test(r.response_text);
-        if (said) qa.withLife++;
+        qa.answers++; wk.answers++;
+        const text = said(r.response_text);
+        if (/수명/.test(text)) {
+          qa.withLife++; wk.withLife++;
+          const m = text.replace(/\*\*/g, "").split(/(?<=[.!?。])\s+|\n+/).find((x) => /수명/.test(x));
+          if (m && qa.quotes.length < 30) qa.quotes.push({ text: m.replace(/[|#*]/g, " ").replace(/\s+/g, " ").trim().slice(0, 160), model: r.model_id, week: d.week_start });
+        }
         const seen = new Set();
         for (const e of r.entities) {
           const L = findLife(e.name);
@@ -48,9 +56,10 @@ for (const [cat, c] of Object.entries(index.categories)) {
           a.recs++;
           a.questions[q.slug] = (a.questions[q.slug] || 0) + 1;
           qa.counts[L.ko] = (qa.counts[L.ko] || 0) + 1;
+          wk.counts[L.ko] = (wk.counts[L.ko] || 0) + 1;
           // 이 동물 이름 가까이에서 수명을 말한 문장을 원문에서 그대로 뽑는다
           const names = [e.name, L.ko, ...(L.aliases || [])].flatMap((n) => n.split(/[()（）,/]/)).map((s) => s.trim()).filter((s) => s.length > 1);
-          const sentences = r.response_text.replace(/\*\*/g, "").split(/(?<=[.!?。])\s+|\n+/);
+          const sentences = said(r.response_text).replace(/\*\*/g, "").split(/(?<=[.!?。])\s+|\n+/);
           let hit = null;
           for (let i = 0; i < sentences.length && !hit; i++) {
             if (!names.some((n) => sentences[i].includes(n))) continue;
@@ -63,6 +72,12 @@ for (const [cat, c] of Object.entries(index.categories)) {
         }
       }
     }
+    // 추천 1번당 평균 수명(최소·최대의 가운데), 이번 주와 지난주에 새로 나오거나 빠진 동물
+    let sum = 0, n = 0;
+    for (const [ko, c] of Object.entries(qa.counts)) { const L = lifeBy.get(norm(ko)); if (L?.min && L?.max) { sum += ((L.min + L.max) / 2) * c; n += c; } }
+    qa.avgLife = n ? +(sum / n).toFixed(1) : null;
+    const [prev, last] = qa.series.slice(-2);
+    if (prev && last) { qa.added = Object.keys(last.counts).filter((k) => !prev.counts[k]); qa.dropped = Object.keys(prev.counts).filter((k) => !last.counts[k]); }
     questions.push(qa);
   }
 }

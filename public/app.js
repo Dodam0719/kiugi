@@ -8,12 +8,27 @@ const known = () => st.people.filter((p) => yr(p.born));
 
 function ageLine(min, max) {
   const ps = known();
-  if (!ps.length) return "";
   const a = st.adopt;
+  if (!ps.length) return `<span class="ex">1990년생이라면 그때 ${a + min - 1990}~${a + max - 1990}세.</span>`; // 넣기 전에도 결과가 보이게 예시
   return ps.map((p) => {
     const lo = a + min - p.born, hi = a + max - p.born;
     return `그때 ${esc(p.name || "가족")} <b>${lo}~${hi}세</b>`;
   }).join(", ") + ".";
+}
+
+// 함께하는 동안 가족에게 일어날 일. 아이(데려올 때 20세 미만)는 학교, 어른은 환갑·은퇴·기대수명
+const KID = [[8, "초등학교 입학"], [14, "중학교 입학"], [17, "고등학교 입학"], [19, "수능"], [20, "성인"]];
+const ADULT = [[50, "쉰 살"], [60, "환갑"], [65, "은퇴 나이"], [84, "한국인 기대수명(83.5세)"]];
+function events(min, max) {
+  const a = st.adopt, out = [];
+  for (const p of known()) {
+    const age0 = a - p.born;
+    for (const [age, what] of age0 < 20 ? KID : ADULT) {
+      const y = +p.born + age;
+      if (y > a && y <= a + max) out.push({ y, who: p.name || "가족", what, pet: y - a, late: y > a + min });
+    }
+  }
+  return out.sort((x, y) => x.y - y.y);
 }
 
 function renderPeople() {
@@ -38,7 +53,44 @@ function render() {
       ? ps.map((p) => { const hi = a + max - p.born; return `<li>${esc(p.name || "가족")} — 데려올 때 ${a - p.born}세, 떠날 무렵 <b>${a + min - p.born}~${hi}세</b>${hi >= 83 ? ' <span class="over">· 한국인 기대수명(83.5세)을 넘어요</span>' : ""}</li>`; }).join("")
       : `<li class="small">위에 태어난 해를 넣으면 가족마다 나이가 나와요.</li>`;
   }
+  const ev = document.getElementById("events");
+  if (ev && known().length) {
+    const min = +ev.dataset.min, max = +ev.dataset.max, list = events(min, max);
+    ev.innerHTML = list.length
+      ? list.map((x) => `<li><b>${x.y}</b> ${esc(x.who)} ${esc(x.what)} <span class="small">· ${esc(ev.dataset.ko)} ${x.pet}살${x.late ? " (평균 수명 끝자락)" : ""}</span></li>`).join("") + `<li><b>${a + min}~${a + max}</b> ${esc(ev.dataset.ko)}가 떠날 무렵</li>`
+      : `<li>함께하는 ${max}년 동안 표시할 가족 행사가 없어요. 아이가 있다면 “가족 더하기”로 넣어 보세요.</li>`;
+    const tape = document.querySelector("#evtape .tape"), sc = +document.getElementById("evtape")?.dataset.scale;
+    if (tape && sc) { tape.querySelectorAll(".ev").forEach((n) => n.remove()); for (const x of list) tape.insertAdjacentHTML("beforeend", `<i class="ev" style="left:${((x.y - a) / sc) * 100}%" title="${x.y} ${esc(x.who)} ${esc(x.what)}"></i>`); }
+  }
   renderSaved();
+}
+
+// 가족 약속 카드: 캔버스에 그려 그림으로 저장하거나 보낸다
+async function makeCard(btn) {
+  const ev = document.getElementById("events"), c = document.getElementById("card"), msg = document.getElementById("cardmsg");
+  const ko = ev.dataset.ko, min = +ev.dataset.min, max = +ev.dataset.max, a = st.adopt, ps = known();
+  if (!ps.length) { msg.textContent = "먼저 위에 태어난 해를 넣어 주세요."; document.querySelector('[data-person="0"]')?.focus(); return; }
+  msg.textContent = "카드를 만드는 중이에요…";
+  await document.fonts.ready;
+  const x = c.getContext("2d"), F = (w, s) => `${w} ${s}px "Pretendard Variable", Pretendard, sans-serif`;
+  x.fillStyle = "#fff"; x.fillRect(0, 0, 1080, 1350);
+  x.fillStyle = "#f6c431"; x.fillRect(80, 96, 120, 40);
+  x.fillStyle = "#23262d"; x.font = F(800, 72); x.fillText("우리 가족 약속", 80, 240);
+  x.font = F(700, 52); x.fillText(`${ko}와 함께할 ${a}~${a + max}년`, 80, 330);
+  x.font = F(400, 38); x.fillStyle = "#646b76"; x.fillText(`평균 수명 ${min}~${max}년, 떠나는 날까지 우리가 돌봐요.`, 80, 400);
+  let yy = 500; x.fillStyle = "#23262d";
+  for (const p of ps.slice(0, 4)) { x.font = F(700, 44); x.fillText(`${p.name || "가족"}  ${a - p.born}세 → ${a + min - p.born}~${a + max - p.born}세`, 80, yy); yy += 72; }
+  yy += 20; x.font = F(400, 36);
+  for (const e of events(min, max).slice(0, 6)) { x.fillStyle = "#646b76"; x.fillText(`${e.y}`, 80, yy); x.fillStyle = "#23262d"; x.fillText(`${e.who} ${e.what} · ${ko} ${e.pet}살`, 200, yy); yy += 56; }
+  x.fillStyle = "#f1f2f4"; x.fillRect(80, 1150, 920, 40); x.fillStyle = "#f6c431"; x.fillRect(80, 1150, 920 * Math.min(1, max / 20), 40);
+  x.fillStyle = "#646b76"; x.font = F(400, 28); x.fillText("키우기 전에 · kiugi.pages.dev · 데이터 GenRank.com", 80, 1260);
+  c.hidden = false; c.classList.add("card");
+  const blob = await new Promise((r) => c.toBlob(r, "image/png"));
+  const file = new File([blob], `우리가족약속_${ko}.png`, { type: "image/png" });
+  try {
+    if (navigator.canShare?.({ files: [file] })) { await navigator.share({ files: [file], title: "우리 가족 약속" }); msg.textContent = "카드를 보냈어요."; }
+    else { const l = document.createElement("a"); l.href = URL.createObjectURL(blob); l.download = file.name; l.click(); msg.textContent = "카드를 그림 파일로 저장했어요. 가족 단톡방에 올려 보세요."; }
+  } catch { msg.textContent = "카드를 만들었어요. 그림을 길게 눌러 저장할 수 있어요."; }
 }
 
 function renderSaved() {
@@ -68,6 +120,7 @@ document.addEventListener("click", async (e) => {
     if (!st.saved.some((s) => s.ko === t.dataset.save)) st.saved.push({ ko: t.dataset.save, min: +t.dataset.min, max: +t.dataset.max, href: t.dataset.href });
     save(); t.textContent = "담았어요 · 담은 동물 보기"; t.onclick = () => (location.href = "/saved/");
   } else if (t.dataset.unsave) { st.saved = st.saved.filter((s) => s.ko !== t.dataset.unsave); save(); renderSaved(); }
+  else if (t.dataset.card !== undefined) makeCard(t);
   else if (t.dataset.share !== undefined) {
     const data = { title: document.title, text: document.querySelector("h1")?.textContent + " — 데려오기 전에 함께할 시간을 재 봤어요.", url: location.href };
     try { if (navigator.share) await navigator.share(data); else { await navigator.clipboard.writeText(data.url); t.textContent = "주소를 복사했어요"; } } catch {}
