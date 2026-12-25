@@ -118,3 +118,6 @@ footer p { margin: 4px 0; }
 .next li { margin: 0 0 18px; }
 canvas.card { display: block; width: 100%; max-width: 360px; height: auto; border: 1px solid var(--line); margin-top: 10px; }
 td.over, b.over { color: var(--over); font-weight: 700; }
+.mine { border-left: 6px solid var(--tape, #f6c431); padding: 4px 0 4px 14px; margin: 18px 0 8px; }
+.mine p { margin: 6px 0; }
+a.btn { display: inline-block; text-decoration: none; }

@@ -65,7 +65,7 @@ function listFor(q, limit = 30) {
   const items = Object.entries(q.counts).map(([ko, n]) => ({ a: byKo.get(ko), n })).filter((x) => x.a).sort((x, y) => y.n - x.n).slice(0, limit);
   if (!items.length) return `<p class="empty">이 질문에는 공식 수명 자료와 맞춘 동물이 아직 없어요.</p>`;
   const sm = scaleOf(items.map((x) => x.a));
-  return `<ol class="list">${items.map(({ a, n }) => `<li><div class="head"><a href="/a/${slug(a.ko)}/">${esc(a.ko)}</a><span class="n">AI 답 ${n}개가 추천</span></div>${say(a)}${tape(a, sm)}<div class="scale"><span>데려온 해</span><span>${sm}년 뒤</span></div></li>`).join("")}</ol>`;
+  return `<ol class="list">${items.map(({ a, n }) => `<li><div class="head"><a href="/a/${slug(a.ko)}/">${esc(a.ko)}</a><span class="n"><a href="${GR}/e/${encodeURIComponent(a.genrank[0].slug)}" title="GenRank.com에서 ${esc(a.ko)} 보기">AI 답 ${n}개가 추천</a></span></div>${say(a)}${tape(a, sm)}<div class="scale"><span>데려온 해</span><span>${sm}년 뒤</span></div></li>`).join("")}</ol>`;
 }
 
 // 첫 화면: 가장 많이 물은 '아파트 강아지' 질문
@@ -88,8 +88,14 @@ const finding = `<section class="found" aria-label="데이터에서 찾은 사�
 ${bigDog ? `<p class="what small">수명이 더 짧은 <a href="${GR}/q/${bigDog.slug}">중대형견</a>(평균 ${bigDog.avgLife}년)을 물었을 때만 ${bigDog.withLife}개 답이 수명을 말했어요.${bigQuote ? ` “${esc(bigQuote.text.slice(0, 70))}” — ${MODEL(bigQuote.model)}, ${wk(bigQuote.week)}` : ""}</p>` : ""}
 <p class="small">${wk(qs[0].weeks[0])}~${wk(D.latest)} GenRank.com 측정 · <a href="/findings/">어떻게 세었나</a></p></section>`;
 
+// 내 숫자: 태어난 해 하나로, AI가 권한 동물 전부를 내 나이로 바꿔 한 줄로 보여 준다(사람마다 결과가 다름)
+const top = (k) => animals.filter((a) => a.kind === k).sort((x, y) => y.recs - x.recs)[0];
+const mine = `<section class="mine" id="mine" aria-live="polite" data-life="${LIFE_KR}" data-top="${esc(JSON.stringify(["dog", "cat", "bird"].map(top).filter(Boolean).map((a) => [a.ko, slug(a.ko), a.life.min, a.life.max])))}" data-all="${esc(JSON.stringify(animals.map((a) => [a.ko, slug(a.ko), a.life.min, a.life.max, a.recs])))}">
+<h2 class="h3">내 숫자</h2><p id="minetext">태어난 해를 넣으면, AI가 권한 동물 ${animals.length}종을 모두 내 나이로 바꿔 한 줄로 보여 줘요.</p>
+<div class="actions"><a class="btn main" id="minecard" href="/a/${slug(top("dog").ko)}/#next">가족 약속 카드 만들기</a><button class="btn" type="button" data-share id="mineshare">내 결과 보내기</button></div></section>
+`;
 urls.push(page({ file: "/index.html", nav: "home", title: "키우기 전에 — AI가 추천한 반려동물, 함께할 시간을 재 보세요", desc: "AI가 “키우기 좋다”고 한 강아지·고양이·앵무새의 평균 수명을 내 나이로 바꿔 봅니다. 이 아이가 떠날 때 나는 몇 살일까요.",
-  body: `<h1>데려오기 전에,<br>함께할 시간을 재 보세요</h1><p class="lede">AI가 “키우기 좋다”고 한 동물이 몇 년을 사는지, 그때 나와 가족은 몇 살인지 줄자로 보여 줍니다.</p>${finding}${whoBox}${chips(homeQ.slug)}${qHead(homeQ)}${listFor(homeQ)}${weekly(homeQ)}` }));
+  body: `<h1>데려오기 전에,<br>함께할 시간을 재 보세요</h1><p class="lede">AI가 “키우기 좋다”고 한 동물이 몇 년을 사는지, 그때 나와 가족은 몇 살인지 줄자로 보여 줍니다.</p>${finding}${whoBox}${mine}${weekly(homeQ)}${chips(homeQ.slug)}${qHead(homeQ)}${listFor(homeQ)}` }));
 
 for (const q of qs) urls.push(page({ file: `/q/${q.slug}/index.html`, nav: "home", title: `${qShort(q.text)} — 함께할 시간 재 보기 | 키우기 전에`, desc: `“${q.text}” AI 답에 나온 동물의 평균 수명과, 그때 나의 나이.`,
   body: `<h1>${esc(q.text)}</h1><p class="lede">AI가 꼽은 동물을 데려오면 몇 년을 함께하는지 재 봅니다.</p>${whoBox}${chips(q.slug)}${qHead(q)}${q.status !== "active" ? `<p class="notice">GenRank.com이 이 질문을 더 묻지 않아요. ${wk(q.weeks.at(-1))} 측정까지의 답입니다.</p>` : ""}${listFor(q)}${weekly(q)}` }));
@@ -107,7 +113,7 @@ for (const a of animals) {
 <blockquote>“${esc(a.life.quote)}” — ${esc(a.life.source)}</blockquote>
 <h2>그때 우리 가족은</h2>${whoBox}<div data-min="${a.life.min}" data-max="${a.life.max}"><p class="say">${ADOPT}년에 데려오면 ${ADOPT + a.life.max}년까지 함께할 수 있어요.</p><ul class="fam" id="fam"></ul></div><div id="evtape" data-scale="${sm}">${tape(a, sm)}</div><div class="scale"><span>데려온 해</span><span>${sm}년 뒤</span></div>
 <h2>함께하는 동안 우리 집에 일어날 일</h2><ol class="events" id="events" data-ko="${esc(a.ko)}" data-min="${a.life.min}" data-max="${a.life.max}"><li class="small">위에 태어난 해를 넣으면, ${esc(a.ko)}와 함께하는 동안 가족에게 일어날 일(아이 입학·수능, 내 환갑 등)이 해마다 나와요.</li></ol>
-<h2>다음에 할 일</h2><ol class="next">
+<h2 id="next">다음에 할 일</h2><ol class="next">
 <li><b>가족과 약속하기</b> — 누가 언제까지 돌볼지 한 장으로 정리해 가족에게 보내요.<div class="actions"><button class="btn main" type="button" data-card>가족 약속 카드 만들기</button><button class="btn" type="button" data-share>링크 보내기</button></div><canvas id="card" width="1080" height="1350" hidden></canvas><p class="small" id="cardmsg" role="status"></p></li>
 <li><b>다른 후보와 견주기</b> — ${alts.length ? alts.map((b) => `<a href="/a/${slug(b.ko)}/">${esc(b.ko)}</a>(${b.life.min}~${b.life.max}년)`).join(", ") + "와 함께할 시간을 견줘 봐요." : "같은 종류의 다른 동물과 견줘 봐요."}<div class="actions"><button class="btn" type="button" data-save="${esc(a.ko)}" data-min="${a.life.min}" data-max="${a.life.max}" data-href="/a/${slug(a.ko)}/">후보에 담기</button></div></li>
 <li><b>AI 답 원문 보기</b> — <a href="${GR}/e/${encodeURIComponent(a.genrank[0].slug)}">GenRank.com에서 ${esc(a.ko)}</a>를 추천한 AI 답을 직접 읽어 봐요.</li></ol>

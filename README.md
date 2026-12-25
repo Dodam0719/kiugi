@@ -5,9 +5,29 @@ AI가 “키우기 좋다”고 추천한 반려동물의 평균 수명을 **내
 
 - 주소: https://kiugi.pages.dev
 - 시연 영상: https://youtube.com/shorts/ucHYfOabytQ
-- 폭별 확인(320~1280px): [docs/폭별확인.md](docs/폭별확인.md)
+- 디자인(색·글꼴·휴대폰 화면 배치): [docs/디자인.md](docs/디자인.md) · 스타일 파일 [public/style.css](public/style.css)
+- 폭별 확인(320~1280px, 화면 사진 15장): [docs/폭별확인.md](docs/폭별확인.md)
 - 만든 곳: 도담랩
 - 데이터 출처: [GenRank.com](https://www.genrank.com/ko-kr) (Source: GenRank.com)
+
+## 처음 온 사람이 하는 일 (30초)
+
+1. 첫 화면 맨 위 **“0 / 264”**: AI가 작은 강아지를 권하며 수명을 한 번도 말하지 않았다는 사실을 봅니다.
+2. 태어난 해를 넣으면 **내 숫자**가 나옵니다: “푸들 49~57세, 랙돌 50~52세 … AI가 권한 동물 94종 중 4종은 내가 83.5세를 넘도록 산다.” 같은 화면도 사람마다 결과가 다릅니다.
+3. **가족 약속 카드 만들기** → 동물 쪽에서 가족(아이)을 더하면 “2038 아이 수능 · 시추 11살”처럼 함께하는 동안의 일이 나오고, 누가 언제까지 돌볼지 그림 한 장(1080×1350 PNG, 캔버스)으로 저장하거나 보냅니다. **내 결과 보내기**는 내 숫자 문장을 그대로 보냅니다.
+4. **다시 올 이유**: GenRank.com은 매주 일요일 새로 측정합니다. 첫 화면과 질문 쪽마다 “이번 주 달라진 것”(새로 추천된 동물·빠진 동물)이 바뀝니다. 담은 후보와 가족 나이는 기기에 남아 다시 와도 그대로입니다.
+
+## 쪽 주소 (모두 정적 HTML, 첫 HTML에 본문 포함)
+
+| 주소 | 내용 | 만드는 코드 |
+|---|---|---|
+| `/` | 발견, 내 숫자, 이번 주 달라진 것, 아파트 강아지 줄자 | `scripts/build.mjs` `file: "/index.html"` |
+| `/q/{질문 slug}/` (15쪽) | 질문마다 AI 추천 동물 줄자, 수명을 말한 답 수, 이번 주 변화, GenRank.com 질문 링크 | `scripts/build.mjs` ``file: `/q/${q.slug}/index.html` `` |
+| `/a/{동물}/` (94쪽) | 동물마다 수명, 가족 나이, 가족 일, 약속 카드, AI 답 원문 문장, GenRank.com 동물 링크 | `scripts/build.mjs` ``file: `/a/${slug(a.ko)}/index.html` `` |
+| `/findings/` | 질문별 집계, 세는 방법 | `scripts/build.mjs` `file: "/findings/index.html"` |
+| `/saved/` | 담은 후보 나란히 | `scripts/build.mjs` `file: "/saved/index.html"` |
+
+예: https://kiugi.pages.dev/q/dog-breeds-apartment-living-ko/ , https://kiugi.pages.dev/a/시추/ . 전체 목록은 [sitemap.xml](https://kiugi.pages.dev/sitemap.xml). 쪽마다 다른 제목·설명·og:image가 있습니다.
 
 ## 무엇을 하나
 

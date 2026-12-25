@@ -62,7 +62,21 @@ function render() {
     const tape = document.querySelector("#evtape .tape"), sc = +document.getElementById("evtape")?.dataset.scale;
     if (tape && sc) { tape.querySelectorAll(".ev").forEach((n) => n.remove()); for (const x of list) tape.insertAdjacentHTML("beforeend", `<i class="ev" style="left:${((x.y - a) / sc) * 100}%" title="${x.y} ${esc(x.who)} ${esc(x.what)}"></i>`); }
   }
+  renderMine();
   renderSaved();
+}
+
+// 첫 화면 '내 숫자': 나보다 오래 살 수 있는 동물 수, 가장 많이 추천된 강아지·고양이·새를 데려오면 몇 살까지
+function renderMine() {
+  const box = document.getElementById("mine");
+  if (!box) return;
+  const me = known()[0], a = st.adopt, life = +box.dataset.life;
+  const born = me ? +me.born : 1990;
+  const all = JSON.parse(box.dataset.all), top = JSON.parse(box.dataset.top);
+  const outlive = all.filter((x) => a + x[3] - born >= life).sort((p, q) => q[3] - p[3]);
+  const link = (x) => `<a href="/a/${x[1]}/">${esc(x[0])}</a>`;
+  box.querySelector("#minetext").innerHTML = `${me ? "" : `<span class="ex">예시: 1990년생이라면</span><br>`}${a}년에 데려오면 떠날 무렵 내 나이 — AI가 가장 많이 권한 ${top.map((x) => `${link(x)} <b>${a + x[2] - born}~${a + x[3] - born}세</b>`).join(", ")}.<br>AI가 권한 동물 ${all.length}종 중 <b class="over">${outlive.length}종</b>은 내가 한국인 기대수명(${life}세)을 넘도록 살 수 있어요${outlive.length ? `: ${outlive.slice(0, 4).map(link).join(", ")}${outlive.length > 4 ? " 등" : ""}` : ""}.`;
+  box.dataset.share = `${born}년생이 ${a}년에 데려오면 떠날 무렵 내 나이: ${top.map((x) => `${x[0]} ${a + x[2] - born}~${a + x[3] - born}세`).join(", ")}. AI가 권한 동물 ${all.length}종 중 ${outlive.length}종은 나보다 오래 살 수 있대요.`;
 }
 
 // 가족 약속 카드: 캔버스에 그려 그림으로 저장하거나 보낸다
@@ -122,8 +136,8 @@ document.addEventListener("click", async (e) => {
   } else if (t.dataset.unsave) { st.saved = st.saved.filter((s) => s.ko !== t.dataset.unsave); save(); renderSaved(); }
   else if (t.dataset.card !== undefined) makeCard(t);
   else if (t.dataset.share !== undefined) {
-    const data = { title: document.title, text: document.querySelector("h1")?.textContent + " — 데려오기 전에 함께할 시간을 재 봤어요.", url: location.href };
-    try { if (navigator.share) await navigator.share(data); else { await navigator.clipboard.writeText(data.url); t.textContent = "주소를 복사했어요"; } } catch {}
+    const data = { title: document.title, text: (t.id === "mineshare" && document.getElementById("mine").dataset.share) || document.querySelector("h1")?.textContent + " — 데려오기 전에 함께할 시간을 재 봤어요.", url: location.href };
+    try { if (navigator.share) await navigator.share(data); else { await navigator.clipboard.writeText(`${data.text} ${data.url}`); t.textContent = "결과와 주소를 복사했어요"; } } catch {}
   }
 });
 
