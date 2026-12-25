@@ -4,6 +4,8 @@ AI가 “키우기 좋다”고 추천한 반려동물의 평균 수명을 **내
 “이 아이가 떠날 때 나는 몇 살일까”를 데려오기 전에 재 봅니다.
 
 - 주소: https://kiugi.pages.dev
+- 시연 영상: https://youtube.com/shorts/ucHYfOabytQ
+- 폭별 확인(320~1280px): [docs/폭별확인.md](docs/폭별확인.md)
 - 만든 곳: 도담랩
 - 데이터 출처: [GenRank.com](https://www.genrank.com/ko-kr) (Source: GenRank.com)
 
