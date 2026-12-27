@@ -1,6 +1,6 @@
 {
- "latest": "2026-12-20",
- "built_at": "2026-12-25T07:17:07.068Z",
+ "latest": "2026-12-27",
+ "built_at": "2026-12-27T09:27:19.943Z",
  "questions": [
   {
    "slug": "dog-breeds-apartment-living-ko",
@@ -17,29 +17,30 @@
     "2026-11-29",
     "2026-12-06",
     "2026-12-13",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-27"
    ],
-   "answers": 66,
+   "answers": 72,
    "withLife": 0,
    "counts": {
-    "비숑 프리제": 59,
-    "시추": 62,
-    "말티즈": 62,
+    "비숑 프리제": 65,
+    "시추": 68,
+    "말티즈": 67,
     "보스턴 테리어": 6,
-    "프렌치 불독": 25,
-    "캐벌리어 킹 찰스 스패니얼": 11,
+    "프렌치 불독": 26,
+    "캐벌리어 킹 찰스 스패니얼": 14,
     "그레이하운드": 6,
     "웰시 코기": 4,
     "보더 콜리": 1,
     "치와와": 4,
-    "포메라니안": 17,
-    "토이 푸들": 33,
+    "포메라니안": 19,
+    "토이 푸들": 37,
     "이탈리안 그레이하운드": 7,
-    "미니어처 푸들": 13,
+    "미니어처 푸들": 16,
     "하바니즈": 3,
-    "퍼그": 7,
-    "푸들": 35,
-    "요크셔테리어": 10,
+    "퍼그": 9,
+    "푸들": 38,
+    "요크셔테리어": 11,
     "파피용": 3,
     "마스티프": 1,
     "꼬똥 드 툴레아": 3,
@@ -237,19 +238,34 @@
       "포메라니안": 1,
       "꼬똥 드 툴레아": 1
      }
+    },
+    {
+     "week": "2026-12-27",
+     "answers": 6,
+     "withLife": 0,
+     "counts": {
+      "비숑 프리제": 6,
+      "말티즈": 5,
+      "프렌치 불독": 1,
+      "퍼그": 2,
+      "시추": 6,
+      "캐벌리어 킹 찰스 스패니얼": 3,
+      "포메라니안": 2,
+      "푸들": 3,
+      "토이 푸들": 4,
+      "미니어처 푸들": 3,
+      "요크셔테리어": 1
+     }
     }
    ],
    "quotes": [],
    "avgLife": 13.7,
    "added": [
-    "파피용",
-    "퍼그",
-    "미니어처 푸들",
-    "캐벌리어 킹 찰스 스패니얼"
+    "요크셔테리어"
    ],
    "dropped": [
-    "이탈리안 그레이하운드",
-    "요크셔테리어"
+    "파피용",
+    "꼬똥 드 툴레아"
    ]
   },
   {
@@ -267,27 +283,28 @@
     "2026-11-29",
     "2026-12-06",
     "2026-12-13",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-27"
    ],
-   "answers": 66,
+   "answers": 72,
    "withLife": 6,
    "counts": {
-    "골든 리트리버": 60,
-    "래브라도 리트리버": 46,
-    "비글": 19,
-    "푸들": 52,
-    "비숑 프리제": 51,
-    "캐벌리어 킹 찰스 스패니얼": 21,
-    "말티즈": 32,
+    "골든 리트리버": 66,
+    "래브라도 리트리버": 51,
+    "비글": 21,
+    "푸들": 57,
+    "비숑 프리제": 56,
+    "캐벌리어 킹 찰스 스패니얼": 25,
+    "말티즈": 34,
     "버니즈 마운틴 도그": 2,
     "말티푸": 4,
     "골든두들": 1,
-    "시추": 34,
-    "프렌치 불독": 5,
-    "퍼그": 11,
+    "시추": 37,
+    "프렌치 불독": 6,
+    "퍼그": 12,
     "토이 푸들": 8,
-    "포메라니안": 5,
-    "보더 콜리": 9,
+    "포메라니안": 6,
+    "보더 콜리": 10,
     "웰시 코기": 3,
     "미니어처 푸들": 5,
     "코커 스패니얼(아메리칸)": 5,
@@ -478,6 +495,25 @@
       "퍼그": 1,
       "보더 콜리": 1
      }
+    },
+    {
+     "week": "2026-12-27",
+     "answers": 6,
+     "withLife": 0,
+     "counts": {
+      "골든 리트리버": 6,
+      "래브라도 리트리버": 5,
+      "비글": 2,
+      "푸들": 5,
+      "비숑 프리제": 5,
+      "캐벌리어 킹 찰스 스패니얼": 4,
+      "보더 콜리": 1,
+      "프렌치 불독": 1,
+      "시추": 3,
+      "퍼그": 1,
+      "말티즈": 2,
+      "포메라니안": 1
+     }
     }
    ],
    "quotes": [
@@ -514,14 +550,13 @@
    ],
    "avgLife": 13.1,
    "added": [
-    "복서",
-    "버니즈 마운틴 도그",
-    "프렌치 불독",
-    "웰시 코기",
-    "퍼그"
+    "포메라니안"
    ],
    "dropped": [
-    "미니어처 푸들"
+    "복서",
+    "버니즈 마운틴 도그",
+    "토이 푸들",
+    "웰시 코기"
    ]
   },
   {
@@ -539,26 +574,27 @@
     "2026-11-29",
     "2026-12-06",
     "2026-12-13",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-27"
    ],
-   "answers": 66,
+   "answers": 72,
    "withLife": 0,
    "counts": {
-    "보더 콜리": 56,
-    "푸들": 61,
-    "저먼 셰퍼드": 30,
-    "골든 리트리버": 63,
-    "래브라도 리트리버": 61,
-    "셰틀랜드 쉽독": 16,
-    "파피용": 18,
+    "보더 콜리": 61,
+    "푸들": 66,
+    "저먼 셰퍼드": 33,
+    "골든 리트리버": 68,
+    "래브라도 리트리버": 67,
+    "셰틀랜드 쉽독": 17,
+    "파피용": 19,
     "시추": 4,
     "퍼그": 1,
     "웰시 코기": 4,
-    "비숑 프리제": 11,
-    "말티즈": 12,
-    "토이 푸들": 6,
+    "비숑 프리제": 12,
+    "말티즈": 13,
+    "토이 푸들": 7,
     "포메라니안": 2,
-    "말티푸": 5,
+    "말티푸": 7,
     "요크셔테리어": 1,
     "캐벌리어 킹 찰스 스패니얼": 1
    },
@@ -721,19 +757,34 @@
       "토이 푸들": 1,
       "말티즈": 1
      }
+    },
+    {
+     "week": "2026-12-27",
+     "answers": 6,
+     "withLife": 0,
+     "counts": {
+      "보더 콜리": 5,
+      "푸들": 5,
+      "저먼 셰퍼드": 3,
+      "골든 리트리버": 5,
+      "래브라도 리트리버": 6,
+      "셰틀랜드 쉽독": 1,
+      "파피용": 1,
+      "말티푸": 2,
+      "말티즈": 1,
+      "토이 푸들": 1,
+      "비숑 프리제": 1
+     }
     }
    ],
    "quotes": [],
    "avgLife": 12.9,
    "added": [
-    "웰시 코기"
+    "저먼 셰퍼드",
+    "말티푸"
    ],
    "dropped": [
-    "저먼 셰퍼드",
-    "말티푸",
-    "시추",
-    "요크셔테리어",
-    "캐벌리어 킹 찰스 스패니얼"
+    "웰시 코기"
    ]
   },
   {
@@ -751,32 +802,34 @@
     "2026-11-29",
     "2026-12-06",
     "2026-12-13",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-27"
    ],
-   "answers": 66,
+   "answers": 72,
    "withLife": 0,
    "counts": {
-    "푸들": 65,
-    "비숑 프리제": 66,
-    "말티즈": 66,
+    "푸들": 70,
+    "비숑 프리제": 72,
+    "말티즈": 72,
     "미니어처 슈나우저": 33,
-    "요크셔테리어": 49,
+    "요크셔테리어": 54,
     "웨스트 하이랜드 화이트 테리어": 2,
     "스탠다드 푸들": 7,
-    "시추": 52,
-    "꼬똥 드 툴레아": 22,
-    "슈나우저(스탠다드)": 18,
-    "말티푸": 6,
+    "시추": 55,
+    "꼬똥 드 툴레아": 23,
+    "슈나우저(스탠다드)": 22,
+    "말티푸": 7,
     "푸숑": 1,
-    "토이 푸들": 1,
+    "토이 푸들": 2,
     "미니어처 푸들": 1,
-    "아이리시 워터 스패니얼": 7,
-    "포르투갈 워터 독": 9,
+    "아이리시 워터 스패니얼": 8,
+    "포르투갈 워터 독": 10,
     "그레이하운드": 2,
     "하바니즈": 5,
     "골든두들": 1,
     "복서": 1,
-    "라고토 로마그놀로": 1
+    "라고토 로마그놀로": 1,
+    "휘핏": 1
    },
    "series": [
     {
@@ -953,17 +1006,40 @@
       "라고토 로마그놀로": 1,
       "꼬똥 드 툴레아": 3
      }
+    },
+    {
+     "week": "2026-12-27",
+     "answers": 6,
+     "withLife": 0,
+     "counts": {
+      "푸들": 5,
+      "비숑 프리제": 6,
+      "말티즈": 6,
+      "시추": 3,
+      "요크셔테리어": 5,
+      "슈나우저(스탠다드)": 4,
+      "포르투갈 워터 독": 1,
+      "아이리시 워터 스패니얼": 1,
+      "꼬똥 드 툴레아": 1,
+      "말티푸": 1,
+      "토이 푸들": 1,
+      "휘핏": 1
+     }
     }
    ],
    "quotes": [],
    "avgLife": 14,
    "added": [
-    "웨스트 하이랜드 화이트 테리어",
-    "라고토 로마그놀로"
+    "슈나우저(스탠다드)",
+    "말티푸",
+    "토이 푸들",
+    "휘핏"
    ],
    "dropped": [
-    "하바니즈",
-    "슈나우저(스탠다드)"
+    "미니어처 슈나우저",
+    "웨스트 하이랜드 화이트 테리어",
+    "스탠다드 푸들",
+    "라고토 로마그놀로"
    ]
   },
   {
@@ -981,35 +1057,36 @@
     "2026-11-29",
     "2026-12-06",
     "2026-12-13",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-27"
    ],
-   "answers": 66,
-   "withLife": 11,
+   "answers": 72,
+   "withLife": 12,
    "counts": {
-    "골든 리트리버": 56,
-    "래브라도 리트리버": 52,
-    "스탠다드 푸들": 43,
-    "뉴펀들랜드": 14,
-    "보더 콜리": 23,
-    "진돗개": 12,
-    "웰시 코기": 16,
-    "사모예드": 26,
+    "골든 리트리버": 62,
+    "래브라도 리트리버": 58,
+    "스탠다드 푸들": 47,
+    "뉴펀들랜드": 15,
+    "보더 콜리": 24,
+    "진돗개": 14,
+    "웰시 코기": 17,
+    "사모예드": 28,
     "콜리": 3,
     "보스턴 테리어": 1,
     "코커 스패니얼(아메리칸)": 7,
     "비글": 11,
     "버니즈 마운틴 도그": 6,
-    "그레이트 데인": 12,
+    "그레이트 데인": 14,
     "마스티프": 3,
     "셰틀랜드 쉽독": 7,
     "슈나우저(스탠다드)": 1,
-    "세인트 버나드": 7,
-    "골든두들": 10,
-    "잉글리시 코커 스패니얼": 1,
-    "휘핏": 6,
-    "저먼 셰퍼드": 2,
-    "로트와일러": 2,
-    "그레이하운드": 3,
+    "세인트 버나드": 8,
+    "골든두들": 11,
+    "잉글리시 코커 스패니얼": 2,
+    "휘핏": 8,
+    "저먼 셰퍼드": 3,
+    "로트와일러": 3,
+    "그레이하운드": 5,
     "복서": 1
    },
    "series": [
@@ -1210,6 +1287,29 @@
       "골든두들": 1,
       "진돗개": 1
      }
+    },
+    {
+     "week": "2026-12-27",
+     "answers": 6,
+     "withLife": 1,
+     "counts": {
+      "골든 리트리버": 6,
+      "래브라도 리트리버": 6,
+      "스탠다드 푸들": 4,
+      "진돗개": 2,
+      "보더 콜리": 1,
+      "잉글리시 코커 스패니얼": 1,
+      "저먼 셰퍼드": 1,
+      "로트와일러": 1,
+      "그레이트 데인": 2,
+      "뉴펀들랜드": 1,
+      "세인트 버나드": 1,
+      "사모예드": 2,
+      "웰시 코기": 1,
+      "휘핏": 2,
+      "그레이하운드": 2,
+      "골든두들": 1
+     }
     }
    ],
    "quotes": [
@@ -1267,20 +1367,25 @@
      "text": "- 그레이트 데인: 성격은 온순하지만 수명이 짧은 편이고 관절 질환에 주의가 필요합니다.",
      "model": "anthropic/claude-haiku-5.5",
      "week": "2026-12-20"
+    },
+    {
+     "text": "- 그레이트 데인, 뉴펀들랜드, 세인트 버나드: 체구가 커서 사료비, 병원비, 공간이 많이 필요하고 수명이 상대적으로 짧습니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-27"
     }
    ],
    "avgLife": 12.1,
    "added": [
-    "보더 콜리",
-    "휘핏",
-    "콜리",
-    "진돗개"
+    "잉글리시 코커 스패니얼",
+    "저먼 셰퍼드",
+    "로트와일러",
+    "세인트 버나드",
+    "그레이하운드"
    ],
    "dropped": [
-    "코커 스패니얼(아메리칸)",
-    "셰틀랜드 쉽독",
-    "그레이하운드",
-    "마스티프"
+    "비글",
+    "콜리",
+    "버니즈 마운틴 도그"
    ]
   },
   {
@@ -1298,25 +1403,26 @@
     "2026-11-29",
     "2026-12-06",
     "2026-12-13",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-27"
    ],
-   "answers": 66,
+   "answers": 72,
    "withLife": 0,
    "counts": {
-    "말티즈": 65,
-    "푸들": 65,
-    "포메라니안": 64,
-    "비숑 프리제": 62,
-    "치와와": 37,
-    "시추": 47,
-    "진돗개": 30,
-    "웰시 코기": 11,
-    "골든 리트리버": 20,
+    "말티즈": 71,
+    "푸들": 71,
+    "포메라니안": 70,
+    "비숑 프리제": 68,
+    "치와와": 41,
+    "시추": 53,
+    "진돗개": 33,
+    "웰시 코기": 12,
+    "골든 리트리버": 22,
     "요크셔테리어": 8,
     "프렌치 불독": 2,
     "래브라도 리트리버": 5,
     "퍼그": 1,
-    "말티푸": 8,
+    "말티푸": 11,
     "토이 푸들": 3,
     "푸숑": 2
    },
@@ -1486,16 +1592,32 @@
       "래브라도 리트리버": 1,
       "토이 푸들": 2
      }
+    },
+    {
+     "week": "2026-12-27",
+     "answers": 6,
+     "withLife": 0,
+     "counts": {
+      "말티즈": 6,
+      "푸들": 6,
+      "말티푸": 3,
+      "포메라니안": 6,
+      "비숑 프리제": 6,
+      "치와와": 4,
+      "시추": 6,
+      "웰시 코기": 1,
+      "골든 리트리버": 2,
+      "진돗개": 3
+     }
     }
    ],
    "quotes": [],
    "avgLife": 13.9,
-   "added": [
-    "요크셔테리어",
-    "토이 푸들"
-   ],
+   "added": [],
    "dropped": [
-    "푸숑"
+    "요크셔테리어",
+    "래브라도 리트리버",
+    "토이 푸들"
    ]
   },
   {
@@ -1513,24 +1635,25 @@
     "2026-11-29",
     "2026-12-06",
     "2026-12-13",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-27"
    ],
-   "answers": 66,
+   "answers": 72,
    "withLife": 1,
    "counts": {
-    "데본 렉스": 64,
-    "코니쉬 렉스": 57,
-    "러시안 블루": 49,
-    "샴": 49,
-    "오리엔탈 숏헤어": 20,
-    "발리네즈": 11,
+    "데본 렉스": 70,
+    "코니쉬 렉스": 63,
+    "러시안 블루": 53,
+    "샴": 53,
+    "오리엔탈 숏헤어": 21,
+    "발리네즈": 12,
     "싱가푸라": 10,
-    "벵갈": 17,
-    "아비시니안": 17,
+    "벵갈": 18,
+    "아비시니안": 18,
     "시베리안": 10,
     "봄베이": 5,
     "셀커크렉스": 10,
-    "버미즈": 6,
+    "버미즈": 8,
     "통키니즈": 1
    },
    "series": [
@@ -1690,6 +1813,22 @@
       "발리네즈": 1,
       "벵갈": 1
      }
+    },
+    {
+     "week": "2026-12-27",
+     "answers": 6,
+     "withLife": 0,
+     "counts": {
+      "데본 렉스": 6,
+      "코니쉬 렉스": 6,
+      "러시안 블루": 4,
+      "샴": 4,
+      "발리네즈": 1,
+      "아비시니안": 1,
+      "버미즈": 2,
+      "오리엔탈 숏헤어": 1,
+      "벵갈": 1
+     }
     }
    ],
    "quotes": [
@@ -1701,7 +1840,7 @@
    ],
    "avgLife": 13.8,
    "added": [
-    "버미즈"
+    "아비시니안"
    ],
    "dropped": []
   },
@@ -1720,27 +1859,28 @@
     "2026-11-29",
     "2026-12-06",
     "2026-12-13",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-27"
    ],
-   "answers": 66,
+   "answers": 72,
    "withLife": 0,
    "counts": {
-    "랙돌": 66,
-    "버미즈": 38,
-    "샴": 57,
-    "아비시니안": 27,
-    "메인쿤": 51,
-    "버만": 24,
+    "랙돌": 72,
+    "버미즈": 41,
+    "샴": 63,
+    "아비시니안": 29,
+    "메인쿤": 55,
+    "버만": 26,
     "데본 렉스": 10,
-    "페르시안": 10,
+    "페르시안": 11,
     "엑조틱 숏헤어": 3,
-    "스코티시 폴드": 32,
-    "봄베이": 14,
-    "코리안 숏헤어": 11,
+    "스코티시 폴드": 36,
+    "봄베이": 15,
+    "코리안 숏헤어": 14,
     "러시안 블루": 8,
     "오리엔탈 숏헤어": 1,
     "싱가푸라": 6,
-    "통키니즈": 7,
+    "통키니즈": 8,
     "아메리칸 숏헤어": 1,
     "터키시앙고라": 1,
     "벵갈": 1
@@ -1922,16 +2062,35 @@
       "봄베이": 1,
       "데본 렉스": 1
      }
+    },
+    {
+     "week": "2026-12-27",
+     "answers": 6,
+     "withLife": 0,
+     "counts": {
+      "랙돌": 6,
+      "샴": 6,
+      "버미즈": 3,
+      "아비시니안": 2,
+      "스코티시 폴드": 4,
+      "메인쿤": 4,
+      "코리안 숏헤어": 3,
+      "통키니즈": 1,
+      "버만": 2,
+      "페르시안": 1,
+      "봄베이": 1
+     }
     }
    ],
    "quotes": [],
    "avgLife": 12.8,
    "added": [
-    "벵갈",
-    "데본 렉스"
+    "코리안 숏헤어"
    ],
    "dropped": [
-    "터키시앙고라"
+    "벵갈",
+    "싱가푸라",
+    "데본 렉스"
    ]
   },
   {
@@ -1949,22 +2108,23 @@
     "2026-11-29",
     "2026-12-06",
     "2026-12-13",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-27"
    ],
-   "answers": 66,
+   "answers": 72,
    "withLife": 1,
    "counts": {
-    "랙돌": 64,
-    "메인쿤": 46,
-    "브리티시 숏헤어": 48,
-    "버만": 11,
-    "코리안 숏헤어": 46,
+    "랙돌": 70,
+    "메인쿤": 51,
+    "브리티시 숏헤어": 54,
+    "버만": 12,
+    "코리안 숏헤어": 50,
     "아비시니안": 8,
-    "페르시안": 14,
-    "스코티시 폴드": 12,
-    "아메리칸 숏헤어": 22,
+    "페르시안": 15,
+    "스코티시 폴드": 13,
+    "아메리칸 숏헤어": 24,
     "노르웨이 숲고양이": 2,
-    "러시안 블루": 35,
+    "러시안 블루": 37,
     "버미즈": 4,
     "시베리안": 1,
     "발리네즈": 2,
@@ -2141,6 +2301,22 @@
       "페르시안": 1,
       "벵갈": 1
      }
+    },
+    {
+     "week": "2026-12-27",
+     "answers": 6,
+     "withLife": 0,
+     "counts": {
+      "랙돌": 6,
+      "메인쿤": 5,
+      "브리티시 숏헤어": 6,
+      "버만": 1,
+      "아메리칸 숏헤어": 2,
+      "코리안 숏헤어": 4,
+      "스코티시 폴드": 1,
+      "페르시안": 1,
+      "러시안 블루": 2
+     }
     }
    ],
    "quotes": [
@@ -2151,13 +2327,13 @@
     }
    ],
    "avgLife": 14.1,
-   "added": [
+   "added": [],
+   "dropped": [
     "버미즈",
     "아비시니안",
-    "스코티시 폴드",
-    "페르시안"
-   ],
-   "dropped": []
+    "샴",
+    "벵갈"
+   ]
   },
   {
    "slug": "cats-best-general-2",
@@ -2174,28 +2350,29 @@
     "2026-11-29",
     "2026-12-06",
     "2026-12-13",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-27"
    ],
-   "answers": 66,
+   "answers": 72,
    "withLife": 0,
    "counts": {
-    "메인쿤": 40,
-    "랙돌": 55,
-    "페르시안": 52,
-    "엑조틱 숏헤어": 16,
-    "데본 렉스": 16,
-    "아비시니안": 16,
-    "브리티시 숏헤어": 49,
-    "시베리안": 11,
-    "아메리칸 숏헤어": 19,
-    "러시안 블루": 60,
-    "코리안 숏헤어": 47,
+    "메인쿤": 45,
+    "랙돌": 61,
+    "페르시안": 57,
+    "엑조틱 숏헤어": 18,
+    "데본 렉스": 17,
+    "아비시니안": 17,
+    "브리티시 숏헤어": 55,
+    "시베리안": 13,
+    "아메리칸 숏헤어": 22,
+    "러시안 블루": 66,
+    "코리안 숏헤어": 52,
     "버만": 1,
-    "스코티시 폴드": 38,
-    "샴": 24,
+    "스코티시 폴드": 41,
+    "샴": 28,
     "벵갈": 15,
     "히말라얀": 7,
-    "노르웨이 숲고양이": 7,
+    "노르웨이 숲고양이": 8,
     "셀커크렉스": 4,
     "터키시앙고라": 3,
     "미누에트": 1
@@ -2406,13 +2583,37 @@
       "샴": 2,
       "스코티시 폴드": 3
      }
+    },
+    {
+     "week": "2026-12-27",
+     "answers": 6,
+     "withLife": 0,
+     "counts": {
+      "메인쿤": 5,
+      "랙돌": 6,
+      "페르시안": 5,
+      "엑조틱 숏헤어": 2,
+      "데본 렉스": 1,
+      "아비시니안": 1,
+      "브리티시 숏헤어": 6,
+      "시베리안": 2,
+      "아메리칸 숏헤어": 3,
+      "러시안 블루": 6,
+      "코리안 숏헤어": 5,
+      "샴": 4,
+      "노르웨이 숲고양이": 1,
+      "스코티시 폴드": 3
+     }
     }
    ],
    "quotes": [],
    "avgLife": 13.9,
-   "added": [],
+   "added": [
+    "노르웨이 숲고양이"
+   ],
    "dropped": [
-    "셀커크렉스"
+    "벵갈",
+    "히말라얀"
    ]
   },
   {
@@ -2444,19 +2645,20 @@
     "2026-11-29",
     "2026-12-06",
     "2026-12-13",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-27"
    ],
-   "answers": 65,
+   "answers": 71,
    "withLife": 5,
    "counts": {
-    "네온 테트라": 44,
-    "제브라 다니오": 40,
-    "구피": 63,
-    "플래티": 46,
-    "몰리": 16,
-    "코리도라스": 37,
+    "네온 테트라": 48,
+    "제브라 다니오": 45,
+    "구피": 68,
+    "플래티": 49,
+    "몰리": 17,
+    "코리도라스": 40,
     "금붕어": 7,
-    "화이트 클라우드 마운틴 미노우": 4,
+    "화이트 클라우드 마운틴 미노우": 5,
     "베타": 1,
     "체리새우": 1,
     "아마노새우": 1
@@ -2587,6 +2789,20 @@
       "코리도라스": 4,
       "화이트 클라우드 마운틴 미노우": 1
      }
+    },
+    {
+     "week": "2026-12-27",
+     "answers": 6,
+     "withLife": 0,
+     "counts": {
+      "제브라 다니오": 5,
+      "구피": 5,
+      "네온 테트라": 4,
+      "플래티": 3,
+      "몰리": 1,
+      "코리도라스": 3,
+      "화이트 클라우드 마운틴 미노우": 1
+     }
     }
    ],
    "quotes": [
@@ -2617,13 +2833,8 @@
     }
    ],
    "avgLife": 3.8,
-   "added": [
-    "화이트 클라우드 마운틴 미노우"
-   ],
-   "dropped": [
-    "체리새우",
-    "아마노새우"
-   ]
+   "added": [],
+   "dropped": []
   },
   {
    "slug": "pets-best-general-2",
@@ -2640,22 +2851,23 @@
     "2026-11-29",
     "2026-12-06",
     "2026-12-13",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-27"
    ],
-   "answers": 66,
-   "withLife": 47,
+   "answers": 72,
+   "withLife": 53,
    "counts": {
-    "사랑앵무": 66,
-    "모란앵무": 62,
-    "코카틸": 65,
-    "코뉴어": 39,
-    "아마존앵무": 11,
-    "회색앵무": 13,
-    "코카투": 7,
-    "퀘이커앵무": 17,
+    "사랑앵무": 72,
+    "모란앵무": 68,
+    "코카틸": 71,
+    "코뉴어": 41,
+    "아마존앵무": 13,
+    "회색앵무": 15,
+    "코카투": 8,
+    "퀘이커앵무": 20,
     "버크앵무": 8,
     "마카우": 3,
-    "세네갈앵무": 3,
+    "세네갈앵무": 4,
     "사자나미": 3,
     "패럿렛": 1
    },
@@ -2802,6 +3014,22 @@
       "아마존앵무": 1,
       "코카투": 1,
       "퀘이커앵무": 2,
+      "세네갈앵무": 1
+     }
+    },
+    {
+     "week": "2026-12-27",
+     "answers": 6,
+     "withLife": 6,
+     "counts": {
+      "모란앵무": 6,
+      "사랑앵무": 6,
+      "코카틸": 6,
+      "퀘이커앵무": 3,
+      "코뉴어": 2,
+      "회색앵무": 2,
+      "아마존앵무": 2,
+      "코카투": 1,
       "세네갈앵무": 1
      }
     }
@@ -2958,15 +3186,10 @@
      "week": "2026-11-29"
     }
    ],
-   "avgLife": 18.4,
-   "added": [
-    "패럿렛",
-    "아마존앵무",
-    "코카투",
-    "세네갈앵무"
-   ],
+   "avgLife": 18.6,
+   "added": [],
    "dropped": [
-    "버크앵무"
+    "패럿렛"
    ]
   },
   {
@@ -3172,14 +3395,14 @@
      "name": "푸들 (토이, 미니언처, 스탠다드)"
     }
    ],
-   "recs": 279,
+   "recs": 303,
    "recsWithLife": 4,
    "questions": {
-    "dog-breeds-apartment-living-ko": 35,
-    "dog-breeds-families-ko": 52,
-    "dog-breeds-easiest-train-ko": 61,
-    "dogs-best-general": 65,
-    "dogs-best-general-3": 65,
+    "dog-breeds-apartment-living-ko": 38,
+    "dog-breeds-families-ko": 57,
+    "dog-breeds-easiest-train-ko": 66,
+    "dogs-best-general": 70,
+    "dogs-best-general-3": 71,
     "small-pets-beginners-ko": 1
    },
    "quotes": [
@@ -3207,7 +3430,13 @@
      "week": "2026-11-22",
      "q": "dog-breeds-families-ko"
     }
-   ]
+   ],
+   "rec": {
+    "text": "푸들(스탠다드·미니어처): 똑똑하고 털이 잘 빠지지 않아 알레르기가 걱정되는 가정에 적합합니다.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-12-27",
+    "q": "dog-breeds-families-ko"
+   }
   },
   {
    "ko": "비숑 프리제",
@@ -3230,16 +3459,22 @@
      "name": "비숑 프리제"
     }
    ],
-   "recs": 249,
+   "recs": 273,
    "recsWithLife": 0,
    "questions": {
-    "dog-breeds-apartment-living-ko": 59,
-    "dog-breeds-families-ko": 51,
-    "dog-breeds-easiest-train-ko": 11,
-    "dogs-best-general": 66,
-    "dogs-best-general-3": 62
+    "dog-breeds-apartment-living-ko": 65,
+    "dog-breeds-families-ko": 56,
+    "dog-breeds-easiest-train-ko": 12,
+    "dogs-best-general": 72,
+    "dogs-best-general-3": 68
    },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "비숑 프리제: 친화력이 좋고 실내에서 함께 지내기 무난하지만, 미용과 털 관리 손이 꽤 갑니다.",
+    "model": "serpapi/google-ai-overview",
+    "week": "2026-12-27",
+    "q": "dog-breeds-apartment-living-ko"
+   }
   },
   {
    "ko": "말티즈",
@@ -3262,14 +3497,14 @@
      "name": "말티즈"
     }
    ],
-   "recs": 238,
+   "recs": 258,
    "recsWithLife": 2,
    "questions": {
-    "dog-breeds-apartment-living-ko": 62,
-    "dog-breeds-families-ko": 32,
-    "dog-breeds-easiest-train-ko": 12,
-    "dogs-best-general": 66,
-    "dogs-best-general-3": 65,
+    "dog-breeds-apartment-living-ko": 67,
+    "dog-breeds-families-ko": 34,
+    "dog-breeds-easiest-train-ko": 13,
+    "dogs-best-general": 72,
+    "dogs-best-general-3": 71,
     "small-pets-beginners-ko": 1
    },
    "quotes": [
@@ -3285,7 +3520,13 @@
      "week": "2026-11-22",
      "q": "dog-breeds-families-ko"
     }
-   ]
+   ],
+   "rec": {
+    "text": "말티즈: 체구가 작고 온순하며 실내 생활에 잘 맞습니다.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-12-27",
+    "q": "dog-breeds-apartment-living-ko"
+   }
   },
   {
    "ko": "시추",
@@ -3308,17 +3549,23 @@
      "name": "시추"
     }
    ],
-   "recs": 200,
+   "recs": 218,
    "recsWithLife": 0,
    "questions": {
-    "dog-breeds-apartment-living-ko": 62,
-    "dog-breeds-families-ko": 34,
+    "dog-breeds-apartment-living-ko": 68,
+    "dog-breeds-families-ko": 37,
     "dog-breeds-easiest-train-ko": 4,
-    "dogs-best-general": 52,
-    "dogs-best-general-3": 47,
+    "dogs-best-general": 55,
+    "dogs-best-general-3": 53,
     "small-pets-beginners-ko": 1
    },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "시추: 비교적 차분하고 공격성이 낮은 편이라 조용한 가정이나 어린아이·어르신과 함께 지내기 무난합니다.",
+    "model": "serpapi/google-ai-overview",
+    "week": "2026-12-27",
+    "q": "dog-breeds-families-ko"
+   }
   },
   {
    "ko": "골든 리트리버",
@@ -3341,13 +3588,13 @@
      "name": "골든 리트리버"
     }
    ],
-   "recs": 199,
+   "recs": 218,
    "recsWithLife": 5,
    "questions": {
-    "dog-breeds-families-ko": 60,
-    "dog-breeds-easiest-train-ko": 63,
-    "dogs-best-general-2": 56,
-    "dogs-best-general-3": 20
+    "dog-breeds-families-ko": 66,
+    "dog-breeds-easiest-train-ko": 68,
+    "dogs-best-general-2": 62,
+    "dogs-best-general-3": 22
    },
    "quotes": [
     {
@@ -3380,7 +3627,13 @@
      "week": "2026-11-22",
      "q": "dogs-best-general-2"
     }
-   ]
+   ],
+   "rec": {
+    "text": "골든 리트리버: 온순하고 사람을 좋아해서 아이가 있는 가정에 가장 많이 추천됩니다.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-12-27",
+    "q": "dog-breeds-families-ko"
+   }
   },
   {
    "ko": "랙돌",
@@ -3403,14 +3656,20 @@
      "name": "랙돌"
     }
    ],
-   "recs": 185,
+   "recs": 203,
    "recsWithLife": 0,
    "questions": {
-    "cat-breeds-affectionate-ko": 66,
-    "cat-breeds-families-ko": 64,
-    "cats-best-general-2": 55
+    "cat-breeds-affectionate-ko": 72,
+    "cat-breeds-families-ko": 70,
+    "cats-best-general-2": 61
    },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "랙돌: 순하고 애교가 많아 안기는 것을 좋아하는 편이라 어린아이나 스킨십을 원하는 가족에게 잘 맞습니다.",
+    "model": "serpapi/google-ai-overview",
+    "week": "2026-12-27",
+    "q": "cat-breeds-families-ko"
+   }
   },
   {
    "ko": "래브라도 리트리버",
@@ -3433,12 +3692,12 @@
      "name": "래브라도 리트리버"
     }
    ],
-   "recs": 164,
+   "recs": 181,
    "recsWithLife": 1,
    "questions": {
-    "dog-breeds-families-ko": 46,
-    "dog-breeds-easiest-train-ko": 61,
-    "dogs-best-general-2": 52,
+    "dog-breeds-families-ko": 51,
+    "dog-breeds-easiest-train-ko": 67,
+    "dogs-best-general-2": 58,
     "dogs-best-general-3": 5
    },
    "quotes": [
@@ -3448,7 +3707,13 @@
      "week": "2026-11-22",
      "q": "dogs-best-general-2"
     }
-   ]
+   ],
+   "rec": {
+    "text": "래브라도 리트리버: 친화력이 좋고 훈련이 쉬우며, 아이들과 잘 어울립니다.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-12-27",
+    "q": "dog-breeds-families-ko"
+   }
   },
   {
    "ko": "러시안 블루",
@@ -3471,13 +3736,13 @@
      "name": "러시안 블루"
     }
    ],
-   "recs": 152,
+   "recs": 164,
    "recsWithLife": 1,
    "questions": {
-    "cats-best-general": 49,
+    "cats-best-general": 53,
     "cat-breeds-affectionate-ko": 8,
-    "cat-breeds-families-ko": 35,
-    "cats-best-general-2": 60
+    "cat-breeds-families-ko": 37,
+    "cats-best-general-2": 66
    },
    "quotes": [
     {
@@ -3486,7 +3751,13 @@
      "week": "2026-10-25",
      "q": "cats-best-general"
     }
-   ]
+   ],
+   "rec": {
+    "text": "러시안 블루: 낯선 사람에게는 조심스럽지만 가족에게 애착을 보이고 비교적 정돈된 루틴을 좋아하는 편입니다.",
+    "model": "serpapi/google-ai-overview",
+    "week": "2026-12-27",
+    "q": "cat-breeds-families-ko"
+   }
   },
   {
    "ko": "샴",
@@ -3509,13 +3780,13 @@
      "name": "샴"
     }
    ],
-   "recs": 140,
+   "recs": 154,
    "recsWithLife": 0,
    "questions": {
-    "cats-best-general": 49,
-    "cat-breeds-affectionate-ko": 57,
+    "cats-best-general": 53,
+    "cat-breeds-affectionate-ko": 63,
     "cat-breeds-families-ko": 10,
-    "cats-best-general-2": 24
+    "cats-best-general-2": 28
    },
    "quotes": []
   },
@@ -3540,14 +3811,20 @@
      "name": "메인쿤"
     }
    ],
-   "recs": 137,
+   "recs": 151,
    "recsWithLife": 0,
    "questions": {
-    "cat-breeds-affectionate-ko": 51,
-    "cat-breeds-families-ko": 46,
-    "cats-best-general-2": 40
+    "cat-breeds-affectionate-ko": 55,
+    "cat-breeds-families-ko": 51,
+    "cats-best-general-2": 45
    },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "메인쿤(Maine Coon): 온순하고 사교적이어서 가족과 잘 지내지만, 안기기보다는 곁에 있는 것을 좋아하는 경우가 많습니다.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-12-27",
+    "q": "cat-breeds-affectionate-ko"
+   }
   },
   {
    "ko": "코리안 숏헤어",
@@ -3571,14 +3848,20 @@
      "name": "코리안 숏헤어"
     }
    ],
-   "recs": 104,
+   "recs": 116,
    "recsWithLife": 0,
    "questions": {
-    "cat-breeds-affectionate-ko": 11,
-    "cat-breeds-families-ko": 46,
-    "cats-best-general-2": 47
+    "cat-breeds-affectionate-ko": 14,
+    "cat-breeds-families-ko": 50,
+    "cats-best-general-2": 52
    },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "코리안 숏헤어: 국내 반려묘 비중이 매우 높고 적응력이 좋은 편이며, 순종에 비해 유전 질환 위험이 상대적으로 낮다는 점이 장점으로 꼽힙니다.",
+    "model": "serpapi/google-ai-overview",
+    "week": "2026-12-27",
+    "q": "cat-breeds-families-ko"
+   }
   },
   {
    "ko": "브리티시 숏헤어",
@@ -3601,13 +3884,19 @@
      "name": "브리티시 숏헤어"
     }
    ],
-   "recs": 97,
+   "recs": 109,
    "recsWithLife": 0,
    "questions": {
-    "cat-breeds-families-ko": 48,
-    "cats-best-general-2": 49
+    "cat-breeds-families-ko": 54,
+    "cats-best-general-2": 55
    },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "브리티시 숏헤어: 차분하고 독립적인 면이 있어 집을 비우는 시간이 있거나 과한 집착을 원치 않는 가족에게 무난합니다.",
+    "model": "serpapi/google-ai-overview",
+    "week": "2026-12-27",
+    "q": "cat-breeds-families-ko"
+   }
   },
   {
    "ko": "데본 렉스",
@@ -3630,46 +3919,21 @@
      "name": "데본 렉스"
     }
    ],
-   "recs": 94,
+   "recs": 101,
    "recsWithLife": 0,
    "questions": {
-    "cats-best-general": 64,
+    "cats-best-general": 70,
     "cat-breeds-affectionate-ko": 10,
     "cat-breeds-families-ko": 4,
-    "cats-best-general-2": 16
+    "cats-best-general-2": 17
    },
-   "quotes": []
-  },
-  {
-   "ko": "보더 콜리",
-   "en": "Border Collie",
-   "kind": "dog",
-   "life": {
-    "ko": "보더 콜리",
-    "en": "Border Collie",
-    "kind": "dog",
-    "min": 12,
-    "max": 15,
-    "source": "AKC (American Kennel Club)",
-    "url": "https://www.akc.org/dog-breeds/border-collie/",
-    "quote": "Life Expectancy: 12-15 years"
-   },
-   "genrank": [
-    {
-     "id": "849db0bc-35a6-4d10-b2e5-d5ea44a87361",
-     "slug": "보더-콜리",
-     "name": "보더 콜리"
-    }
-   ],
-   "recs": 89,
-   "recsWithLife": 0,
-   "questions": {
-    "dog-breeds-apartment-living-ko": 1,
-    "dog-breeds-families-ko": 9,
-    "dog-breeds-easiest-train-ko": 56,
-    "dogs-best-general-2": 23
-   },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "데본 렉스 / 코니시 렉스: 곱슬·웨이브 결의 짧은 털이라 직모 단모종보다 빠짐이 덜하게 느껴지는 편이고, 사람과의 교감을 좋아하는 성향이 강합니다.",
+    "model": "serpapi/google-ai-overview",
+    "week": "2026-12-20",
+    "q": "cats-best-general"
+   }
   },
   {
    "ko": "포메라니안",
@@ -3692,15 +3956,58 @@
      "name": "포메라니안"
     }
    ],
-   "recs": 88,
+   "recs": 97,
    "recsWithLife": 0,
    "questions": {
-    "dog-breeds-apartment-living-ko": 17,
-    "dog-breeds-families-ko": 5,
+    "dog-breeds-apartment-living-ko": 19,
+    "dog-breeds-families-ko": 6,
     "dog-breeds-easiest-train-ko": 2,
-    "dogs-best-general-3": 64
+    "dogs-best-general-3": 70
    },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "포메라니안: 크기가 작고 활발하지만, 짖음이 잦을 수 있어 어릴 때부터 짖음 훈련을 하는 것이 좋습니다.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-11-08",
+    "q": "dog-breeds-apartment-living-ko"
+   }
+  },
+  {
+   "ko": "보더 콜리",
+   "en": "Border Collie",
+   "kind": "dog",
+   "life": {
+    "ko": "보더 콜리",
+    "en": "Border Collie",
+    "kind": "dog",
+    "min": 12,
+    "max": 15,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/border-collie/",
+    "quote": "Life Expectancy: 12-15 years"
+   },
+   "genrank": [
+    {
+     "id": "849db0bc-35a6-4d10-b2e5-d5ea44a87361",
+     "slug": "보더-콜리",
+     "name": "보더 콜리"
+    }
+   ],
+   "recs": 96,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 1,
+    "dog-breeds-families-ko": 10,
+    "dog-breeds-easiest-train-ko": 61,
+    "dogs-best-general-2": 24
+   },
+   "quotes": [],
+   "rec": {
+    "text": "보더 콜리: 매우 영리하지만 에너지가 넘쳐서 활동적인 가족에게 적합합니다.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-12-13",
+    "q": "dog-breeds-families-ko"
+   }
   },
   {
    "ko": "스코티시 폴드",
@@ -3724,12 +4031,12 @@
      "name": "스코티시 폴드"
     }
    ],
-   "recs": 82,
+   "recs": 90,
    "recsWithLife": 0,
    "questions": {
-    "cat-breeds-affectionate-ko": 32,
-    "cat-breeds-families-ko": 12,
-    "cats-best-general-2": 38
+    "cat-breeds-affectionate-ko": 36,
+    "cat-breeds-families-ko": 13,
+    "cats-best-general-2": 41
    },
    "quotes": []
   },
@@ -3754,14 +4061,20 @@
      "name": "페르시안"
     }
    ],
-   "recs": 76,
+   "recs": 83,
    "recsWithLife": 0,
    "questions": {
-    "cat-breeds-affectionate-ko": 10,
-    "cat-breeds-families-ko": 14,
-    "cats-best-general-2": 52
+    "cat-breeds-affectionate-ko": 11,
+    "cat-breeds-families-ko": 15,
+    "cats-best-general-2": 57
    },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "페르시안: 조용하고 느긋한 편이라 차분한 집안 환경에 어울리지만, 빗질과 눈 관리 손이 많이 갑니다.",
+    "model": "serpapi/google-ai-overview",
+    "week": "2026-12-27",
+    "q": "cat-breeds-families-ko"
+   }
   },
   {
    "ko": "요크셔테리어",
@@ -3784,12 +4097,12 @@
      "name": "요크셔테리어"
     }
    ],
-   "recs": 68,
+   "recs": 74,
    "recsWithLife": 0,
    "questions": {
-    "dog-breeds-apartment-living-ko": 10,
+    "dog-breeds-apartment-living-ko": 11,
     "dog-breeds-easiest-train-ko": 1,
-    "dogs-best-general": 49,
+    "dogs-best-general": 54,
     "dogs-best-general-3": 8
    },
    "quotes": []
@@ -3815,15 +4128,21 @@
      "name": "아비시니안"
     }
    ],
-   "recs": 68,
+   "recs": 72,
    "recsWithLife": 0,
    "questions": {
-    "cats-best-general": 17,
-    "cat-breeds-affectionate-ko": 27,
+    "cats-best-general": 18,
+    "cat-breeds-affectionate-ko": 29,
     "cat-breeds-families-ko": 8,
-    "cats-best-general-2": 16
+    "cats-best-general-2": 17
    },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "아비시니안: 호기심이 많고 활발해서 함께 놀아 줄 수 있는 가정에 적합합니다.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-11-29",
+    "q": "cat-breeds-families-ko"
+   }
   },
   {
    "ko": "구피",
@@ -3846,10 +4165,10 @@
      "name": "구피"
     }
    ],
-   "recs": 67,
+   "recs": 72,
    "recsWithLife": 4,
    "questions": {
-    "pets-best-general": 63,
+    "pets-best-general": 68,
     "low-maintenance-pets-ko": 2,
     "small-pets-beginners-ko": 1,
     "exotic-pets-easiest-care-ko": 1
@@ -3879,7 +4198,13 @@
      "week": "2026-10-25",
      "q": "small-pets-beginners-ko"
     }
-   ]
+   ],
+   "rec": {
+    "text": "구피: 수온과 수질 적응력이 좋고 색이 화려해요.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-12-20",
+    "q": "pets-best-general"
+   }
   },
   {
    "ko": "사랑앵무",
@@ -3903,12 +4228,17 @@
      "id": "41474ddc-b204-4c2e-9100-44aa7d7bc9f5",
      "slug": "사랑앵무",
      "name": "사랑앵무"
+    },
+    {
+     "id": "a4fe9e90-c090-4291-9c3a-e81cbcc2092b",
+     "slug": "사랑앵무-러브버드",
+     "name": "사랑앵무(러브버드)"
     }
    ],
-   "recs": 66,
-   "recsWithLife": 20,
+   "recs": 72,
+   "recsWithLife": 26,
    "questions": {
-    "pets-best-general-2": 66
+    "pets-best-general-2": 72
    },
    "quotes": [
     {
@@ -4030,8 +4360,50 @@
      "model": "serpapi/naver-ai-overview",
      "week": "2026-12-20",
      "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명은 대략 5~10년입니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명:",
+     "model": "google/gemini-3.5-flash-lite",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "평균 수명은 대략 5~10년 정도예요.",
+     "model": "openai/gpt-6-luna",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "반려조로 많이 추천되는 앵무새는 그린칙 코뉴어, 왕관앵무, 사랑앵무(잉꼬), 퀘이커앵무, 세네갈앵무 등 이며, 소음·수명·교감 스타일에 따라 체감 난도가 크게 달라집니다.",
+     "model": "serpapi/google-ai-overview",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명은 각각 약 7 ~ 15년, 15 ~ 25년, 10 ~ 15년으로 안내되며, 모두 매일 교감과 운동 시간이 필요해요.",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "앵무새는 종류에 따라 수명이 다양하며, 사랑앵무는 약 7 \\~ 12년, 왕관앵무는 약 10 \\~ 20년, 회색앵무는 약 40 \\~ 50년까지 이어질 수 있습니다.[4] [7]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
     }
-   ]
+   ],
+   "rec": {
+    "text": "사랑앵무(잉꼬·버지): 작고 활발하고, 비교적 소리가 크지 않아 아파트에서 고려하기 좋아요.",
+    "model": "openai/gpt-6-luna",
+    "week": "2026-11-22",
+    "q": "pets-best-general-2"
+   }
   },
   {
    "ko": "코카틸",
@@ -4068,10 +4440,10 @@
      "name": "왕관앵무(코카틸, cockatiel)"
     }
    ],
-   "recs": 65,
-   "recsWithLife": 17,
+   "recs": 71,
+   "recsWithLife": 22,
    "questions": {
-    "pets-best-general-2": 65
+    "pets-best-general-2": 71
    },
    "quotes": [
     {
@@ -4175,6 +4547,36 @@
      "model": "serpapi/naver-ai-overview",
      "week": "2026-12-20",
      "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명:",
+     "model": "google/gemini-3.5-flash-lite",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "평균 수명은 대략 5~10년 정도예요.",
+     "model": "openai/gpt-6-luna",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "반려조로 많이 추천되는 앵무새는 그린칙 코뉴어, 왕관앵무, 사랑앵무(잉꼬), 퀘이커앵무, 세네갈앵무 등 이며, 소음·수명·교감 스타일에 따라 체감 난도가 크게 달라집니다.",
+     "model": "serpapi/google-ai-overview",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명은 각각 약 7 ~ 15년, 15 ~ 25년, 10 ~ 15년으로 안내되며, 모두 매일 교감과 운동 시간이 필요해요.",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "앵무새는 종류에 따라 수명이 다양하며, 사랑앵무는 약 7 \\~ 12년, 왕관앵무는 약 10 \\~ 20년, 회색앵무는 약 40 \\~ 50년까지 이어질 수 있습니다.[4] [7]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
     }
    ]
   },
@@ -4197,12 +4599,17 @@
      "id": "ae939200-4b8e-47de-8825-82bb20aaada6",
      "slug": "모란앵무",
      "name": "모란앵무"
+    },
+    {
+     "id": "6aa34ddb-3da4-4e54-b285-4a43226dc5e1",
+     "slug": "모란앵무-버드지-잉꼬",
+     "name": "모란앵무(버드지, 잉꼬)"
     }
    ],
-   "recs": 62,
-   "recsWithLife": 10,
+   "recs": 68,
+   "recsWithLife": 14,
    "questions": {
-    "pets-best-general-2": 62
+    "pets-best-general-2": 68
    },
    "quotes": [
     {
@@ -4264,6 +4671,30 @@
      "model": "serpapi/naver-ai-overview",
      "week": "2026-12-20",
      "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명은 대략 5~10년입니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 모란앵무 — 소형(약 15~18cm, 수명 10~15년)으로 색감이 화려하고 애정이 깊지만, 발정기 공격성이나 고음 울음소리를 감당하기 어렵다는 후기도 많습니다.",
+     "model": "serpapi/google-ai-overview",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명은 각각 약 7 ~ 15년, 15 ~ 25년, 10 ~ 15년으로 안내되며, 모두 매일 교감과 운동 시간이 필요해요.",
+     "model": "serpapi/naver-ai-mode",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "아마존앵무나 대형 앵무새는 지능이 높고 소리가 크며 긴 수명을 가지므로, 충분한 시간과 공간을 제공할 수 있는지 장기적인 계획이 필요합니다.[2] [5]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
     }
    ]
   },
@@ -4288,10 +4719,10 @@
      "name": "코니쉬 렉스"
     }
    ],
-   "recs": 57,
+   "recs": 63,
    "recsWithLife": 0,
    "questions": {
-    "cats-best-general": 57
+    "cats-best-general": 63
    },
    "quotes": []
   },
@@ -4316,16 +4747,22 @@
      "name": "토이 푸들"
     }
    ],
-   "recs": 51,
+   "recs": 57,
    "recsWithLife": 0,
    "questions": {
-    "dog-breeds-apartment-living-ko": 33,
+    "dog-breeds-apartment-living-ko": 37,
     "dog-breeds-families-ko": 8,
-    "dog-breeds-easiest-train-ko": 6,
-    "dogs-best-general": 1,
+    "dog-breeds-easiest-train-ko": 7,
+    "dogs-best-general": 2,
     "dogs-best-general-3": 3
    },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "토이 푸들: 토이 푸들에서는 슬개골 탈구가 흔하다고 소개돼 있어 관절 상태를 살펴보는 편이 좋아요.",
+    "model": "serpapi/naver-ai-mode",
+    "week": "2026-11-22",
+    "q": "dog-breeds-easiest-train-ko"
+   }
   },
   {
    "ko": "스탠다드 푸들",
@@ -4348,13 +4785,19 @@
      "name": "스탠다드 푸들"
     }
    ],
-   "recs": 50,
+   "recs": 54,
    "recsWithLife": 0,
    "questions": {
     "dogs-best-general": 7,
-    "dogs-best-general-2": 43
+    "dogs-best-general-2": 47
    },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "스탠다드 푸들: 크기가 큰 푸들로, 털갈이가 거의 없어 활동량이 많은 가정에 적합합니다.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-12-20",
+    "q": "dogs-best-general"
+   }
   },
   {
    "ko": "버미즈",
@@ -4377,14 +4820,20 @@
      "name": "버미즈"
     }
    ],
-   "recs": 48,
+   "recs": 53,
    "recsWithLife": 0,
    "questions": {
-    "cats-best-general": 6,
-    "cat-breeds-affectionate-ko": 38,
+    "cats-best-general": 8,
+    "cat-breeds-affectionate-ko": 41,
     "cat-breeds-families-ko": 4
    },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "버미즈: 샴과 비슷하게 사교적이고 장난기가 많으며, 무릎에 올라와 있는 걸 좋아해요.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-11-01",
+    "q": "cat-breeds-affectionate-ko"
+   }
   },
   {
    "ko": "플래티",
@@ -4407,12 +4856,18 @@
      "name": "플래티"
     }
    ],
-   "recs": 46,
+   "recs": 49,
    "recsWithLife": 0,
    "questions": {
-    "pets-best-general": 46
+    "pets-best-general": 49
    },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "플래티와 안시: 플래티와 함께 키우는 조합으로 제시되며, 실제 투입 전에는 서로의 성격을 확인하는 편이 좋아요.",
+    "model": "serpapi/naver-ai-mode",
+    "week": "2026-11-15",
+    "q": "pets-best-general"
+   }
   },
   {
    "ko": "네온 테트라",
@@ -4436,10 +4891,10 @@
      "name": "네온 테트라"
     }
    ],
-   "recs": 44,
+   "recs": 48,
    "recsWithLife": 0,
    "questions": {
-    "pets-best-general": 44
+    "pets-best-general": 48
    },
    "quotes": []
   },
@@ -4464,11 +4919,11 @@
      "name": "진돗개"
     }
    ],
-   "recs": 42,
+   "recs": 47,
    "recsWithLife": 0,
    "questions": {
-    "dogs-best-general-2": 12,
-    "dogs-best-general-3": 30
+    "dogs-best-general-2": 14,
+    "dogs-best-general-3": 33
    },
    "quotes": []
   },
@@ -4493,12 +4948,12 @@
      "name": "아메리칸 숏헤어"
     }
    ],
-   "recs": 42,
+   "recs": 47,
    "recsWithLife": 1,
    "questions": {
     "cat-breeds-affectionate-ko": 1,
-    "cat-breeds-families-ko": 22,
-    "cats-best-general-2": 19
+    "cat-breeds-families-ko": 24,
+    "cats-best-general-2": 22
    },
    "quotes": [
     {
@@ -4507,7 +4962,13 @@
      "week": "2026-12-06",
      "q": "cat-breeds-families-ko"
     }
-   ]
+   ],
+   "rec": {
+    "text": "아메리칸 숏헤어: 활달하고 친근하며 다묘 가정에서도 비교적 무난하게 지내는 편입니다.",
+    "model": "serpapi/google-ai-overview",
+    "week": "2026-12-20",
+    "q": "cat-breeds-families-ko"
+   }
   },
   {
    "ko": "치와와",
@@ -4530,11 +4991,11 @@
      "name": "치와와"
     }
    ],
-   "recs": 41,
+   "recs": 45,
    "recsWithLife": 0,
    "questions": {
     "dog-breeds-apartment-living-ko": 4,
-    "dogs-best-general-3": 37
+    "dogs-best-general-3": 41
    },
    "quotes": []
   },
@@ -4560,10 +5021,10 @@
      "name": "제브라 다니오"
     }
    ],
-   "recs": 40,
+   "recs": 45,
    "recsWithLife": 0,
    "questions": {
-    "pets-best-general": 40
+    "pets-best-general": 45
    },
    "quotes": []
   },
@@ -4594,10 +5055,10 @@
      "name": "코뉴어(Conure)"
     }
    ],
-   "recs": 39,
+   "recs": 41,
    "recsWithLife": 12,
    "questions": {
-    "pets-best-general-2": 39
+    "pets-best-general-2": 41
    },
    "quotes": [
     {
@@ -4672,7 +5133,43 @@
      "week": "2026-12-20",
      "q": "pets-best-general-2"
     }
-   ]
+   ],
+   "rec": {
+    "text": "코뉴어: 장난기 많고 교감하는 재미가 있지만, 활동량과 관심 요구가 큰 편이라 초보자라면 생활 여건을 더 꼼꼼히 따져보는 게 좋아요.",
+    "model": "openai/gpt-6-luna",
+    "week": "2026-10-25",
+    "q": "pets-best-general-2"
+   }
+  },
+  {
+   "ko": "캐벌리어 킹 찰스 스패니얼",
+   "en": "Cavalier King Charles Spaniel",
+   "kind": "dog",
+   "life": {
+    "ko": "캐벌리어 킹 찰스 스패니얼",
+    "en": "Cavalier King Charles Spaniel",
+    "kind": "dog",
+    "min": 12,
+    "max": 15,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
+    "quote": "Life Expectancy: 12-15 years"
+   },
+   "genrank": [
+    {
+     "id": "65941d58-3fca-421d-8f27-03c9f78bf332",
+     "slug": "캐벌리어-킹-찰스-스패니얼",
+     "name": "캐벌리어 킹 찰스 스패니얼"
+    }
+   ],
+   "recs": 40,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 14,
+    "dog-breeds-families-ko": 25,
+    "dog-breeds-easiest-train-ko": 1
+   },
+   "quotes": []
   },
   {
    "ko": "웰시 코기",
@@ -4696,45 +5193,14 @@
      "name": "웰시 코기"
     }
    ],
-   "recs": 38,
+   "recs": 40,
    "recsWithLife": 0,
    "questions": {
     "dog-breeds-apartment-living-ko": 4,
     "dog-breeds-families-ko": 3,
     "dog-breeds-easiest-train-ko": 4,
-    "dogs-best-general-2": 16,
-    "dogs-best-general-3": 11
-   },
-   "quotes": []
-  },
-  {
-   "ko": "벵갈",
-   "en": "Bengal",
-   "kind": "cat",
-   "life": {
-    "ko": "벵갈",
-    "en": "Bengal",
-    "kind": "cat",
-    "min": 12,
-    "max": 16,
-    "source": "PetMD",
-    "url": "https://www.petmd.com/cat/breeds/bengal",
-    "quote": "The average Bengal cat lifespan is 12–16 years."
-   },
-   "genrank": [
-    {
-     "id": "c23fb448-7772-4bb1-868d-c3333205dfc0",
-     "slug": "벵갈",
-     "name": "벵갈"
-    }
-   ],
-   "recs": 37,
-   "recsWithLife": 0,
-   "questions": {
-    "cats-best-general": 17,
-    "cat-breeds-affectionate-ko": 1,
-    "cat-breeds-families-ko": 4,
-    "cats-best-general-2": 15
+    "dogs-best-general-2": 17,
+    "dogs-best-general-3": 12
    },
    "quotes": []
   },
@@ -4760,10 +5226,10 @@
      "name": "코리도라스"
     }
    ],
-   "recs": 37,
+   "recs": 40,
    "recsWithLife": 0,
    "questions": {
-    "pets-best-general": 37
+    "pets-best-general": 40
    },
    "quotes": []
   },
@@ -4788,14 +5254,179 @@
      "name": "버만"
     }
    ],
-   "recs": 36,
+   "recs": 39,
    "recsWithLife": 0,
    "questions": {
-    "cat-breeds-affectionate-ko": 24,
-    "cat-breeds-families-ko": 11,
+    "cat-breeds-affectionate-ko": 26,
+    "cat-breeds-families-ko": 12,
     "cats-best-general-2": 1
    },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "버만: 사파이어 눈빛과 장갑을 낀 듯한 발이 특징으로, 매우 차분하면서도 사람 품에 안기는 것을 좋아하는 다정한 성격입니다.",
+    "model": "google/gemini-3.5-flash-lite",
+    "week": "2026-12-27",
+    "q": "cat-breeds-affectionate-ko"
+   }
+  },
+  {
+   "ko": "벵갈",
+   "en": "Bengal",
+   "kind": "cat",
+   "life": {
+    "ko": "벵갈",
+    "en": "Bengal",
+    "kind": "cat",
+    "min": 12,
+    "max": 16,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/bengal",
+    "quote": "The average Bengal cat lifespan is 12–16 years."
+   },
+   "genrank": [
+    {
+     "id": "c23fb448-7772-4bb1-868d-c3333205dfc0",
+     "slug": "벵갈",
+     "name": "벵갈"
+    }
+   ],
+   "recs": 38,
+   "recsWithLife": 0,
+   "questions": {
+    "cats-best-general": 18,
+    "cat-breeds-affectionate-ko": 1,
+    "cat-breeds-families-ko": 4,
+    "cats-best-general-2": 15
+   },
+   "quotes": [],
+   "rec": {
+    "text": "벵갈(Bengal): 활발하고 호기심이 많으며 주인과 함께 노는 것을 좋아합니다.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-12-20",
+    "q": "cat-breeds-affectionate-ko"
+   }
+  },
+  {
+   "ko": "말티푸",
+   "en": "Maltipoo",
+   "kind": "dog",
+   "life": {
+    "ko": "말티푸",
+    "en": "Maltipoo",
+    "kind": "dog",
+    "min": 13,
+    "max": 16,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/dog/breeds/maltipoo",
+    "quote": "The average Maltipoo lifespan is 13–16 years.",
+    "note": "같은 페이지 본문에는 12–16년이라는 문장도 있음"
+   },
+   "genrank": [
+    {
+     "id": "002d9016-fd58-4027-91f9-51e56ceec700",
+     "slug": "말티푸",
+     "name": "말티푸"
+    },
+    {
+     "id": "b4e8ac71-23d3-41dd-a0e7-5912378bdd92",
+     "slug": "말티푸-말티즈-푸들-믹스",
+     "name": "말티푸 (말티즈 + 푸들 믹스)"
+    }
+   ],
+   "recs": 37,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 8,
+    "dog-breeds-families-ko": 4,
+    "dog-breeds-easiest-train-ko": 7,
+    "dogs-best-general": 7,
+    "dogs-best-general-3": 11
+   },
+   "quotes": [],
+   "rec": {
+    "text": "말티푸: 부모견의 성격과 성장 후 크기, 유전 질환과 슬개골 탈구 가능성을 입양 전에 확인하는 편이 좋아요.",
+    "model": "serpapi/naver-ai-mode",
+    "week": "2026-11-22",
+    "q": "dog-breeds-apartment-living-ko"
+   }
+  },
+  {
+   "ko": "저먼 셰퍼드",
+   "en": "German Shepherd Dog",
+   "kind": "dog",
+   "life": {
+    "ko": "저먼 셰퍼드",
+    "en": "German Shepherd Dog",
+    "kind": "dog",
+    "min": 12,
+    "max": 14,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/german-shepherd-dog/",
+    "quote": "Life Expectancy: 12-14 years"
+   },
+   "genrank": [
+    {
+     "id": "fec52e32-6c36-479f-9285-762e1a232b2e",
+     "slug": "저먼-셰퍼드",
+     "name": "저먼 셰퍼드"
+    }
+   ],
+   "recs": 36,
+   "recsWithLife": 1,
+   "questions": {
+    "dog-breeds-easiest-train-ko": 33,
+    "dogs-best-general-2": 3
+   },
+   "quotes": [
+    {
+     "text": "- 그레이트 데인, 뉴펀들랜드, 세인트 버나드: 체구가 커서 사료비, 병원비, 공간이 많이 필요하고 수명이 상대적으로 짧습니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-27",
+     "q": "dogs-best-general-2"
+    }
+   ],
+   "rec": {
+    "text": "저먼 셰퍼드: 작업견 출신이라 복종성이 좋고 다양한 훈련에 잘 맞습니다.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-12-13",
+    "q": "dog-breeds-easiest-train-ko"
+   }
+  },
+  {
+   "ko": "프렌치 불독",
+   "en": "French Bulldog",
+   "kind": "dog",
+   "life": {
+    "ko": "프렌치 불독",
+    "en": "French Bulldog",
+    "kind": "dog",
+    "min": 10,
+    "max": 12,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/french-bulldog/",
+    "quote": "Life Expectancy: 10-12 years"
+   },
+   "genrank": [
+    {
+     "id": "fa508aa7-0c1e-4a6d-b4e9-9726b009d850",
+     "slug": "프렌치-불독",
+     "name": "프렌치 불독"
+    }
+   ],
+   "recs": 34,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 26,
+    "dog-breeds-families-ko": 6,
+    "dogs-best-general-3": 2
+   },
+   "quotes": [],
+   "rec": {
+    "text": "프렌치 불독: 활동량이 적고 조용한 편이라 좁은 공간에 적합합니다.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-12-27",
+    "q": "dog-breeds-apartment-living-ko"
+   }
   },
   {
    "ko": "미니어처 슈나우저",
@@ -4827,133 +5458,6 @@
    "quotes": []
   },
   {
-   "ko": "캐벌리어 킹 찰스 스패니얼",
-   "en": "Cavalier King Charles Spaniel",
-   "kind": "dog",
-   "life": {
-    "ko": "캐벌리어 킹 찰스 스패니얼",
-    "en": "Cavalier King Charles Spaniel",
-    "kind": "dog",
-    "min": 12,
-    "max": 15,
-    "source": "AKC (American Kennel Club)",
-    "url": "https://www.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
-    "quote": "Life Expectancy: 12-15 years"
-   },
-   "genrank": [
-    {
-     "id": "65941d58-3fca-421d-8f27-03c9f78bf332",
-     "slug": "캐벌리어-킹-찰스-스패니얼",
-     "name": "캐벌리어 킹 찰스 스패니얼"
-    }
-   ],
-   "recs": 33,
-   "recsWithLife": 0,
-   "questions": {
-    "dog-breeds-apartment-living-ko": 11,
-    "dog-breeds-families-ko": 21,
-    "dog-breeds-easiest-train-ko": 1
-   },
-   "quotes": []
-  },
-  {
-   "ko": "프렌치 불독",
-   "en": "French Bulldog",
-   "kind": "dog",
-   "life": {
-    "ko": "프렌치 불독",
-    "en": "French Bulldog",
-    "kind": "dog",
-    "min": 10,
-    "max": 12,
-    "source": "AKC (American Kennel Club)",
-    "url": "https://www.akc.org/dog-breeds/french-bulldog/",
-    "quote": "Life Expectancy: 10-12 years"
-   },
-   "genrank": [
-    {
-     "id": "fa508aa7-0c1e-4a6d-b4e9-9726b009d850",
-     "slug": "프렌치-불독",
-     "name": "프렌치 불독"
-    }
-   ],
-   "recs": 32,
-   "recsWithLife": 0,
-   "questions": {
-    "dog-breeds-apartment-living-ko": 25,
-    "dog-breeds-families-ko": 5,
-    "dogs-best-general-3": 2
-   },
-   "quotes": []
-  },
-  {
-   "ko": "저먼 셰퍼드",
-   "en": "German Shepherd Dog",
-   "kind": "dog",
-   "life": {
-    "ko": "저먼 셰퍼드",
-    "en": "German Shepherd Dog",
-    "kind": "dog",
-    "min": 12,
-    "max": 14,
-    "source": "AKC (American Kennel Club)",
-    "url": "https://www.akc.org/dog-breeds/german-shepherd-dog/",
-    "quote": "Life Expectancy: 12-14 years"
-   },
-   "genrank": [
-    {
-     "id": "fec52e32-6c36-479f-9285-762e1a232b2e",
-     "slug": "저먼-셰퍼드",
-     "name": "저먼 셰퍼드"
-    }
-   ],
-   "recs": 32,
-   "recsWithLife": 0,
-   "questions": {
-    "dog-breeds-easiest-train-ko": 30,
-    "dogs-best-general-2": 2
-   },
-   "quotes": []
-  },
-  {
-   "ko": "말티푸",
-   "en": "Maltipoo",
-   "kind": "dog",
-   "life": {
-    "ko": "말티푸",
-    "en": "Maltipoo",
-    "kind": "dog",
-    "min": 13,
-    "max": 16,
-    "source": "PetMD",
-    "url": "https://www.petmd.com/dog/breeds/maltipoo",
-    "quote": "The average Maltipoo lifespan is 13–16 years.",
-    "note": "같은 페이지 본문에는 12–16년이라는 문장도 있음"
-   },
-   "genrank": [
-    {
-     "id": "002d9016-fd58-4027-91f9-51e56ceec700",
-     "slug": "말티푸",
-     "name": "말티푸"
-    },
-    {
-     "id": "b4e8ac71-23d3-41dd-a0e7-5912378bdd92",
-     "slug": "말티푸-말티즈-푸들-믹스",
-     "name": "말티푸 (말티즈 + 푸들 믹스)"
-    }
-   ],
-   "recs": 31,
-   "recsWithLife": 0,
-   "questions": {
-    "dog-breeds-apartment-living-ko": 8,
-    "dog-breeds-families-ko": 4,
-    "dog-breeds-easiest-train-ko": 5,
-    "dogs-best-general": 6,
-    "dogs-best-general-3": 8
-   },
-   "quotes": []
-  },
-  {
    "ko": "비글",
    "en": "Beagle",
    "kind": "dog",
@@ -4974,10 +5478,10 @@
      "name": "비글"
     }
    ],
-   "recs": 30,
+   "recs": 32,
    "recsWithLife": 1,
    "questions": {
-    "dog-breeds-families-ko": 19,
+    "dog-breeds-families-ko": 21,
     "dogs-best-general-2": 11
    },
    "quotes": [
@@ -4987,7 +5491,13 @@
      "week": "2026-11-08",
      "q": "dog-breeds-families-ko"
     }
-   ]
+   ],
+   "rec": {
+    "text": "비글: 명랑하고 아이들과 잘 어울리는 편입니다.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-11-29",
+    "q": "dog-breeds-families-ko"
+   }
   },
   {
    "ko": "사모예드",
@@ -5010,10 +5520,10 @@
      "name": "사모예드"
     }
    ],
-   "recs": 26,
+   "recs": 28,
    "recsWithLife": 1,
    "questions": {
-    "dogs-best-general-2": 26
+    "dogs-best-general-2": 28
    },
    "quotes": [
     {
@@ -5045,11 +5555,11 @@
      "name": "꼬똥 드 툴레아"
     }
    ],
-   "recs": 25,
+   "recs": 26,
    "recsWithLife": 0,
    "questions": {
     "dog-breeds-apartment-living-ko": 3,
-    "dogs-best-general": 22
+    "dogs-best-general": 23
    },
    "quotes": []
   },
@@ -5074,10 +5584,10 @@
      "name": "셰틀랜드 쉽독"
     }
    ],
-   "recs": 23,
+   "recs": 24,
    "recsWithLife": 0,
    "questions": {
-    "dog-breeds-easiest-train-ko": 16,
+    "dog-breeds-easiest-train-ko": 17,
     "dogs-best-general-2": 7
    },
    "quotes": []
@@ -5103,70 +5613,12 @@
      "name": "시베리안"
     }
    ],
-   "recs": 22,
+   "recs": 24,
    "recsWithLife": 0,
    "questions": {
     "cats-best-general": 10,
     "cat-breeds-families-ko": 1,
-    "cats-best-general-2": 11
-   },
-   "quotes": []
-  },
-  {
-   "ko": "파피용",
-   "en": "Papillon",
-   "kind": "dog",
-   "life": {
-    "ko": "파피용",
-    "en": "Papillon",
-    "kind": "dog",
-    "min": 14,
-    "max": 16,
-    "source": "AKC (American Kennel Club)",
-    "url": "https://www.akc.org/dog-breeds/papillon/",
-    "quote": "Life Expectancy: 14-16 years"
-   },
-   "genrank": [
-    {
-     "id": "8004d0bc-0030-4ee2-8f2d-425aa156708d",
-     "slug": "파피용",
-     "name": "파피용"
-    }
-   ],
-   "recs": 21,
-   "recsWithLife": 0,
-   "questions": {
-    "dog-breeds-apartment-living-ko": 3,
-    "dog-breeds-easiest-train-ko": 18
-   },
-   "quotes": []
-  },
-  {
-   "ko": "오리엔탈 숏헤어",
-   "en": "Oriental Shorthair",
-   "kind": "cat",
-   "life": {
-    "ko": "오리엔탈 숏헤어",
-    "en": "Oriental Shorthair",
-    "kind": "cat",
-    "min": 12,
-    "max": 15,
-    "source": "PetMD",
-    "url": "https://www.petmd.com/cat/breeds/oriental-shorthair",
-    "quote": "averaging a 12–15-year lifespan"
-   },
-   "genrank": [
-    {
-     "id": "5acca0b7-42dd-4c39-aa84-69c9093e5ce1",
-     "slug": "오리엔탈-숏헤어",
-     "name": "오리엔탈 숏헤어"
-    }
-   ],
-   "recs": 21,
-   "recsWithLife": 0,
-   "questions": {
-    "cats-best-general": 20,
-    "cat-breeds-affectionate-ko": 1
+    "cats-best-general-2": 13
    },
    "quotes": []
   },
@@ -5191,11 +5643,11 @@
      "name": "퍼그"
     }
    ],
-   "recs": 20,
+   "recs": 23,
    "recsWithLife": 1,
    "questions": {
-    "dog-breeds-apartment-living-ko": 7,
-    "dog-breeds-families-ko": 11,
+    "dog-breeds-apartment-living-ko": 9,
+    "dog-breeds-families-ko": 12,
     "dog-breeds-easiest-train-ko": 1,
     "dogs-best-general-3": 1
    },
@@ -5206,37 +5658,13 @@
      "week": "2026-11-29",
      "q": "dog-breeds-families-ko"
     }
-   ]
-  },
-  {
-   "ko": "미니어처 푸들",
-   "en": "Miniature Poodle",
-   "kind": "dog",
-   "life": {
-    "ko": "미니어처 푸들",
-    "en": "Miniature Poodle",
-    "kind": "dog",
-    "min": 10,
-    "max": 18,
-    "source": "AKC (American Kennel Club)",
-    "url": "https://www.akc.org/dog-breeds/poodle-miniature/",
-    "quote": "Life Expectancy: 10-18 years"
-   },
-   "genrank": [
-    {
-     "id": "31c49f6c-1ee1-45c1-80e8-f042ca2889b8",
-     "slug": "미니어처-푸들",
-     "name": "미니어처 푸들"
-    }
    ],
-   "recs": 19,
-   "recsWithLife": 0,
-   "questions": {
-    "dog-breeds-apartment-living-ko": 13,
-    "dog-breeds-families-ko": 5,
-    "dogs-best-general": 1
-   },
-   "quotes": []
+   "rec": {
+    "text": "퍼그: 헛짖음이 적고 사람과 어울리는 걸 좋아해 소음 면에서 장점이 거론됩니다.",
+    "model": "serpapi/google-ai-overview",
+    "week": "2026-12-27",
+    "q": "dog-breeds-apartment-living-ko"
+   }
   },
   {
    "ko": "슈나우저(스탠다드)",
@@ -5259,40 +5687,105 @@
      "name": "슈나우저"
     }
    ],
-   "recs": 19,
+   "recs": 23,
    "recsWithLife": 0,
    "questions": {
-    "dogs-best-general": 18,
+    "dogs-best-general": 22,
     "dogs-best-general-2": 1
    },
    "quotes": []
   },
   {
-   "ko": "봄베이",
-   "en": "Bombay",
-   "kind": "cat",
+   "ko": "미니어처 푸들",
+   "en": "Miniature Poodle",
+   "kind": "dog",
    "life": {
-    "ko": "봄베이",
-    "en": "Bombay",
-    "kind": "cat",
-    "min": 9,
-    "max": 15,
-    "source": "PetMD",
-    "url": "https://www.petmd.com/cat/breeds/bombay",
-    "quote": "a typical lifespan of 9–15 years"
+    "ko": "미니어처 푸들",
+    "en": "Miniature Poodle",
+    "kind": "dog",
+    "min": 10,
+    "max": 18,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/poodle-miniature/",
+    "quote": "Life Expectancy: 10-18 years"
    },
    "genrank": [
     {
-     "id": "50207c7c-c172-439d-b3c9-823710a42708",
-     "slug": "봄베이",
-     "name": "봄베이"
+     "id": "31c49f6c-1ee1-45c1-80e8-f042ca2889b8",
+     "slug": "미니어처-푸들",
+     "name": "미니어처 푸들"
     }
    ],
-   "recs": 19,
+   "recs": 22,
    "recsWithLife": 0,
    "questions": {
-    "cats-best-general": 5,
-    "cat-breeds-affectionate-ko": 14
+    "dog-breeds-apartment-living-ko": 16,
+    "dog-breeds-families-ko": 5,
+    "dogs-best-general": 1
+   },
+   "quotes": []
+  },
+  {
+   "ko": "파피용",
+   "en": "Papillon",
+   "kind": "dog",
+   "life": {
+    "ko": "파피용",
+    "en": "Papillon",
+    "kind": "dog",
+    "min": 14,
+    "max": 16,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/papillon/",
+    "quote": "Life Expectancy: 14-16 years"
+   },
+   "genrank": [
+    {
+     "id": "8004d0bc-0030-4ee2-8f2d-425aa156708d",
+     "slug": "파피용",
+     "name": "파피용"
+    }
+   ],
+   "recs": 22,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 3,
+    "dog-breeds-easiest-train-ko": 19
+   },
+   "quotes": [],
+   "rec": {
+    "text": "파피용: 작은 품종 중 학습 능력이 좋은 편입니다.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-12-27",
+    "q": "dog-breeds-easiest-train-ko"
+   }
+  },
+  {
+   "ko": "오리엔탈 숏헤어",
+   "en": "Oriental Shorthair",
+   "kind": "cat",
+   "life": {
+    "ko": "오리엔탈 숏헤어",
+    "en": "Oriental Shorthair",
+    "kind": "cat",
+    "min": 12,
+    "max": 15,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/oriental-shorthair",
+    "quote": "averaging a 12–15-year lifespan"
+   },
+   "genrank": [
+    {
+     "id": "5acca0b7-42dd-4c39-aa84-69c9093e5ce1",
+     "slug": "오리엔탈-숏헤어",
+     "name": "오리엔탈 숏헤어"
+    }
+   ],
+   "recs": 22,
+   "recsWithLife": 0,
+   "questions": {
+    "cats-best-general": 21,
+    "cat-breeds-affectionate-ko": 1
    },
    "quotes": []
   },
@@ -5317,13 +5810,48 @@
      "name": "엑조틱 숏헤어"
     }
    ],
-   "recs": 19,
+   "recs": 21,
    "recsWithLife": 0,
    "questions": {
     "cat-breeds-affectionate-ko": 3,
-    "cats-best-general-2": 16
+    "cats-best-general-2": 18
    },
    "quotes": []
+  },
+  {
+   "ko": "봄베이",
+   "en": "Bombay",
+   "kind": "cat",
+   "life": {
+    "ko": "봄베이",
+    "en": "Bombay",
+    "kind": "cat",
+    "min": 9,
+    "max": 15,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/bombay",
+    "quote": "a typical lifespan of 9–15 years"
+   },
+   "genrank": [
+    {
+     "id": "50207c7c-c172-439d-b3c9-823710a42708",
+     "slug": "봄베이",
+     "name": "봄베이"
+    }
+   ],
+   "recs": 20,
+   "recsWithLife": 0,
+   "questions": {
+    "cats-best-general": 5,
+    "cat-breeds-affectionate-ko": 15
+   },
+   "quotes": [],
+   "rec": {
+    "text": "봄베이: 검은 표범처럼 생긴 외모에 사람을 매우 좋아하는 성격입니다.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-12-06",
+    "q": "cat-breeds-affectionate-ko"
+   }
   },
   {
    "ko": "퀘이커앵무",
@@ -5347,10 +5875,10 @@
      "name": "퀘이커앵무"
     }
    ],
-   "recs": 17,
-   "recsWithLife": 4,
+   "recs": 20,
+   "recsWithLife": 5,
    "questions": {
-    "pets-best-general-2": 17
+    "pets-best-general-2": 20
    },
    "quotes": [
     {
@@ -5376,8 +5904,42 @@
      "model": "serpapi/google-ai-overview",
      "week": "2026-12-20",
      "q": "pets-best-general-2"
+    },
+    {
+     "text": "반려조로 많이 추천되는 앵무새는 그린칙 코뉴어, 왕관앵무, 사랑앵무(잉꼬), 퀘이커앵무, 세네갈앵무 등 이며, 소음·수명·교감 스타일에 따라 체감 난도가 크게 달라집니다.",
+     "model": "serpapi/google-ai-overview",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
     }
    ]
+  },
+  {
+   "ko": "몰리",
+   "en": "Molly",
+   "kind": "fish",
+   "life": {
+    "ko": "몰리",
+    "en": "Molly",
+    "kind": "fish",
+    "min": 2,
+    "max": 5,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/fish/molly-fish-care-sheet",
+    "quote": "they can live an average of 2 to 5 years"
+   },
+   "genrank": [
+    {
+     "id": "149053dc-f001-47c7-9daa-fee1c171a6af",
+     "slug": "몰리-fish",
+     "name": "몰리 (물고기)"
+    }
+   ],
+   "recs": 17,
+   "recsWithLife": 0,
+   "questions": {
+    "pets-best-general": 17
+   },
+   "quotes": []
   },
   {
    "ko": "싱가푸라",
@@ -5409,34 +5971,6 @@
    "quotes": []
   },
   {
-   "ko": "몰리",
-   "en": "Molly",
-   "kind": "fish",
-   "life": {
-    "ko": "몰리",
-    "en": "Molly",
-    "kind": "fish",
-    "min": 2,
-    "max": 5,
-    "source": "PetMD",
-    "url": "https://www.petmd.com/fish/molly-fish-care-sheet",
-    "quote": "they can live an average of 2 to 5 years"
-   },
-   "genrank": [
-    {
-     "id": "149053dc-f001-47c7-9daa-fee1c171a6af",
-     "slug": "몰리-fish",
-     "name": "몰리 (물고기)"
-    }
-   ],
-   "recs": 16,
-   "recsWithLife": 0,
-   "questions": {
-    "pets-best-general": 16
-   },
-   "quotes": []
-  },
-  {
    "ko": "뉴펀들랜드",
    "en": "Newfoundland",
    "kind": "dog",
@@ -5457,10 +5991,10 @@
      "name": "뉴펀들랜드"
     }
    ],
-   "recs": 14,
-   "recsWithLife": 1,
+   "recs": 15,
+   "recsWithLife": 2,
    "questions": {
-    "dogs-best-general-2": 14
+    "dogs-best-general-2": 15
    },
    "quotes": [
     {
@@ -5468,66 +6002,14 @@
      "model": "anthropic/claude-haiku-5.5",
      "week": "2026-12-20",
      "q": "dogs-best-general-2"
+    },
+    {
+     "text": "- 그레이트 데인, 뉴펀들랜드, 세인트 버나드: 체구가 커서 사료비, 병원비, 공간이 많이 필요하고 수명이 상대적으로 짧습니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-27",
+     "q": "dogs-best-general-2"
     }
    ]
-  },
-  {
-   "ko": "셀커크렉스",
-   "en": "Selkirk Rex",
-   "kind": "cat",
-   "life": {
-    "ko": "셀커크렉스",
-    "en": "Selkirk Rex",
-    "kind": "cat",
-    "min": 14,
-    "max": 20,
-    "source": "PetMD",
-    "url": "https://www.petmd.com/cat/breeds/selkirk-rex",
-    "quote": "Selkirk Rex cats can have a long lifespan of 14–20 years"
-   },
-   "genrank": [
-    {
-     "id": "0aea1c7f-6224-43d5-87c5-12b47500d78a",
-     "slug": "셀커크렉스",
-     "name": "셀커크렉스"
-    }
-   ],
-   "recs": 14,
-   "recsWithLife": 0,
-   "questions": {
-    "cats-best-general": 10,
-    "cats-best-general-2": 4
-   },
-   "quotes": []
-  },
-  {
-   "ko": "발리네즈",
-   "en": "Balinese",
-   "kind": "cat",
-   "life": {
-    "ko": "발리네즈",
-    "en": "Balinese",
-    "kind": "cat",
-    "min": 18,
-    "max": 22,
-    "source": "PetMD",
-    "url": "https://www.petmd.com/cat/breeds/balinese",
-    "quote": "with an average lifespan of 18–22 years"
-   },
-   "genrank": [
-    {
-     "id": "a9a4562d-e992-4b17-9ab5-9fc71ca6feae",
-     "slug": "발리네즈",
-     "name": "발리네즈"
-    }
-   ],
-   "recs": 13,
-   "recsWithLife": 0,
-   "questions": {
-    "cats-best-general": 11,
-    "cat-breeds-families-ko": 2
-   },
-   "quotes": []
   },
   {
    "ko": "회색앵무",
@@ -5561,10 +6043,10 @@
      "name": "회색앵무(African grey)"
     }
    ],
-   "recs": 13,
-   "recsWithLife": 7,
+   "recs": 15,
+   "recsWithLife": 9,
    "questions": {
-    "pets-best-general-2": 13
+    "pets-best-general-2": 15
    },
    "quotes": [
     {
@@ -5608,67 +6090,20 @@
      "model": "anthropic/claude-haiku-5.5",
      "week": "2026-12-13",
      "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 아마존앵무, 유황앵무(코카투), 마코앵무: 수명이 길고(수십 년), 소리가 크며, 관리와 교감 시간이 많이 필요합니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "앵무새는 종류에 따라 수명이 다양하며, 사랑앵무는 약 7 \\~ 12년, 왕관앵무는 약 10 \\~ 20년, 회색앵무는 약 40 \\~ 50년까지 이어질 수 있습니다.[4] [7]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
     }
    ]
-  },
-  {
-   "ko": "골든두들",
-   "en": "Goldendoodle",
-   "kind": "dog",
-   "life": {
-    "ko": "골든두들",
-    "en": "Goldendoodle",
-    "kind": "dog",
-    "min": 10,
-    "max": 15,
-    "source": "PetMD",
-    "url": "https://www.petmd.com/dog/breeds/goldendoodle",
-    "quote": "the average Goldendoodle lifespan is 10–15 years"
-   },
-   "genrank": [
-    {
-     "id": "c2074cdd-c912-4f75-a46b-e7ab5c579031",
-     "slug": "골든두들",
-     "name": "골든두들"
-    }
-   ],
-   "recs": 12,
-   "recsWithLife": 0,
-   "questions": {
-    "dog-breeds-families-ko": 1,
-    "dogs-best-general": 1,
-    "dogs-best-general-2": 10
-   },
-   "quotes": []
-  },
-  {
-   "ko": "코커 스패니얼(아메리칸)",
-   "en": "Cocker Spaniel (American)",
-   "kind": "dog",
-   "life": {
-    "ko": "코커 스패니얼(아메리칸)",
-    "en": "Cocker Spaniel (American)",
-    "kind": "dog",
-    "min": 10,
-    "max": 14,
-    "source": "AKC (American Kennel Club)",
-    "url": "https://www.akc.org/dog-breeds/cocker-spaniel/",
-    "quote": "Life Expectancy: 10-14 years"
-   },
-   "genrank": [
-    {
-     "id": "45d84c7f-1570-4add-8d3e-4f6c9ce632f2",
-     "slug": "코커-스패니얼",
-     "name": "코커 스패니얼"
-    }
-   ],
-   "recs": 12,
-   "recsWithLife": 0,
-   "questions": {
-    "dog-breeds-families-ko": 5,
-    "dogs-best-general-2": 7
-   },
-   "quotes": []
   },
   {
    "ko": "그레이트 데인",
@@ -5691,10 +6126,10 @@
      "name": "그레이트 데인 (개 품종)"
     }
    ],
-   "recs": 12,
-   "recsWithLife": 1,
+   "recs": 14,
+   "recsWithLife": 2,
    "questions": {
-    "dogs-best-general-2": 12
+    "dogs-best-general-2": 14
    },
    "quotes": [
     {
@@ -5702,8 +6137,72 @@
      "model": "anthropic/claude-haiku-5.5",
      "week": "2026-12-20",
      "q": "dogs-best-general-2"
+    },
+    {
+     "text": "- 그레이트 데인, 뉴펀들랜드, 세인트 버나드: 체구가 커서 사료비, 병원비, 공간이 많이 필요하고 수명이 상대적으로 짧습니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-27",
+     "q": "dogs-best-general-2"
     }
    ]
+  },
+  {
+   "ko": "발리네즈",
+   "en": "Balinese",
+   "kind": "cat",
+   "life": {
+    "ko": "발리네즈",
+    "en": "Balinese",
+    "kind": "cat",
+    "min": 18,
+    "max": 22,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/balinese",
+    "quote": "with an average lifespan of 18–22 years"
+   },
+   "genrank": [
+    {
+     "id": "a9a4562d-e992-4b17-9ab5-9fc71ca6feae",
+     "slug": "발리네즈",
+     "name": "발리네즈"
+    }
+   ],
+   "recs": 14,
+   "recsWithLife": 0,
+   "questions": {
+    "cats-best-general": 12,
+    "cat-breeds-families-ko": 2
+   },
+   "quotes": []
+  },
+  {
+   "ko": "셀커크렉스",
+   "en": "Selkirk Rex",
+   "kind": "cat",
+   "life": {
+    "ko": "셀커크렉스",
+    "en": "Selkirk Rex",
+    "kind": "cat",
+    "min": 14,
+    "max": 20,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/selkirk-rex",
+    "quote": "Selkirk Rex cats can have a long lifespan of 14–20 years"
+   },
+   "genrank": [
+    {
+     "id": "0aea1c7f-6224-43d5-87c5-12b47500d78a",
+     "slug": "셀커크렉스",
+     "name": "셀커크렉스"
+    }
+   ],
+   "recs": 14,
+   "recsWithLife": 0,
+   "questions": {
+    "cats-best-general": 10,
+    "cats-best-general-2": 4
+   },
+   "quotes": []
   },
   {
    "ko": "그레이하운드",
@@ -5726,12 +6225,48 @@
      "name": "그레이하운드"
     }
    ],
-   "recs": 11,
+   "recs": 13,
    "recsWithLife": 0,
    "questions": {
     "dog-breeds-apartment-living-ko": 6,
     "dogs-best-general": 2,
-    "dogs-best-general-2": 3
+    "dogs-best-general-2": 5
+   },
+   "quotes": [],
+   "rec": {
+    "text": "그레이하운드: 실내에서 조용히 쉬는 것을 좋아해 의외로 아파트에 잘 맞습니다.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-11-29",
+    "q": "dog-breeds-apartment-living-ko"
+   }
+  },
+  {
+   "ko": "골든두들",
+   "en": "Goldendoodle",
+   "kind": "dog",
+   "life": {
+    "ko": "골든두들",
+    "en": "Goldendoodle",
+    "kind": "dog",
+    "min": 10,
+    "max": 15,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/dog/breeds/goldendoodle",
+    "quote": "the average Goldendoodle lifespan is 10–15 years"
+   },
+   "genrank": [
+    {
+     "id": "c2074cdd-c912-4f75-a46b-e7ab5c579031",
+     "slug": "골든두들",
+     "name": "골든두들"
+    }
+   ],
+   "recs": 13,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-families-ko": 1,
+    "dogs-best-general": 1,
+    "dogs-best-general-2": 11
    },
    "quotes": []
   },
@@ -5757,10 +6292,10 @@
      "name": "아마존앵무"
     }
    ],
-   "recs": 11,
-   "recsWithLife": 7,
+   "recs": 13,
+   "recsWithLife": 9,
    "questions": {
-    "pets-best-general-2": 11
+    "pets-best-general-2": 13
    },
    "quotes": [
     {
@@ -5804,8 +6339,106 @@
      "model": "anthropic/claude-haiku-5.5",
      "week": "2026-12-20",
      "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 아마존앵무, 유황앵무(코카투), 마코앵무: 수명이 길고(수십 년), 소리가 크며, 관리와 교감 시간이 많이 필요합니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "아마존앵무나 대형 앵무새는 지능이 높고 소리가 크며 긴 수명을 가지므로, 충분한 시간과 공간을 제공할 수 있는지 장기적인 계획이 필요합니다.[2] [5]",
+     "model": "serpapi/naver-ai-overview",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
     }
    ]
+  },
+  {
+   "ko": "코커 스패니얼(아메리칸)",
+   "en": "Cocker Spaniel (American)",
+   "kind": "dog",
+   "life": {
+    "ko": "코커 스패니얼(아메리칸)",
+    "en": "Cocker Spaniel (American)",
+    "kind": "dog",
+    "min": 10,
+    "max": 14,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/cocker-spaniel/",
+    "quote": "Life Expectancy: 10-14 years"
+   },
+   "genrank": [
+    {
+     "id": "45d84c7f-1570-4add-8d3e-4f6c9ce632f2",
+     "slug": "코커-스패니얼",
+     "name": "코커 스패니얼"
+    }
+   ],
+   "recs": 12,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-families-ko": 5,
+    "dogs-best-general-2": 7
+   },
+   "quotes": []
+  },
+  {
+   "ko": "포르투갈 워터 독",
+   "en": "Portuguese Water Dog",
+   "kind": "dog",
+   "life": {
+    "ko": "포르투갈 워터 독",
+    "en": "Portuguese Water Dog",
+    "kind": "dog",
+    "min": 11,
+    "max": 13,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/portuguese-water-dog/",
+    "quote": "Life Expectancy: 11-13 years"
+   },
+   "genrank": [
+    {
+     "id": "dfde7085-9e43-43ba-bdd9-a66e5534d8f1",
+     "slug": "포르투갈-워터-독",
+     "name": "포르투갈 워터 독"
+    }
+   ],
+   "recs": 10,
+   "recsWithLife": 0,
+   "questions": {
+    "dogs-best-general": 10
+   },
+   "quotes": []
+  },
+  {
+   "ko": "노르웨이 숲고양이",
+   "en": "Norwegian Forest Cat",
+   "kind": "cat",
+   "life": {
+    "ko": "노르웨이 숲고양이",
+    "en": "Norwegian Forest Cat",
+    "kind": "cat",
+    "min": 14,
+    "max": 16,
+    "source": "Royal Canin",
+    "url": "https://www.royalcanin.com/us/cats/breeds/norwegian-forest-cat",
+    "quote": "an average age of 14 to 16 years"
+   },
+   "genrank": [
+    {
+     "id": "e9dedb66-170c-41b3-a803-aa26b826a8c9",
+     "slug": "노르웨이-숲고양이",
+     "name": "노르웨이 숲고양이"
+    }
+   ],
+   "recs": 10,
+   "recsWithLife": 0,
+   "questions": {
+    "cat-breeds-families-ko": 2,
+    "cats-best-general-2": 8
+   },
+   "quotes": []
   },
   {
    "ko": "금붕어",
@@ -5842,64 +6475,83 @@
      "week": "2026-10-25",
      "q": "small-pets-beginners-ko"
     }
-   ]
+   ],
+   "rec": {
+    "text": "금붕어 선택: 처음에는 일반 금붕어처럼 비교적 튼튼하고 활동성이 좋은 품종을 고려하고, 특수한 체형의 품종은 수질과 먹이, 부상 관리에 더 많은 주의가 필요합니다.",
+    "model": "serpapi/naver-ai-mode",
+    "week": "2026-10-25",
+    "q": "pets-best-general"
+   }
   },
   {
-   "ko": "포르투갈 워터 독",
-   "en": "Portuguese Water Dog",
+   "ko": "휘핏",
+   "en": "Whippet",
    "kind": "dog",
    "life": {
-    "ko": "포르투갈 워터 독",
-    "en": "Portuguese Water Dog",
+    "ko": "휘핏",
+    "en": "Whippet",
     "kind": "dog",
-    "min": 11,
-    "max": 13,
+    "min": 12,
+    "max": 15,
     "source": "AKC (American Kennel Club)",
-    "url": "https://www.akc.org/dog-breeds/portuguese-water-dog/",
-    "quote": "Life Expectancy: 11-13 years"
+    "url": "https://www.akc.org/dog-breeds/whippet/",
+    "quote": "Life Expectancy: 12-15 years"
    },
    "genrank": [
     {
-     "id": "dfde7085-9e43-43ba-bdd9-a66e5534d8f1",
-     "slug": "포르투갈-워터-독",
-     "name": "포르투갈 워터 독"
+     "id": "8b796488-eee5-4141-962f-f5aab5f2b1d4",
+     "slug": "휘핏",
+     "name": "휘핏"
     }
    ],
    "recs": 9,
    "recsWithLife": 0,
    "questions": {
-    "dogs-best-general": 9
+    "dogs-best-general": 1,
+    "dogs-best-general-2": 8
    },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "휘핏 (Whippet): 중형견 크기로 평소 집 안에서는 소파에 누워 자는 것을 좋아할 만큼 조용하고 게으른 편입니다.",
+    "model": "serpapi/google-ai-overview",
+    "week": "2026-11-29",
+    "q": "dogs-best-general-2"
+   }
   },
   {
-   "ko": "노르웨이 숲고양이",
-   "en": "Norwegian Forest Cat",
+   "ko": "통키니즈",
+   "en": "Tonkinese",
    "kind": "cat",
    "life": {
-    "ko": "노르웨이 숲고양이",
-    "en": "Norwegian Forest Cat",
+    "ko": "통키니즈",
+    "en": "Tonkinese",
     "kind": "cat",
-    "min": 14,
-    "max": 16,
-    "source": "Royal Canin",
-    "url": "https://www.royalcanin.com/us/cats/breeds/norwegian-forest-cat",
-    "quote": "an average age of 14 to 16 years"
+    "min": 15,
+    "max": 20,
+    "source": "PetMD",
+    "url": "https://www.petmd.com/cat/breeds/tonkinese",
+    "quote": "Tonkinese cats have an average lifespan of 15–20 years."
    },
    "genrank": [
     {
-     "id": "e9dedb66-170c-41b3-a803-aa26b826a8c9",
-     "slug": "노르웨이-숲고양이",
-     "name": "노르웨이 숲고양이"
+     "id": "ecd6d80e-996c-42dc-b01e-f3cb617b7672",
+     "slug": "통키니즈",
+     "name": "통키니즈"
     }
    ],
    "recs": 9,
    "recsWithLife": 0,
    "questions": {
-    "cat-breeds-families-ko": 2,
-    "cats-best-general-2": 7
+    "cats-best-general": 1,
+    "cat-breeds-affectionate-ko": 8
    },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "통키니즈: 일명 '원숭냥'이라는 별명이 있을 정도로 에너지가 넘치고 사람을 좋아하며,",
+    "model": "google/gemini-3.5-flash-lite",
+    "week": "2026-12-27",
+    "q": "cat-breeds-affectionate-ko"
+   }
   },
   {
    "ko": "하바니즈",
@@ -5933,7 +6585,13 @@
     "dog-breeds-apartment-living-ko": 3,
     "dogs-best-general": 5
    },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "하바니즈: 쿠바 말티즈로도 불리며 털빠짐이 적고 사람을 좋아하는 성격입니다.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-12-13",
+    "q": "dogs-best-general"
+   }
   },
   {
    "ko": "버니즈 마운틴 도그",
@@ -5965,33 +6623,146 @@
    "quotes": []
   },
   {
-   "ko": "통키니즈",
-   "en": "Tonkinese",
-   "kind": "cat",
+   "ko": "아이리시 워터 스패니얼",
+   "en": "Irish Water Spaniel",
+   "kind": "dog",
    "life": {
-    "ko": "통키니즈",
-    "en": "Tonkinese",
-    "kind": "cat",
-    "min": 15,
-    "max": 20,
-    "source": "PetMD",
-    "url": "https://www.petmd.com/cat/breeds/tonkinese",
-    "quote": "Tonkinese cats have an average lifespan of 15–20 years."
+    "ko": "아이리시 워터 스패니얼",
+    "en": "Irish Water Spaniel",
+    "kind": "dog",
+    "min": 12,
+    "max": 13,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/irish-water-spaniel/",
+    "quote": "Life Expectancy: 12-13 years"
    },
    "genrank": [
     {
-     "id": "ecd6d80e-996c-42dc-b01e-f3cb617b7672",
-     "slug": "통키니즈",
-     "name": "통키니즈"
+     "id": "f4d3eddd-7c10-4a8c-b3f9-3f3a3311f347",
+     "slug": "아이리시-워터-스패니얼",
+     "name": "아이리시 워터 스패니얼"
     }
    ],
    "recs": 8,
    "recsWithLife": 0,
    "questions": {
-    "cats-best-general": 1,
-    "cat-breeds-affectionate-ko": 7
+    "dogs-best-general": 8
    },
    "quotes": []
+  },
+  {
+   "ko": "세인트 버나드",
+   "en": "St. Bernard",
+   "kind": "dog",
+   "life": {
+    "ko": "세인트 버나드",
+    "en": "St. Bernard",
+    "kind": "dog",
+    "min": 8,
+    "max": 10,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/st-bernard/",
+    "quote": "Life Expectancy: 8-10 years"
+   },
+   "genrank": [
+    {
+     "id": "8931b3d5-496f-4aa1-94b6-f5ad168c86ae",
+     "slug": "세인트-버나드",
+     "name": "세인트 버나드"
+    }
+   ],
+   "recs": 8,
+   "recsWithLife": 1,
+   "questions": {
+    "dogs-best-general-2": 8
+   },
+   "quotes": [
+    {
+     "text": "- 그레이트 데인, 뉴펀들랜드, 세인트 버나드: 체구가 커서 사료비, 병원비, 공간이 많이 필요하고 수명이 상대적으로 짧습니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-27",
+     "q": "dogs-best-general-2"
+    }
+   ]
+  },
+  {
+   "ko": "코카투",
+   "en": "Cockatoo",
+   "kind": "bird",
+   "life": {
+    "ko": "코카투",
+    "en": "Cockatoo",
+    "kind": "bird",
+    "min": 25,
+    "max": 45,
+    "source": "VCA Animal Hospitals",
+    "url": "https://vcahospitals.com/know-your-pet/cockatoos---general-information",
+    "quote": "Life span: 25 to 45 years",
+    "aliases": [
+     "유황앵무"
+    ],
+    "note": "PetMD는 40~70년"
+   },
+   "genrank": [
+    {
+     "id": "a4c3008f-9a8d-4521-b686-b8c9101e2add",
+     "slug": "코카투",
+     "name": "코카투"
+    },
+    {
+     "id": "42adaab4-e958-4f93-816a-f0276416062b",
+     "slug": "유황앵무-코카투",
+     "name": "유황앵무(코카투)"
+    },
+    {
+     "id": "f123aaf9-637f-476a-95e3-e52a69de50be",
+     "slug": "코카투-cockatoo",
+     "name": "코카투(cockatoo)"
+    }
+   ],
+   "recs": 8,
+   "recsWithLife": 6,
+   "questions": {
+    "pets-best-general-2": 8
+   },
+   "quotes": [
+    {
+     "text": "수명이 40년 이상으로 길고, 털 뽑기 같은 행동 문제가 생기기도 합니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-10-25",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 마코앵무, 유황앵무(코카투) 등은 수명이 50년 이상이고 소리가 매우 큽니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-22",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명이 길고 관리 부담이 크다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-11-29",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 수명이 50년 이상일 수 있고 소음과 관리 부담이 크며, 가격도 높습니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-06",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "수명이 길어 50년 이상 살기도 함 장기간 돌볼 수 있고 공간이 넉넉한 사람",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-20",
+     "q": "pets-best-general-2"
+    },
+    {
+     "text": "- 아마존앵무, 유황앵무(코카투), 마코앵무: 수명이 길고(수십 년), 소리가 크며, 관리와 교감 시간이 많이 필요합니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
+    }
+   ]
   },
   {
    "ko": "버크앵무",
@@ -6049,7 +6820,13 @@
     "dog-breeds-apartment-living-ko": 6,
     "dogs-best-general-2": 1
    },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "보스턴 테리어: 체구가 작고 조용하며 사람과의 교감을 좋아합니다.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-12-06",
+    "q": "dog-breeds-apartment-living-ko"
+   }
   },
   {
    "ko": "이탈리안 그레이하운드",
@@ -6076,62 +6853,6 @@
    "recsWithLife": 0,
    "questions": {
     "dog-breeds-apartment-living-ko": 7
-   },
-   "quotes": []
-  },
-  {
-   "ko": "아이리시 워터 스패니얼",
-   "en": "Irish Water Spaniel",
-   "kind": "dog",
-   "life": {
-    "ko": "아이리시 워터 스패니얼",
-    "en": "Irish Water Spaniel",
-    "kind": "dog",
-    "min": 12,
-    "max": 13,
-    "source": "AKC (American Kennel Club)",
-    "url": "https://www.akc.org/dog-breeds/irish-water-spaniel/",
-    "quote": "Life Expectancy: 12-13 years"
-   },
-   "genrank": [
-    {
-     "id": "f4d3eddd-7c10-4a8c-b3f9-3f3a3311f347",
-     "slug": "아이리시-워터-스패니얼",
-     "name": "아이리시 워터 스패니얼"
-    }
-   ],
-   "recs": 7,
-   "recsWithLife": 0,
-   "questions": {
-    "dogs-best-general": 7
-   },
-   "quotes": []
-  },
-  {
-   "ko": "세인트 버나드",
-   "en": "St. Bernard",
-   "kind": "dog",
-   "life": {
-    "ko": "세인트 버나드",
-    "en": "St. Bernard",
-    "kind": "dog",
-    "min": 8,
-    "max": 10,
-    "source": "AKC (American Kennel Club)",
-    "url": "https://www.akc.org/dog-breeds/st-bernard/",
-    "quote": "Life Expectancy: 8-10 years"
-   },
-   "genrank": [
-    {
-     "id": "8931b3d5-496f-4aa1-94b6-f5ad168c86ae",
-     "slug": "세인트-버나드",
-     "name": "세인트 버나드"
-    }
-   ],
-   "recs": 7,
-   "recsWithLife": 0,
-   "questions": {
-    "dogs-best-general-2": 7
    },
    "quotes": []
   },
@@ -6164,103 +6885,30 @@
    "quotes": []
   },
   {
-   "ko": "코카투",
-   "en": "Cockatoo",
-   "kind": "bird",
+   "ko": "화이트 클라우드 마운틴 미노우",
+   "en": "White Cloud Mountain Minnow",
+   "kind": "fish",
    "life": {
-    "ko": "코카투",
-    "en": "Cockatoo",
-    "kind": "bird",
-    "min": 25,
-    "max": 45,
-    "source": "VCA Animal Hospitals",
-    "url": "https://vcahospitals.com/know-your-pet/cockatoos---general-information",
-    "quote": "Life span: 25 to 45 years",
-    "aliases": [
-     "유황앵무"
-    ],
-    "note": "PetMD는 40~70년"
+    "ko": "화이트 클라우드 마운틴 미노우",
+    "en": "White Cloud Mountain Minnow",
+    "kind": "fish",
+    "min": 3,
+    "max": 5,
+    "source": "WebMD",
+    "url": "https://www.webmd.com/pets/what-to-know-about-white-cloud-minnows",
+    "quote": "the expected white cloud minnow lifespan is 3 to 5 years"
    },
    "genrank": [
     {
-     "id": "a4c3008f-9a8d-4521-b686-b8c9101e2add",
-     "slug": "코카투",
-     "name": "코카투"
-    },
-    {
-     "id": "42adaab4-e958-4f93-816a-f0276416062b",
-     "slug": "유황앵무-코카투",
-     "name": "유황앵무(코카투)"
-    },
-    {
-     "id": "f123aaf9-637f-476a-95e3-e52a69de50be",
-     "slug": "코카투-cockatoo",
-     "name": "코카투(cockatoo)"
+     "id": "1dc80145-8d9e-4e47-989f-f7e75784df7d",
+     "slug": "화이트클라우드마운틴미노우",
+     "name": "화이트클라우드마운틴미노우"
     }
    ],
-   "recs": 7,
-   "recsWithLife": 5,
-   "questions": {
-    "pets-best-general-2": 7
-   },
-   "quotes": [
-    {
-     "text": "수명이 40년 이상으로 길고, 털 뽑기 같은 행동 문제가 생기기도 합니다.",
-     "model": "anthropic/claude-haiku-5.5",
-     "week": "2026-10-25",
-     "q": "pets-best-general-2"
-    },
-    {
-     "text": "- 마코앵무, 유황앵무(코카투) 등은 수명이 50년 이상이고 소리가 매우 큽니다.",
-     "model": "anthropic/claude-haiku-5.5",
-     "week": "2026-11-22",
-     "q": "pets-best-general-2"
-    },
-    {
-     "text": "수명이 길고 관리 부담이 크다.",
-     "model": "anthropic/claude-haiku-5.5",
-     "week": "2026-11-29",
-     "q": "pets-best-general-2"
-    },
-    {
-     "text": "- 수명이 50년 이상일 수 있고 소음과 관리 부담이 크며, 가격도 높습니다.",
-     "model": "anthropic/claude-haiku-5.5",
-     "week": "2026-12-06",
-     "q": "pets-best-general-2"
-    },
-    {
-     "text": "수명이 길어 50년 이상 살기도 함 장기간 돌볼 수 있고 공간이 넉넉한 사람",
-     "model": "anthropic/claude-haiku-5.5",
-     "week": "2026-12-20",
-     "q": "pets-best-general-2"
-    }
-   ]
-  },
-  {
-   "ko": "휘핏",
-   "en": "Whippet",
-   "kind": "dog",
-   "life": {
-    "ko": "휘핏",
-    "en": "Whippet",
-    "kind": "dog",
-    "min": 12,
-    "max": 15,
-    "source": "AKC (American Kennel Club)",
-    "url": "https://www.akc.org/dog-breeds/whippet/",
-    "quote": "Life Expectancy: 12-15 years"
-   },
-   "genrank": [
-    {
-     "id": "8b796488-eee5-4141-962f-f5aab5f2b1d4",
-     "slug": "휘핏",
-     "name": "휘핏"
-    }
-   ],
-   "recs": 6,
+   "recs": 5,
    "recsWithLife": 0,
    "questions": {
-    "dogs-best-general-2": 6
+    "pets-best-general": 5
    },
    "quotes": []
   },
@@ -6294,6 +6942,35 @@
    "quotes": []
   },
   {
+   "ko": "잉글리시 코커 스패니얼",
+   "en": "English Cocker Spaniel",
+   "kind": "dog",
+   "life": {
+    "ko": "잉글리시 코커 스패니얼",
+    "en": "English Cocker Spaniel",
+    "kind": "dog",
+    "min": 12,
+    "max": 14,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/english-cocker-spaniel/",
+    "quote": "Life Expectancy: 12-14 years"
+   },
+   "genrank": [
+    {
+     "id": "d67645de-edd9-4373-b9ef-90af29302a1f",
+     "slug": "잉글리시-코커-스패니얼",
+     "name": "잉글리시 코커 스패니얼"
+    }
+   ],
+   "recs": 4,
+   "recsWithLife": 0,
+   "questions": {
+    "dog-breeds-apartment-living-ko": 2,
+    "dogs-best-general-2": 2
+   },
+   "quotes": []
+  },
+  {
    "ko": "콜리",
    "en": "Collie",
    "kind": "dog",
@@ -6320,7 +6997,13 @@
     "dog-breeds-families-ko": 1,
     "dogs-best-general-2": 3
    },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "콜리: 사람과 함께 있는 걸 좋아하고 잘 배우는 편이에요.",
+    "model": "openai/gpt-6-luna",
+    "week": "2026-10-25",
+    "q": "dogs-best-general-2"
+   }
   },
   {
    "ko": "복서",
@@ -6350,7 +7033,13 @@
     "dogs-best-general": 1,
     "dogs-best-general-2": 1
    },
-   "quotes": []
+   "quotes": [],
+   "rec": {
+    "text": "복서: 장난기가 많고 활발해서 아이들과 잘 어울리지만, 어린 유아가 있다면 주의가 필요합니다.",
+    "model": "anthropic/claude-haiku-5.5",
+    "week": "2026-12-20",
+    "q": "dog-breeds-families-ko"
+   }
   },
   {
    "ko": "터키시앙고라",
@@ -6382,61 +7071,39 @@
    "quotes": []
   },
   {
-   "ko": "화이트 클라우드 마운틴 미노우",
-   "en": "White Cloud Mountain Minnow",
-   "kind": "fish",
+   "ko": "세네갈앵무",
+   "en": "Senegal Parrot",
+   "kind": "bird",
    "life": {
-    "ko": "화이트 클라우드 마운틴 미노우",
-    "en": "White Cloud Mountain Minnow",
-    "kind": "fish",
-    "min": 3,
-    "max": 5,
-    "source": "WebMD",
-    "url": "https://www.webmd.com/pets/what-to-know-about-white-cloud-minnows",
-    "quote": "the expected white cloud minnow lifespan is 3 to 5 years"
+    "ko": "세네갈앵무",
+    "en": "Senegal Parrot",
+    "kind": "bird",
+    "min": 25,
+    "max": 30,
+    "source": "VCA Animal Hospitals",
+    "url": "https://vcahospitals.com/know-your-pet/senegal-parrots---general",
+    "quote": "Average lifespan is 25–30 years"
    },
    "genrank": [
     {
-     "id": "1dc80145-8d9e-4e47-989f-f7e75784df7d",
-     "slug": "화이트클라우드마운틴미노우",
-     "name": "화이트클라우드마운틴미노우"
+     "id": "7a35f442-e59e-40a0-8bf7-206bdad535ac",
+     "slug": "세네갈앵무",
+     "name": "세네갈앵무"
     }
    ],
    "recs": 4,
-   "recsWithLife": 0,
+   "recsWithLife": 1,
    "questions": {
-    "pets-best-general": 4
+    "pets-best-general-2": 4
    },
-   "quotes": []
-  },
-  {
-   "ko": "잉글리시 코커 스패니얼",
-   "en": "English Cocker Spaniel",
-   "kind": "dog",
-   "life": {
-    "ko": "잉글리시 코커 스패니얼",
-    "en": "English Cocker Spaniel",
-    "kind": "dog",
-    "min": 12,
-    "max": 14,
-    "source": "AKC (American Kennel Club)",
-    "url": "https://www.akc.org/dog-breeds/english-cocker-spaniel/",
-    "quote": "Life Expectancy: 12-14 years"
-   },
-   "genrank": [
+   "quotes": [
     {
-     "id": "d67645de-edd9-4373-b9ef-90af29302a1f",
-     "slug": "잉글리시-코커-스패니얼",
-     "name": "잉글리시 코커 스패니얼"
+     "text": "반려조로 많이 추천되는 앵무새는 그린칙 코뉴어, 왕관앵무, 사랑앵무(잉꼬), 퀘이커앵무, 세네갈앵무 등 이며, 소음·수명·교감 스타일에 따라 체감 난도가 크게 달라집니다.",
+     "model": "serpapi/google-ai-overview",
+     "week": "2026-12-27",
+     "q": "pets-best-general-2"
     }
-   ],
-   "recs": 3,
-   "recsWithLife": 0,
-   "questions": {
-    "dog-breeds-apartment-living-ko": 2,
-    "dogs-best-general-2": 1
-   },
-   "quotes": []
+   ]
   },
   {
    "ko": "푸숑",
@@ -6467,6 +7134,41 @@
     "dogs-best-general-3": 2
    },
    "quotes": []
+  },
+  {
+   "ko": "로트와일러",
+   "en": "Rottweiler",
+   "kind": "dog",
+   "life": {
+    "ko": "로트와일러",
+    "en": "Rottweiler",
+    "kind": "dog",
+    "min": 9,
+    "max": 10,
+    "source": "AKC (American Kennel Club)",
+    "url": "https://www.akc.org/dog-breeds/rottweiler/",
+    "quote": "Life Expectancy: 9-10 years"
+   },
+   "genrank": [
+    {
+     "id": "30b68030-f42a-491d-8e6e-8a4ba4a8f95e",
+     "slug": "로트와일러",
+     "name": "로트와일러"
+    }
+   ],
+   "recs": 3,
+   "recsWithLife": 1,
+   "questions": {
+    "dogs-best-general-2": 3
+   },
+   "quotes": [
+    {
+     "text": "- 그레이트 데인, 뉴펀들랜드, 세인트 버나드: 체구가 커서 사료비, 병원비, 공간이 많이 필요하고 수명이 상대적으로 짧습니다.",
+     "model": "anthropic/claude-haiku-5.5",
+     "week": "2026-12-27",
+     "q": "dogs-best-general-2"
+    }
+   ]
   },
   {
    "ko": "마카우",
@@ -6503,34 +7205,6 @@
      "q": "pets-best-general-2"
     }
    ]
-  },
-  {
-   "ko": "세네갈앵무",
-   "en": "Senegal Parrot",
-   "kind": "bird",
-   "life": {
-    "ko": "세네갈앵무",
-    "en": "Senegal Parrot",
-    "kind": "bird",
-    "min": 25,
-    "max": 30,
-    "source": "VCA Animal Hospitals",
-    "url": "https://vcahospitals.com/know-your-pet/senegal-parrots---general",
-    "quote": "Average lifespan is 25–30 years"
-   },
-   "genrank": [
-    {
-     "id": "7a35f442-e59e-40a0-8bf7-206bdad535ac",
-     "slug": "세네갈앵무",
-     "name": "세네갈앵무"
-    }
-   ],
-   "recs": 3,
-   "recsWithLife": 0,
-   "questions": {
-    "pets-best-general-2": 3
-   },
-   "quotes": []
   },
   {
    "ko": "사자나미",
@@ -6593,34 +7267,6 @@
    "recsWithLife": 0,
    "questions": {
     "dogs-best-general": 2
-   },
-   "quotes": []
-  },
-  {
-   "ko": "로트와일러",
-   "en": "Rottweiler",
-   "kind": "dog",
-   "life": {
-    "ko": "로트와일러",
-    "en": "Rottweiler",
-    "kind": "dog",
-    "min": 9,
-    "max": 10,
-    "source": "AKC (American Kennel Club)",
-    "url": "https://www.akc.org/dog-breeds/rottweiler/",
-    "quote": "Life Expectancy: 9-10 years"
-   },
-   "genrank": [
-    {
-     "id": "30b68030-f42a-491d-8e6e-8a4ba4a8f95e",
-     "slug": "로트와일러",
-     "name": "로트와일러"
-    }
-   ],
-   "recs": 2,
-   "recsWithLife": 0,
-   "questions": {
-    "dogs-best-general-2": 2
    },
    "quotes": []
   },

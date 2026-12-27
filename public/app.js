@@ -62,8 +62,27 @@ function render() {
     const tape = document.querySelector("#evtape .tape"), sc = +document.getElementById("evtape")?.dataset.scale;
     if (tape && sc) { tape.querySelectorAll(".ev").forEach((n) => n.remove()); for (const x of list) tape.insertAdjacentHTML("beforeend", `<i class="ev" style="left:${((x.y - a) / sc) * 100}%" title="${x.y} ${esc(x.who)} ${esc(x.what)}"></i>`); }
   }
+  // AI 답 고쳐 쓰기: 빠진 한 줄을 내 나이로
+  for (const el of document.querySelectorAll(".fix ins[data-min]")) {
+    const min = +el.dataset.min, max = +el.dataset.max, me = known()[0], born = me ? +me.born : 1990;
+    el.textContent = `＋ 빠진 한 줄: ${el.dataset.ko}는 평균 ${min}~${max}년을 살아요. ${a}년에 데려오면 ${a + min}~${a + max}년까지, 그때 ${me ? "나는" : "1990년생이라면"} ${a + min - born}~${a + max - born}세예요.`;
+  }
   renderMine();
   renderSaved();
+}
+
+// 다시 왔을 때: 지난번 본 추천 목록과 이번 측정 목록을 견준다
+function renderBack() {
+  const box = document.getElementById("back");
+  if (!box) return;
+  const key = `kiugi.seen.${box.dataset.q}`, now = JSON.parse(box.dataset.list), week = box.dataset.week;
+  const last = JSON.parse(localStorage.getItem(key) || "null");
+  const link = (ko) => `<a href="/a/${ko.replace(/\s+/g, "-").replace(/[()·,/]/g, "")}/">${esc(ko)}</a>`;
+  if (last && last.week !== week) {
+    const add = now.filter((k) => !last.list.includes(k)), drop = last.list.filter((k) => !now.includes(k));
+    document.getElementById("backtext").innerHTML = `지난번 보신 ${last.week.replace(/-/g, ".")} 측정 뒤로 — ${add.length ? `새로 권한 동물: ${add.map(link).join(", ")}` : "새로 권한 동물 없음"} · ${drop.length ? `빠진 동물: ${drop.map(link).join(", ")}` : "빠진 동물 없음"}.`;
+  } else if (last) document.getElementById("backtext").textContent = "아직 새 측정 전이에요. 일요일 측정 뒤에 다시 오면, 이번에 본 목록과 견줘 달라진 동물을 보여 드려요.";
+  if (!last || last.week !== week) localStorage.setItem(key, JSON.stringify({ week, list: now }));
 }
 
 // 첫 화면 '내 숫자': 나보다 오래 살 수 있는 동물 수, 가장 많이 추천된 강아지·고양이·새를 데려오면 몇 살까지
@@ -135,8 +154,18 @@ document.addEventListener("click", async (e) => {
     save(); t.textContent = "담았어요 · 담은 동물 보기"; t.onclick = () => (location.href = "/saved/");
   } else if (t.dataset.unsave) { st.saved = st.saved.filter((s) => s.ko !== t.dataset.unsave); save(); renderSaved(); }
   else if (t.dataset.card !== undefined) makeCard(t);
+  else if (t.id === "pick3") {
+    // 떠날 무렵 내 나이가 한국인 기대수명보다 10년 이상 앞서는 동물 중, AI가 가장 많이 권한 3종
+    const box = document.getElementById("mine"), me = known()[0];
+    if (!me) { document.getElementById("minetext").insertAdjacentHTML("afterbegin", "<b>먼저 위에 태어난 해를 넣어 주세요.</b><br>"); document.querySelector('[data-person="0"]')?.focus(); return; }
+    const all = JSON.parse(box.dataset.all), life = +box.dataset.life;
+    const fit = all.filter((x) => st.adopt + x[3] - me.born <= life - 10).sort((p, q) => q[4] - p[4]).slice(0, 3);
+    for (const x of fit) if (!st.saved.some((s) => s.ko === x[0])) st.saved.push({ ko: x[0], min: x[2], max: x[3], href: `/a/${x[1]}/` });
+    save(); location.href = "/saved/";
+  }
   else if (t.dataset.share !== undefined) {
-    const data = { title: document.title, text: (t.id === "mineshare" && document.getElementById("mine").dataset.share) || document.querySelector("h1")?.textContent + " — 데려오기 전에 함께할 시간을 재 봤어요.", url: location.href };
+    const fixText = t.dataset.fix && t.closest(".fix") ? `AI가 “${t.dataset.fix}” 추천하면서 빠뜨린 한 줄 — ${t.closest(".fix").querySelector("ins").textContent.replace(/^＋ 빠진 한 줄: /, "")}` : "";
+    const data = { title: document.title, text: fixText || (t.id === "mineshare" && document.getElementById("mine").dataset.share) || document.querySelector("h1")?.textContent + " — 데려오기 전에 함께할 시간을 재 봤어요.", url: location.href };
     try { if (navigator.share) await navigator.share(data); else { await navigator.clipboard.writeText(`${data.text} ${data.url}`); t.textContent = "결과와 주소를 복사했어요"; } } catch {}
   }
 });
@@ -145,3 +174,4 @@ const ad = document.getElementById("adopt");
 if (ad) ad.value = st.adopt;
 renderPeople();
 render();
+renderBack();

@@ -88,14 +88,25 @@ const finding = `<section class="found" aria-label="데이터에서 찾은 사�
 ${bigDog ? `<p class="what small">수명이 더 짧은 <a href="${GR}/q/${bigDog.slug}">중대형견</a>(평균 ${bigDog.avgLife}년)을 물었을 때만 ${bigDog.withLife}개 답이 수명을 말했어요.${bigQuote ? ` “${esc(bigQuote.text.slice(0, 70))}” — ${MODEL(bigQuote.model)}, ${wk(bigQuote.week)}` : ""}</p>` : ""}
 <p class="small">${wk(qs[0].weeks[0])}~${wk(D.latest)} GenRank.com 측정 · <a href="/findings/">어떻게 세었나</a></p></section>`;
 
+// AI 답 고쳐 쓰기: AI가 실제로 쓴 추천 문장 끝에, 빠진 한 줄(수명·그때 내 나이)을 빨간 글씨로 덧붙인다
+const fix = (a) => a.rec ? `<figure class="fix"><blockquote>${esc(a.rec.text)}<ins data-min="${a.life.min}" data-max="${a.life.max}" data-ko="${esc(a.ko)}">＋ 빠진 한 줄: ${esc(a.ko)}는 평균 ${a.life.min}~${a.life.max}년을 살아요.</ins></blockquote>
+<figcaption>${MODEL(a.rec.model)} 답 원문 · ${wk(a.rec.week)} 측정 · <a href="${GR}/q/${a.rec.q}">질문 원문</a> · <a href="${esc(a.life.url)}" rel="noopener">수명 출처 ${esc(a.life.source)}</a></figcaption>
+<button class="btn" type="button" data-share data-fix="${esc(a.ko)}">고쳐 쓴 답 보내기</button></figure>` : "";
+const fixKinds = ["dog", "cat", "bird"].map((k) => animals.filter((a) => a.kind === k && a.rec).sort((x, y) => y.recs - x.recs)[0]).filter(Boolean);
+const fixBox = `<section class="fixes" aria-label="AI 답 고쳐 쓰기"><h2 class="h3">AI 답 고쳐 쓰기</h2><p class="small">AI가 실제로 한 추천에, 빠진 한 줄을 덧붙였어요. 태어난 해를 넣으면 그 줄이 내 나이로 바뀌어요.</p>${fixKinds.map(fix).join("")}</section>`;
+
+// 다시 올 이유: 다음 측정일(매주 일요일)과, 지난 방문 뒤 달라진 추천(기기에 저장한 지난 목록과 견줌)
+const nextSun = (() => { const d = new Date(`${D.latest}T00:00:00Z`); d.setUTCDate(d.getUTCDate() + 7); return d.toISOString().slice(0, 10); })();
+const comeBack = (q) => `<section class="back" id="back" data-q="${q.slug}" data-week="${q.weeks.at(-1)}" data-list="${esc(JSON.stringify(Object.keys(q.series.at(-1)?.counts || {})))}"><h2 class="h3">다음 측정: ${wk(nextSun)}(일)</h2><p id="backtext">GenRank.com이 일요일마다 AI 6곳에 다시 물어요. 다음에 오면, 지난번 본 뒤로 AI가 새로 권하거나 빼 버린 동물을 여기에 보여 줘요.</p><div class="actions"><a class="btn" href="/kiugi-weekly.ics" download>매주 일요일 알림 캘린더에 넣기</a></div></section>`;
+
 // 내 숫자: 태어난 해 하나로, AI가 권한 동물 전부를 내 나이로 바꿔 한 줄로 보여 준다(사람마다 결과가 다름)
 const top = (k) => animals.filter((a) => a.kind === k).sort((x, y) => y.recs - x.recs)[0];
 const mine = `<section class="mine" id="mine" aria-live="polite" data-life="${LIFE_KR}" data-top="${esc(JSON.stringify(["dog", "cat", "bird"].map(top).filter(Boolean).map((a) => [a.ko, slug(a.ko), a.life.min, a.life.max])))}" data-all="${esc(JSON.stringify(animals.map((a) => [a.ko, slug(a.ko), a.life.min, a.life.max, a.recs])))}">
 <h2 class="h3">내 숫자</h2><p id="minetext">태어난 해를 넣으면, AI가 권한 동물 ${animals.length}종을 모두 내 나이로 바꿔 한 줄로 보여 줘요.</p>
-<div class="actions"><a class="btn main" id="minecard" href="/a/${slug(top("dog").ko)}/#next">가족 약속 카드 만들기</a><button class="btn" type="button" data-share id="mineshare">내 결과 보내기</button></div></section>
+<div class="actions"><button class="btn main" type="button" id="pick3">내 나이에 맞는 후보 3종 담고 견주기</button><a class="btn" id="minecard" href="/a/${slug(top("dog").ko)}/#next">가족 약속 카드 만들기</a><button class="btn" type="button" data-share id="mineshare">내 결과 보내기</button></div></section>
 `;
 urls.push(page({ file: "/index.html", nav: "home", title: "키우기 전에 — AI가 추천한 반려동물, 함께할 시간을 재 보세요", desc: "AI가 “키우기 좋다”고 한 강아지·고양이·앵무새의 평균 수명을 내 나이로 바꿔 봅니다. 이 아이가 떠날 때 나는 몇 살일까요.",
-  body: `<h1>데려오기 전에,<br>함께할 시간을 재 보세요</h1><p class="lede">AI가 “키우기 좋다”고 한 동물이 몇 년을 사는지, 그때 나와 가족은 몇 살인지 줄자로 보여 줍니다.</p>${finding}${whoBox}${mine}${weekly(homeQ)}${chips(homeQ.slug)}${qHead(homeQ)}${listFor(homeQ)}` }));
+  body: `<h1>데려오기 전에,<br>함께할 시간을 재 보세요</h1><p class="lede">AI가 “키우기 좋다”고 한 동물이 몇 년을 사는지, 그때 나와 가족은 몇 살인지 줄자로 보여 줍니다.</p>${finding}${whoBox}${mine}${fixBox}${comeBack(homeQ)}${weekly(homeQ)}${chips(homeQ.slug)}${qHead(homeQ)}${listFor(homeQ)}` }));
 
 for (const q of qs) urls.push(page({ file: `/q/${q.slug}/index.html`, nav: "home", title: `${qShort(q.text)} — 함께할 시간 재 보기 | 키우기 전에`, desc: `“${q.text}” AI 답에 나온 동물의 평균 수명과, 그때 나의 나이.`,
   body: `<h1>${esc(q.text)}</h1><p class="lede">AI가 꼽은 동물을 데려오면 몇 년을 함께하는지 재 봅니다.</p>${whoBox}${chips(q.slug)}${qHead(q)}${q.status !== "active" ? `<p class="notice">GenRank.com이 이 질문을 더 묻지 않아요. ${wk(q.weeks.at(-1))} 측정까지의 답입니다.</p>` : ""}${listFor(q)}${weekly(q)}` }));
@@ -111,6 +122,7 @@ for (const a of animals) {
     body: `<p class="small">${KIND[a.kind] || ""} · <a href="${GR}/e/${encodeURIComponent(a.genrank[0].slug)}">GenRank.com에서 보기</a></p><h1>${esc(a.ko)}</h1>
 <p class="big" data-min="${a.life.min}" data-max="${a.life.max}">${a.life.min}~${a.life.max}<span class="u">년</span></p>${srcLine(a)}
 <blockquote>“${esc(a.life.quote)}” — ${esc(a.life.source)}</blockquote>
+${a.rec ? `<h2>AI 답 고쳐 쓰기</h2>${fix(a)}` : ""}
 <h2>그때 우리 가족은</h2>${whoBox}<div data-min="${a.life.min}" data-max="${a.life.max}"><p class="say">${ADOPT}년에 데려오면 ${ADOPT + a.life.max}년까지 함께할 수 있어요.</p><ul class="fam" id="fam"></ul></div><div id="evtape" data-scale="${sm}">${tape(a, sm)}</div><div class="scale"><span>데려온 해</span><span>${sm}년 뒤</span></div>
 <h2>함께하는 동안 우리 집에 일어날 일</h2><ol class="events" id="events" data-ko="${esc(a.ko)}" data-min="${a.life.min}" data-max="${a.life.max}"><li class="small">위에 태어난 해를 넣으면, ${esc(a.ko)}와 함께하는 동안 가족에게 일어날 일(아이 입학·수능, 내 환갑 등)이 해마다 나와요.</li></ol>
 <h2 id="next">다음에 할 일</h2><ol class="next">
@@ -142,9 +154,13 @@ ${finding}
 <h2>어떻게 세었나</h2><p class="small">GenRank.com API v2의 /questions/{slug}/results 로 받은 답변 원문(response_text)에 ‘수명’이 들어 있는지 셌어요. 답 끝에 붙은 출처 링크의 제목(예: “골든리트리버 수명 성격…” 블로그 제목)은 AI가 한 말이 아니라서 빼고 셌어요(12월 25일에 바꿈. 링크 제목까지 세면 강아지 9%, 고양이 2%). 평균 수명은 추천 1번마다 그 품종 평균 수명의 가운데 값을 더해 나눴어요. ‘몇 년을 산다’처럼 ‘수명’ 없이 말한 답은 빠졌을 수 있어요.</p>` }));
 
 urls.push(page({ file: "/saved/index.html", nav: "saved", title: "담은 동물 — 나란히 재 보기 | 키우기 전에", desc: "후보로 담은 동물의 수명을 나란히 놓고 봅니다.",
-  body: `<h1>담은 동물</h1><p class="lede">후보로 담은 동물을 나란히 놓고 함께할 시간을 견줘 봐요. 이 기기에만 저장돼요.</p>${whoBox}<ol class="list" id="savedlist"></ol><p class="empty" id="savedempty">아직 담은 동물이 없어요. <a href="/">동물 고르러 가기</a></p>` }));
+  body: `<h1>담은 동물</h1><p class="lede">후보로 담은 동물을 나란히 놓고 함께할 시간을 견줘 봐요. 이 기기에만 저장돼요.</p>${whoBox}<ol class="list" id="savedlist"></ol><p class="empty" id="savedempty">아직 담은 동물이 없어요. <a href="/">동물 고르러 가기</a></p>
+<section class="nextbox" id="savednext"><h2 class="h3">다음에 할 일</h2><ol class="next"><li><b>하나 고르기</b> — 가족 모두가 끝까지 돌볼 수 있는 나이인지 위 줄자로 견줘 보고, 고른 동물 쪽에서 <b>가족 약속 카드</b>를 만들어 보내요.</li>
+<li><b>보호소에서 먼저 찾아보기</b> — 같은 품종이 보호소에서 새 가족을 기다리고 있을 수 있어요. <a href="https://www.animal.go.kr/front/awtis/protection/protectionList.do" rel="noopener">국가동물보호정보시스템 보호 동물 조회</a></li>
+<li><b>다음 측정 뒤 다시 보기</b> — ${wk(nextSun)}(일) 새 측정에서 AI 추천이 바뀌면 첫 화면에 알려 드려요.</li></ol></section>` }));
 
 page({ file: "/404.html", title: "없는 쪽이에요 | 키우기 전에", desc: "주소를 다시 확인해 주세요.", body: `<h1>없는 쪽이에요</h1><p class="lede">주소가 바뀌었거나 아직 자료가 없는 동물이에요.</p><p><a class="btn main" href="/">처음 화면에서 동물 고르기</a></p>` });
 writeFileSync(`${out}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map((u) => `<url><loc>${esc(u)}</loc></url>`).join("")}</urlset>`);
+writeFileSync(`${out}/kiugi-weekly.ics`, ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//kiugi//ko", "BEGIN:VEVENT", `UID:kiugi-weekly@kiugi.pages.dev`, `DTSTAMP:${D.latest.replace(/-/g, "")}T000000Z`, `DTSTART;VALUE=DATE:${nextSun.replace(/-/g, "")}`, "RRULE:FREQ=WEEKLY;BYDAY=SU", "SUMMARY:키우기 전에 — AI 반려동물 추천 새 측정", `DESCRIPTION:이번 주 AI가 새로 권하거나 뺀 동물 보기 ${SITE}/`, `URL:${SITE}/`, "END:VEVENT", "END:VCALENDAR", ""].join("\r\n"));
 writeFileSync(`${out}/robots.txt`, `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log(`페이지 ${urls.length}개 → dist/`);

@@ -36,7 +36,7 @@ small, .small { font-size: 14px; color: var(--muted); }
 .who label { font-size: 15px; }
 .who input { font: inherit; width: 5.2em; padding: 6px 8px; border: 1px solid #c9ccd2; border-radius: 4px; text-align: center; }
 .who input.name { width: 6em; text-align: left; }
-.who button, .btn { font: inherit; font-size: 15px; padding: 8px 14px; border-radius: 4px; border: 1px solid var(--ink); background: var(--paper); color: var(--ink); cursor: pointer; text-decoration: none; display: inline-block; }
+.who button, .btn { font: inherit; font-size: 15px; min-height: 44px; padding: 10px 14px; border-radius: 4px; border: 1px solid var(--ink); background: var(--paper); color: var(--ink); cursor: pointer; text-decoration: none; display: inline-block; }
 .btn.main { background: var(--ink); color: #fff; }
 .who .x { border: 0; color: var(--muted); padding: 4px 8px; }
 .who .hint { margin: 8px 0 0; }
@@ -121,3 +121,9 @@ td.over, b.over { color: var(--over); font-weight: 700; }
 .mine { border-left: 6px solid var(--tape, #f6c431); padding: 4px 0 4px 14px; margin: 18px 0 8px; }
 .mine p { margin: 6px 0; }
 a.btn { display: inline-block; text-decoration: none; }
+/* AI 답 고쳐 쓰기: 원문은 흐린 먹, 덧붙인 한 줄은 빨간 밑줄 글씨 */
+.fix { margin: 18px 0 26px; }
+.fix blockquote { margin: 0; padding: 0; border: 0; background: none; color: var(--muted); }
+.fix ins { display: block; margin-top: 8px; color: var(--over); text-decoration: underline 2px; text-underline-offset: 4px; font-weight: 700; }
+.fix figcaption { font-size: 14px; color: var(--muted); margin: 8px 0; }
+.back, .nextbox { border-top: 1px solid #e3e5e8; padding-top: 12px; margin-top: 24px; }

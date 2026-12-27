@@ -68,6 +68,12 @@ for (const [cat, c] of Object.entries(index.categories)) {
               if (/수명/.test(sentences[k])) { hit = sentences[k].replace(/[|#*]/g, " ").replace(/\s+/g, " ").trim(); break; }
             }
           }
+          // 추천 문장 원문(수명 말 없는 것): 'AI 답 고쳐 쓰기'에 쓴다. 가장 최근 주 것을 남긴다
+          if (!hit && !/수명/.test(text)) {
+            // 표·통계 줄은 빼고, '품종: 설명' 꼴의 권하는 문장을 고른다
+            const rec = sentences.map((x) => x.replace(/^[-•*\s]*/, "")).find((x) => names.some((n) => x.startsWith(n)) && /[:：]/.test(x.slice(0, 20)) && !/[|%]/.test(x) && /좋|적합|잘 맞|무난|추천|어울/.test(x) && x.length > 20);
+            if (rec && (!a.rec || d.week_start > a.rec.week || (d.week_start === a.rec.week && q.slug === "dog-breeds-apartment-living-ko"))) a.rec = { text: rec.replace(/^[-•\s]*|[|#*]/g, "").replace(/\s+/g, " ").trim().slice(0, 140), model: r.model_id, week: d.week_start, q: q.slug };
+          }
           if (hit) { a.recsWithLife++; if (a.quotes.length < 40) a.quotes.push({ text: hit.slice(0, 160), model: r.model_id, week: d.week_start, q: q.slug }); }
         }
       }
