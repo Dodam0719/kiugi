@@ -1,6 +1,23 @@
 {
  "latest": "2026-12-27",
- "built_at": "2026-12-27T09:27:19.943Z",
+ "built_at": "2026-12-28T00:42:12.477Z",
+ "topics": {
+  "answers": 576,
+  "questions": 8,
+  "skipped": [
+   "dogs-best-general",
+   "cats-best-general"
+  ],
+  "counts": {
+   "성격": 538,
+   "털": 459,
+   "산책·운동": 384,
+   "짖음·소리": 194,
+   "질병": 156,
+   "돈": 107,
+   "수명": 19
+  }
+ },
  "questions": [
   {
    "slug": "dog-breeds-apartment-living-ko",

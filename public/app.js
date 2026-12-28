@@ -4,6 +4,8 @@ const st = Object.assign({ people: [{ name: "나", born: "" }], adopt: 2027, sav
 const save = () => localStorage.setItem(LS, JSON.stringify(st));
 const yr = (v) => (/^\d{4}$/.test(v) && +v >= 1920 && +v <= 2030 ? +v : null);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+// 받침에 맞는 조사: jo("푸들", "과", "와") → 푸들과
+const jo = (w, a, b) => { const c = w.charCodeAt(w.length - 1) - 0xac00; return w + (c >= 0 && c < 11172 && c % 28 ? a : b); };
 const known = () => st.people.filter((p) => yr(p.born));
 
 function ageLine(min, max) {
@@ -57,7 +59,7 @@ function render() {
   if (ev && known().length) {
     const min = +ev.dataset.min, max = +ev.dataset.max, list = events(min, max);
     ev.innerHTML = list.length
-      ? list.map((x) => `<li><b>${x.y}</b> ${esc(x.who)} ${esc(x.what)} <span class="small">· ${esc(ev.dataset.ko)} ${x.pet}살${x.late ? " (평균 수명 끝자락)" : ""}</span></li>`).join("") + `<li><b>${a + min}~${a + max}</b> ${esc(ev.dataset.ko)}가 떠날 무렵</li>`
+      ? list.map((x) => `<li><b>${x.y}</b> ${esc(x.who)} ${esc(x.what)} <span class="small">· ${esc(ev.dataset.ko)} ${x.pet}살${x.late ? " (평균 수명 끝자락)" : ""}</span></li>`).join("") + `<li><b>${a + min}~${a + max}</b> ${esc(jo(ev.dataset.ko, "이", "가"))} 떠날 무렵</li>`
       : `<li>함께하는 ${max}년 동안 표시할 가족 행사가 없어요. 아이가 있다면 “가족 더하기”로 넣어 보세요.</li>`;
     const tape = document.querySelector("#evtape .tape"), sc = +document.getElementById("evtape")?.dataset.scale;
     if (tape && sc) { tape.querySelectorAll(".ev").forEach((n) => n.remove()); for (const x of list) tape.insertAdjacentHTML("beforeend", `<i class="ev" style="left:${((x.y - a) / sc) * 100}%" title="${x.y} ${esc(x.who)} ${esc(x.what)}"></i>`); }
@@ -65,10 +67,40 @@ function render() {
   // AI 답 고쳐 쓰기: 빠진 한 줄을 내 나이로
   for (const el of document.querySelectorAll(".fix ins[data-min]")) {
     const min = +el.dataset.min, max = +el.dataset.max, me = known()[0], born = me ? +me.born : 1990;
-    el.textContent = `＋ 빠진 한 줄: ${el.dataset.ko}는 평균 ${min}~${max}년을 살아요. ${a}년에 데려오면 ${a + min}~${a + max}년까지, 그때 ${me ? "나는" : "1990년생이라면"} ${a + min - born}~${a + max - born}세예요.`;
+    el.textContent = `＋ 빠진 한 줄: ${jo(el.dataset.ko, "은", "는")} 평균 ${min}~${max}년을 살아요. ${a}년에 데려오면 ${a + min}~${a + max}년까지, 그때 ${me ? "나는" : "1990년생이라면"} ${a + min - born}~${a + max - born}세예요.`;
   }
   renderMine();
   renderSaved();
+  renderPet();
+}
+
+// 함께 재기: 오늘까지의 나이, 앞으로 함께할 봄(3월 1일)과 주말의 수
+const YEAR = 365.25 * 864e5;
+const springs = (from, to) => { let n = 0; for (let y = from.getFullYear(); y <= to.getFullYear(); y++) { const d = new Date(y, 2, 1); if (d > from && d <= to) n++; } return n; };
+const span = (a, b, u) => (a === b ? `${a}${u}` : `${a}~${b}${u}`);
+function petNow(p, now = new Date()) {
+  if (!p || !/^\d{4}-\d{2}$/.test(p.born || "")) return null;
+  const born = new Date(`${p.born}-01T00:00:00`);
+  if (!(born <= now)) return null;
+  const end = (y) => new Date(born.getTime() + y * YEAR), left = (y) => Math.max(0, Math.floor((end(y) - now) / (7 * 864e5)));
+  return { age: (now - born) / YEAR, days: Math.floor((now - born) / 864e5), sp: [springs(now, end(p.min)), springs(now, end(p.max))], wk: [left(p.min), left(p.max)], born };
+}
+function renderPet() {
+  const p = st.pet, r = petNow(p), name = esc(p?.name || p?.ko || "");
+  const home = document.getElementById("petline");
+  if (home) { home.hidden = !r; if (r) home.innerHTML = `<a href="/together/">${name}</a>, 태어난 지 <b>${r.days.toLocaleString()}일째</b>. 앞으로 함께할 봄 <b>${span(...r.sp, "번")}</b>`; }
+  const out = document.getElementById("petout");
+  if (!out) return;
+  document.getElementById("petlog").hidden = !r;
+  if (!r) { out.innerHTML = `<p class="empty">${p?.born ? "태어난 달을 오늘보다 앞선 달로 넣어 주세요." : "종류와 태어난 달을 넣으면, 오늘의 자리와 앞으로 함께할 봄이 나와요."}</p>`; return; }
+  const sm = Math.max(20, Math.ceil(Math.max(p.max, r.age) / 5) * 5), at = (y) => `${Math.min(100, (y / sm) * 100)}%`, past = r.age >= p.max;
+  const logs = st.logs || [];
+  out.innerHTML = `<p class="big">${past ? `${Math.floor(r.age)}<span class="u">살, 평균보다 오래 함께하고 있어요</span>` : `봄 ${span(...r.sp, "")}<span class="u">번</span>`}</p>
+<p class="say">${esc(jo(p.name || p.ko, "은", "는"))} 태어난 지 <b>${r.days.toLocaleString()}일째</b>, ${(Math.floor(r.age * 10) / 10).toFixed(1)}살이에요.${past ? "" : ` 평균 수명(${p.min}~${p.max}년)까지 함께할 주말은 <b>${span(...r.wk, "번")}</b>이에요.`}</p>
+<div class="tape" style="--yr:calc(100% / ${sm})" role="img" aria-label="${sm}년 줄자에서 오늘은 ${r.age.toFixed(1)}년 자리"><div class="life range" style="width:${at(p.max)}"></div><div class="life" style="width:${at(p.min)}"></div><div class="ticks"></div><div class="ticks5"></div>${logs.map((l) => { const y = (new Date(l.d) - r.born) / YEAR; return y >= 0 ? `<i class="ev" style="left:${at(y)}"></i>` : ""; }).join("")}<i class="me" style="left:${at(r.age)}"></i></div><div class="scale"><span>태어난 날</span><span>빨간 선이 오늘</span><span>${sm}살</span></div>
+<div class="actions"><button class="btn main" type="button" data-share data-pet>${past ? "함께한 날 보내기" : "남은 봄 가족에게 보내기"}</button><a class="btn" href="/kiugi-weekly.ics" download>매주 일요일 알림 넣기</a></div>`;
+  out.dataset.share = past ? `${p.name || p.ko}, 태어난 지 ${r.days.toLocaleString()}일째. 평균보다 오래 함께하고 있어요.` : `${jo(p.name || p.ko, "과", "와")} 앞으로 함께할 봄은 ${span(...r.sp, "번")}이래요. 이번 주말에 뭐 할까요?`;
+  document.getElementById("loglist").innerHTML = logs.map((l, i) => `<li><b>${l.d.slice(5).replace("-", ".")}</b> ${esc(l.t)} <button type="button" class="x" data-dellog="${i}" aria-label="${esc(l.t)} 지우기">지우기</button></li>`).reverse().join("");
 }
 
 // 다시 왔을 때: 지난번 본 추천 목록과 이번 측정 목록을 견준다
@@ -94,7 +126,7 @@ function renderMine() {
   const all = JSON.parse(box.dataset.all), top = JSON.parse(box.dataset.top);
   const outlive = all.filter((x) => a + x[3] - born >= life).sort((p, q) => q[3] - p[3]);
   const link = (x) => `<a href="/a/${x[1]}/">${esc(x[0])}</a>`;
-  box.querySelector("#minetext").innerHTML = `${me ? "" : `<span class="ex">예시: 1990년생이라면</span><br>`}${a}년에 데려오면 떠날 무렵 내 나이 — AI가 가장 많이 권한 ${top.map((x) => `${link(x)} <b>${a + x[2] - born}~${a + x[3] - born}세</b>`).join(", ")}.<br>AI가 권한 동물 ${all.length}종 중 <b class="over">${outlive.length}종</b>은 내가 한국인 기대수명(${life}세)을 넘도록 살 수 있어요${outlive.length ? `: ${outlive.slice(0, 4).map(link).join(", ")}${outlive.length > 4 ? " 등" : ""}` : ""}.`;
+  box.querySelector("#minetext").innerHTML = `${me ? "" : `<span class="ex">예시: 1990년생이라면</span><br>`}${a}년에 데려오면 떠날 무렵 내 나이 — AI가 가장 많이 권한 ${top.map((x) => `${link(x)} <b>${a + x[2] - born}~${a + x[3] - born}세</b>`).join(", ")}.<br>${link(top[0])}${jo(top[0][0], "과", "와").slice(-1)} 함께할 봄은 <b>${top[0][2]}~${top[0][3]}번</b>이에요. AI가 권한 동물 ${all.length}종 중 <b class="over">${outlive.length}종</b>은 내가 한국인 기대수명(${life}세)을 넘도록 살 수 있어요${outlive.length ? `: ${outlive.slice(0, 4).map(link).join(", ")}${outlive.length > 4 ? " 등" : ""}` : ""}.`;
   box.dataset.share = `${born}년생이 ${a}년에 데려오면 떠날 무렵 내 나이: ${top.map((x) => `${x[0]} ${a + x[2] - born}~${a + x[3] - born}세`).join(", ")}. AI가 권한 동물 ${all.length}종 중 ${outlive.length}종은 나보다 오래 살 수 있대요.`;
 }
 
@@ -109,7 +141,7 @@ async function makeCard(btn) {
   x.fillStyle = "#fff"; x.fillRect(0, 0, 1080, 1350);
   x.fillStyle = "#f6c431"; x.fillRect(80, 96, 120, 40);
   x.fillStyle = "#23262d"; x.font = F(800, 72); x.fillText("우리 가족 약속", 80, 240);
-  x.font = F(700, 52); x.fillText(`${ko}와 함께할 ${a}~${a + max}년`, 80, 330);
+  x.font = F(700, 52); x.fillText(`${jo(ko, "과", "와")} 함께할 ${a}~${a + max}년`, 80, 330);
   x.font = F(400, 38); x.fillStyle = "#646b76"; x.fillText(`평균 수명 ${min}~${max}년, 떠나는 날까지 우리가 돌봐요.`, 80, 400);
   let yy = 500; x.fillStyle = "#23262d";
   for (const p of ps.slice(0, 4)) { x.font = F(700, 44); x.fillText(`${p.name || "가족"}  ${a - p.born}세 → ${a + min - p.born}~${a + max - p.born}세`, 80, yy); yy += 72; }
@@ -140,9 +172,19 @@ document.addEventListener("input", (e) => {
   const t = e.target;
   if (t.dataset.person !== undefined) st.people[+t.dataset.person].born = t.value.trim();
   else if (t.dataset.name !== undefined) st.people[+t.dataset.name].name = t.value.trim();
-  else if (t.id === "adopt") { if (!yr(t.value)) return; st.adopt = +t.value; }
+  else if (t.closest("#pet")) {
+    const o = document.getElementById("petkind").selectedOptions[0];
+    st.pet = { name: document.getElementById("petname").value.trim(), ko: o.value, min: +o.dataset.min, max: +o.dataset.max, born: document.getElementById("petborn").value };
+  } else if (t.id === "adopt") { if (!yr(t.value)) return; st.adopt = +t.value; }
   else return;
   save(); render();
+});
+document.addEventListener("submit", (e) => {
+  e.preventDefault();
+  const i = document.getElementById("logtext"), n = new Date(), t = i?.value.trim();
+  if (e.target.id !== "logform" || !t) return;
+  (st.logs ||= []).push({ d: `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, "0")}-${String(n.getDate()).padStart(2, "0")}`, t });
+  save(); i.value = ""; renderPet();
 });
 document.addEventListener("click", async (e) => {
   const t = e.target.closest("button");
@@ -153,6 +195,7 @@ document.addEventListener("click", async (e) => {
     if (!st.saved.some((s) => s.ko === t.dataset.save)) st.saved.push({ ko: t.dataset.save, min: +t.dataset.min, max: +t.dataset.max, href: t.dataset.href });
     save(); t.textContent = "담았어요 · 담은 동물 보기"; t.onclick = () => (location.href = "/saved/");
   } else if (t.dataset.unsave) { st.saved = st.saved.filter((s) => s.ko !== t.dataset.unsave); save(); renderSaved(); }
+  else if (t.dataset.dellog) { st.logs.splice(+t.dataset.dellog, 1); save(); renderPet(); }
   else if (t.dataset.card !== undefined) makeCard(t);
   else if (t.id === "pick3") {
     // 떠날 무렵 내 나이가 한국인 기대수명보다 10년 이상 앞서는 동물 중, AI가 가장 많이 권한 3종
@@ -165,13 +208,14 @@ document.addEventListener("click", async (e) => {
   }
   else if (t.dataset.share !== undefined) {
     const fixText = t.dataset.fix && t.closest(".fix") ? `AI가 “${t.dataset.fix}” 추천하면서 빠뜨린 한 줄 — ${t.closest(".fix").querySelector("ins").textContent.replace(/^＋ 빠진 한 줄: /, "")}` : "";
-    const data = { title: document.title, text: fixText || (t.id === "mineshare" && document.getElementById("mine").dataset.share) || document.querySelector("h1")?.textContent + " — 데려오기 전에 함께할 시간을 재 봤어요.", url: location.href };
+    const data = { title: document.title, text: fixText || (t.dataset.pet !== undefined && document.getElementById("petout").dataset.share) || (t.id === "mineshare" && document.getElementById("mine").dataset.share) || document.querySelector("h1")?.textContent + " — 데려오기 전에 함께할 시간을 재 봤어요.", url: location.href };
     try { if (navigator.share) await navigator.share(data); else { await navigator.clipboard.writeText(`${data.text} ${data.url}`); t.textContent = "결과와 주소를 복사했어요"; } } catch {}
   }
 });
 
 const ad = document.getElementById("adopt");
 if (ad) ad.value = st.adopt;
+if (st.pet && document.getElementById("pet")) { document.getElementById("petname").value = st.pet.name; document.getElementById("petkind").value = st.pet.ko; document.getElementById("petborn").value = st.pet.born; }
 renderPeople();
 render();
 renderBack();

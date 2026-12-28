@@ -72,7 +72,7 @@ ol.list > li { border-top: 1px solid var(--line); padding: 16px 0 18px; }
 .fam { list-style: none; padding: 0; margin: 14px 0; }
 .fam li { padding: 8px 0; border-bottom: 1px dashed var(--line); font-size: 17px; }
 .fam li b { font-variant-numeric: tabular-nums; }
-blockquote { margin: 0; padding: 12px 14px; border-left: 3px solid var(--tape); background: #fafafa; font-size: 15px; }
+blockquote { margin: 0; font-size: 15px; color: var(--muted); }
 .quotes { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
 .quotes .by { display: block; font-size: 13px; color: var(--muted); margin-top: 4px; }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
@@ -102,12 +102,21 @@ footer p { margin: 4px 0; }
 
 /* 첫 화면 발견 */
 .found { border-top: 3px solid var(--ink); padding: 14px 0 4px; margin: 8px 0 22px; }
-.found .num { font-size: 56px; font-weight: 800; letter-spacing: -0.04em; line-height: 1; margin: 0 0 8px; color: var(--over); font-variant-numeric: tabular-nums; }
-.found .num span { font-size: 24px; color: var(--muted); font-weight: 700; }
+.found h2 { font-size: 27px; line-height: 1.32; letter-spacing: -0.03em; margin: 6px 0 10px; }
+/* 말한 것 줄자: 길이 = 그 이야기를 한 답의 비율. 수명만 빨강 */
+.topics { margin: 16px 0; }
+.topics div { display: grid; grid-template-columns: 5.2em 1fr; align-items: center; margin: 5px 0; }
+.topics dt { font-size: 15px; }
+.topics dd { margin: 0; display: flex; align-items: center; gap: 8px; }
+.topics .t { flex: 1; height: 22px; background: #f1f2f4; }
+.topics i { display: block; height: 100%; background: repeating-linear-gradient(90deg, rgba(58,44,0,.5) 0 1px, transparent 1px 10px) 0 0 / 100% 6px no-repeat var(--tape); }
+.topics b { min-width: 2.2em; text-align: right; font-variant-numeric: tabular-nums; }
+.topics .low dt, .topics .low b { color: var(--over); font-weight: 800; }
+.topics .low i { background: var(--over); }
 .found .what { margin: 0 0 8px; }
 .ex { color: var(--muted); }
 .h3 { font-size: 17px; margin: 0 0 6px; }
-.week { border: 1px dashed #c9ccd2; border-radius: var(--r); padding: 12px 14px; margin: 22px 0; }
+.week { margin: 22px 0; }
 .week p { margin: 4px 0; }
 /* 가족 일 · 다음에 할 일 */
 .events { list-style: none; padding: 0; margin: 8px 0; }
@@ -118,12 +127,22 @@ footer p { margin: 4px 0; }
 .next li { margin: 0 0 18px; }
 canvas.card { display: block; width: 100%; max-width: 360px; height: auto; border: 1px solid var(--line); margin-top: 10px; }
 td.over, b.over { color: var(--over); font-weight: 700; }
-.mine { border-left: 6px solid var(--tape, #f6c431); padding: 4px 0 4px 14px; margin: 18px 0 8px; }
+.mine { margin: 22px 0 8px; }
 .mine p { margin: 6px 0; }
 a.btn { display: inline-block; text-decoration: none; }
 /* AI 답 고쳐 쓰기: 원문은 흐린 먹, 덧붙인 한 줄은 빨간 밑줄 글씨 */
 .fix { margin: 18px 0 26px; }
-.fix blockquote { margin: 0; padding: 0; border: 0; background: none; color: var(--muted); }
+.fix blockquote { font-size: 16px; }
 .fix ins { display: block; margin-top: 8px; color: var(--over); text-decoration: underline 2px; text-underline-offset: 4px; font-weight: 700; }
 .fix figcaption { font-size: 14px; color: var(--muted); margin: 8px 0; }
 .back, .nextbox { border-top: 1px solid #e3e5e8; padding-top: 12px; margin-top: 24px; }
+
+/* 함께 재기 */
+.who select, .who .ym, .log input { font: inherit; min-height: 44px; padding: 6px 8px; border: 1px solid #c9ccd2; border-radius: 4px; background: var(--paper); color: var(--ink); max-width: 100%; }
+.who input { min-height: 44px; }
+.who .ym { width: auto; text-align: left; }
+.log { display: flex; gap: 8px; }
+.log input { flex: 1; min-width: 0; }
+.events .x { font: inherit; font-size: 14px; border: 0; background: none; color: var(--muted); padding: 10px 6px; cursor: pointer; }
+.petline { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 12px 0; margin: 0 0 22px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }

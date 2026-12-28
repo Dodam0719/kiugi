@@ -25,11 +25,17 @@ function findLife(name) {
 const said = (t) => t.replace(/\[[^\]]*\]\([^)]*\)/g, " ").replace(/https?:\/\/\S+/g, " ");
 const animals = new Map(); // key = 수명표 항목 ko (같은 동물의 여러 GenRank 이름을 하나로)
 const questions = [];
+// 강아지·고양이를 권하면서 AI가 무엇을 말했나: 주제마다 '그 낱말이 든 답'을 센다. 털을 물은 질문은 털 이야기가 나올 수밖에 없어 뺀다
+const TOPICS = { 성격: /성격|온순|친화|차분|애교/, 털: /털/, "산책·운동": /산책|운동|활동량/, "짖음·소리": /짖|소음/, 질병: /질환|질병|슬개골|호흡기/, 돈: /비용|만 ?원|병원비|양육비/, 수명: /수명/ };
+const HAIR_Q = ["dogs-best-general", "cats-best-general"];
+const topics = { answers: 0, questions: 0, skipped: HAIR_Q, counts: Object.fromEntries(Object.keys(TOPICS).map((k) => [k, 0])) };
 for (const [cat, c] of Object.entries(index.categories)) {
   for (const q of c.questions) {
     const dir = `${raw}/${q.slug}`;
     if (!existsSync(dir)) continue;
     const qa = { slug: q.slug, text: q.text, status: q.status, cat, kind: KIND[cat], weeks: [], answers: 0, withLife: 0, counts: {}, series: [], quotes: [] };
+    const topical = KIND[cat] !== "small" && !HAIR_Q.includes(q.slug);
+    const before = topics.answers;
     for (const f of readdirSync(dir).sort()) {
       const d = JSON.parse(readFileSync(`${dir}/${f}`, "utf8"));
       if (d.not_measured) continue;
@@ -40,6 +46,7 @@ for (const [cat, c] of Object.entries(index.categories)) {
         if (r.status !== "ok") continue;
         qa.answers++; wk.answers++;
         const text = said(r.response_text);
+        if (topical) { topics.answers++; for (const [k, re] of Object.entries(TOPICS)) if (re.test(text)) topics.counts[k]++; }
         if (/수명/.test(text)) {
           qa.withLife++; wk.withLife++;
           const m = text.replace(/\*\*/g, "").split(/(?<=[.!?。])\s+|\n+/).find((x) => /수명/.test(x));
@@ -78,6 +85,7 @@ for (const [cat, c] of Object.entries(index.categories)) {
         }
       }
     }
+    if (topics.answers > before) topics.questions++;
     // 추천 1번당 평균 수명(최소·최대의 가운데), 이번 주와 지난주에 새로 나오거나 빠진 동물
     let sum = 0, n = 0;
     for (const [ko, c] of Object.entries(qa.counts)) { const L = lifeBy.get(norm(ko)); if (L?.min && L?.max) { sum += ((L.min + L.max) / 2) * c; n += c; } }
@@ -87,6 +95,6 @@ for (const [cat, c] of Object.entries(index.categories)) {
     questions.push(qa);
   }
 }
-const out = { latest: index.latest, built_at: new Date().toISOString(), questions, animals: [...animals.values()].sort((a, b) => b.recs - a.recs) };
+const out = { latest: index.latest, built_at: new Date().toISOString(), topics, questions, animals: [...animals.values()].sort((a, b) => b.recs - a.recs) };
 writeFileSync(`${root}/data/derived.json`, JSON.stringify(out, null, 1));
 console.log(`질문 ${questions.length}개, 동물 ${out.animals.length}종 (수명표에 없는 GenRank 이름은 뺌)`);
