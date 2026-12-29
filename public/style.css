@@ -146,3 +146,13 @@ a.btn { display: inline-block; text-decoration: none; }
 .events .x { font: inherit; font-size: 14px; border: 0; background: none; color: var(--muted); padding: 10px 6px; cursor: pointer; }
 .petline { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 12px 0; margin: 0 0 22px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* 첫 화면의 주인공: 내 0~100세 줄자. 회색 = 살아온 해, 노랑 = 함께할 해, 빨간 선 = 기대수명 */
+.hero { border: 0; border-top: 3px solid var(--ink); border-radius: 0; padding: 12px 0 0; }
+.hero select { max-width: 13em; }
+.meet { font-size: 32px; font-weight: 800; line-height: 1.25; letter-spacing: -0.03em; margin: 14px 0 12px; font-variant-numeric: tabular-nums; }
+.meet.sub { font-size: 19px; margin: 18px 0 8px; }
+.meet .over { color: var(--over); }
+#heroout .ex { margin: 14px 0 -10px; font-size: 15px; }
+.mylife { height: 48px; }
+.mylife .lived { position: absolute; top: 0; bottom: 0; left: 0; background: #dcdfe4; }

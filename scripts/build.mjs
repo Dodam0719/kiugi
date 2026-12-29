@@ -111,8 +111,19 @@ const mine = `<section class="mine" id="mine" aria-live="polite" data-life="${LI
 <h2 class="h3">내 숫자</h2><p id="minetext">태어난 해를 넣으면, AI가 권한 동물 ${animals.length}종을 모두 내 나이로 바꿔 한 줄로 보여 줘요.</p>
 <div class="actions"><button class="btn main" type="button" id="pick3">내 나이에 맞는 후보 3종 담고 견주기</button><a class="btn" id="minecard" href="/a/${slug(top("dog").ko)}/#next">가족 약속 카드 만들기</a><button class="btn" type="button" data-share id="mineshare">내 결과 보내기</button></div></section>
 `;
+// 첫 화면의 주인공: 내 0~100세 줄자에서 이 동물과 함께할 해만 노랗게. 넣기 전에는 1990년생 예시(app.js renderHero와 같은 모양)
+const first = Object.entries(homeQ.counts).map(([ko, n]) => ({ a: byKo.get(ko), n })).filter((x) => x.a).sort((x, y) => y.n - x.n)[0].a;
+const pickOpts = Object.entries(KIND).map(([k, name]) => { const l = animals.filter((a) => a.kind === k).sort((x, y) => y.recs - x.recs); return l.length ? `<optgroup label="${name}">${l.map((a) => `<option value="${esc(a.ko)}" data-min="${a.life.min}" data-max="${a.life.max}" data-recs="${a.recs}" data-slug="${esc(slug(a.ko))}" data-gr="${GR}/e/${encodeURIComponent(a.genrank[0].slug)}"${a === first ? " selected" : ""}>${esc(a.ko)}</option>`).join("")}</optgroup>` : ""; }).join("");
+const exAge = ADOPT - 1990;
+const hero = `<section class="who hero" aria-label="내 나이로 재 보기"><div id="people"><div class="row"><label>나는 <input inputmode="numeric" maxlength="4" placeholder="1990" data-person="0" aria-label="내가 태어난 해">년생</label></div></div>
+<div class="row"><label>AI가 권한 동물 <select id="pickone">${pickOpts}</select></label></div>
+<div id="heroout" aria-live="polite" data-life="${LIFE_KR}" data-wk="${wk(D.latest)}"><p class="ex">예시: 1990년생이라면</p><p class="meet"><b>${exAge}세</b>에 만나<br><b>${exAge + first.life.min}~${exAge + first.life.max}세</b>에 헤어져요</p>
+<div class="tape mylife" style="--yr:2%"><div class="lived" style="width:${exAge}%"></div><div class="life range" style="left:${exAge}%;width:${first.life.max}%"></div><div class="life" style="left:${exAge}%;width:${first.life.min}%"></div><div class="ticks"></div><div class="ticks5"></div><i class="me" style="left:${LIFE_KR}%"></i></div><div class="scale"><span>태어난 날</span><span>빨간 선: 기대수명 ${LIFE_KR}세</span><span>100세</span></div>
+<p class="small">노란 칸이 ${esc(jo(first.ko, "과", "와"))} 함께할 ${first.life.min}~${first.life.max}년이에요. <a href="${GR}/e/${encodeURIComponent(first.genrank[0].slug)}">AI 답 ${first.recs}개가 추천</a> · <a href="/a/${slug(first.ko)}/">수명 근거와 할 일</a> · ${wk(D.latest)} GenRank.com 측정</p></div>
+<div class="row more"><button type="button" id="addp">가족 더하기</button><label>데려올 해 <input id="adopt" inputmode="numeric" maxlength="4" value="${ADOPT}" aria-label="데려올 해"></label></div>
+<p class="hint small">태어난 해는 이 기기에만 저장돼요. 아이를 더하면 아이의 줄자도 나와요.</p></section>`;
 urls.push(page({ file: "/index.html", nav: "home", title: "키우기 전에 — AI가 추천한 반려동물, 함께할 시간을 재 보세요", desc: "AI가 “키우기 좋다”고 한 강아지·고양이·앵무새의 평균 수명을 내 나이로 바꿔 봅니다. 이 아이가 떠날 때 나는 몇 살일까요.",
-  body: `<h1>데려오기 전에,<br>함께할 시간을 재 보세요</h1><p class="lede">AI가 “키우기 좋다”고 한 동물이 몇 년을 사는지, 그때 나와 가족은 몇 살인지 줄자로 보여 줍니다.</p><p class="petline" id="petline" hidden></p>${finding}${whoBox}${mine}${fixBox}${comeBack(homeQ)}${weekly(homeQ)}${chips(homeQ.slug)}${qHead(homeQ)}${listFor(homeQ)}` }));
+  body: `<h1>데려오기 전에,<br>함께할 시간을 재 보세요</h1><p class="petline" id="petline" hidden></p>${hero}${mine}${finding}${fixBox}${comeBack(homeQ)}${weekly(homeQ)}${chips(homeQ.slug)}${qHead(homeQ)}${listFor(homeQ)}` }));
 
 for (const q of qs) urls.push(page({ file: `/q/${q.slug}/index.html`, nav: "home", title: `${qShort(q.text)} — 함께할 시간 재 보기 | 키우기 전에`, desc: `“${q.text}” AI 답에 나온 동물의 평균 수명과, 그때 나의 나이.`,
   body: `<h1>${esc(q.text)}</h1><p class="lede">AI가 꼽은 동물을 데려오면 몇 년을 함께하는지 재 봅니다.</p>${whoBox}${chips(q.slug)}${qHead(q)}${q.status !== "active" ? `<p class="notice">GenRank.com이 이 질문을 더 묻지 않아요. ${wk(q.weeks.at(-1))} 측정까지의 답입니다.</p>` : ""}${listFor(q)}${weekly(q)}` }));

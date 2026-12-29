@@ -69,9 +69,26 @@ function render() {
     const min = +el.dataset.min, max = +el.dataset.max, me = known()[0], born = me ? +me.born : 1990;
     el.textContent = `＋ 빠진 한 줄: ${jo(el.dataset.ko, "은", "는")} 평균 ${min}~${max}년을 살아요. ${a}년에 데려오면 ${a + min}~${a + max}년까지, 그때 ${me ? "나는" : "1990년생이라면"} ${a + min - born}~${a + max - born}세예요.`;
   }
+  renderHero();
   renderMine();
   renderSaved();
   renderPet();
+}
+
+// 첫 화면의 주인공: 사람마다 0~100세 줄자 하나, 고른 동물과 함께할 해만 노랗게
+function renderHero() {
+  const out = document.getElementById("heroout"), sel = document.getElementById("pickone");
+  if (!out) return;
+  const o = sel.selectedOptions[0], d = o.dataset, min = +d.min, max = +d.max, life = +out.dataset.life, ps = known();
+  const w = (y) => `${Math.max(0, Math.min(100, y))}%`;
+  const row = (p, i) => {
+    const at = st.adopt - p.born, lo = at + min, hi = at + max, from = Math.max(0, at), who = i ? `${esc(jo(p.name || "가족", "은", "는"))} ` : "";
+    const seg = (end) => `left:${w(from)};width:${w(Math.min(100, end) - from)}`;
+    return `<p class="meet${i ? " sub" : ""}">${who}${at < 0 ? "<b>태어나기 전</b>에" : `<b>${at}세</b>에`} 만나${i ? " " : "<br>"}<b${hi >= life ? ' class="over"' : ""}>${lo}~${hi}세</b>에 헤어져요</p>
+<div class="tape mylife" style="--yr:2%" role="img" aria-label="0세부터 100세 줄자에서 ${from}세부터 ${hi}세까지 함께해요"><div class="lived" style="width:${w(from)}"></div><div class="life range" style="${seg(hi)}"></div><div class="life" style="${seg(lo)}"></div><div class="ticks"></div><div class="ticks5"></div><i class="me" style="left:${life}%"></i></div>`;
+  };
+  out.innerHTML = `${ps.length ? "" : '<p class="ex">예시: 1990년생이라면</p>'}${(ps.length ? ps : [{ name: "나", born: 1990 }]).map((p) => row(p, st.people.indexOf(p) > 0 ? 1 : 0)).join("")}<div class="scale"><span>태어난 날</span><span>빨간 선: 기대수명 ${life}세</span><span>100세</span></div>
+<p class="small">노란 칸이 ${esc(jo(o.value, "과", "와"))} 함께할 ${min}~${max}년이에요. <a href="${esc(d.gr)}">AI 답 ${d.recs}개가 추천</a> · <a href="/a/${esc(d.slug)}/">수명 근거와 할 일</a> · ${out.dataset.wk} GenRank.com 측정</p>`;
 }
 
 // 함께 재기: 오늘까지의 나이, 앞으로 함께할 봄(3월 1일)과 주말의 수
@@ -175,7 +192,8 @@ document.addEventListener("input", (e) => {
   else if (t.closest("#pet")) {
     const o = document.getElementById("petkind").selectedOptions[0];
     st.pet = { name: document.getElementById("petname").value.trim(), ko: o.value, min: +o.dataset.min, max: +o.dataset.max, born: document.getElementById("petborn").value };
-  } else if (t.id === "adopt") { if (!yr(t.value)) return; st.adopt = +t.value; }
+  } else if (t.id === "pickone") st.pick = t.value;
+  else if (t.id === "adopt") { if (!yr(t.value)) return; st.adopt = +t.value; }
   else return;
   save(); render();
 });
@@ -216,6 +234,8 @@ document.addEventListener("click", async (e) => {
 const ad = document.getElementById("adopt");
 if (ad) ad.value = st.adopt;
 if (st.pet && document.getElementById("pet")) { document.getElementById("petname").value = st.pet.name; document.getElementById("petkind").value = st.pet.ko; document.getElementById("petborn").value = st.pet.born; }
+const pk = document.getElementById("pickone");
+if (pk && [...pk.options].some((o) => o.value === st.pick)) pk.value = st.pick;
 renderPeople();
 render();
 renderBack();
